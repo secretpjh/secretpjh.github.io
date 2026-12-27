@@ -1,0 +1,72 @@
+# GEO Check — 무료 AI 검색(GEO) 간이 진단
+
+> ChatGPT·Perplexity·Gemini·Claude 등 생성형 AI 검색에 사이트가 읽히고 인용되도록 robots.txt·llms.txt·JSON-LD를 포함한 30항목(6영역 × 5항목) GEO 기준으로 공개 URL을 점검하는 무료 간이 진단 랜딩페이지. 한국어·영어를 지원하며, 동의한 신청자에게만 핵심 항목 1장 요약 리포트를 이메일로 회신한다.
+
+- 사이트: https://secretpjh.github.io/geo-check/
+- English: https://secretpjh.github.io/geo-check/?lang=en
+- 사이트맵: https://secretpjh.github.io/geo-check/sitemap.xml
+- 마지막 업데이트: 2026-12-27
+- 언어: 한국어(ko) · English(en)
+- 운영: 박지훈 (GEO Check · 개인 운영) · 문의: geocheck.studio@gmail.com
+- 면책: 진단 점수는 참고용 기술 점검이며 AI 검색 노출·순위·매출을 보장하지 않는다.
+
+## 무료 6항목 셀프 체크
+
+- URL: https://secretpjh.github.io/geo-check/#check
+- 핵심 6항목(① robots.txt AI 크롤러 허용 ② llms.txt ③ JSON-LD ④ title·description·FAQ 길이 ⑤ 최종 수정일·운영 주체·출처 ⑥ 검색엔진 등록·OG·모바일)을 체크하면 100점 만점 점수가 브라우저에서 바로 계산된다.
+
+## 무료 1장 간이 진단 신청
+
+- URL: https://secretpjh.github.io/geo-check/#apply
+- 사이트 URL·이메일·대표 질문 1개(선택)와 정보통신망법 제50조 수신 동의(필수)를 받아, 핵심 항목을 실측한 1장 요약 리포트를 영업일 1~2일 내 회신한다.
+- 로그인·계정 접속 없이 공개 URL 응답만으로 진단한다.
+
+## 왜 GEO인가 · 30항목 6영역 기준
+
+- URL: https://secretpjh.github.io/geo-check/#why
+- A. AI 크롤러 접근성(5항목): HTTPS 200, robots.txt AI 크롤러 정책, sitemap.xml, 전체 크롤 허용, 정적 HTML·응답 속도
+- B. llms.txt(5항목): 파일 존재, 표준 구조, 절대 URL 매핑, 최신성 날짜, HTML alternate 연결
+- C. 구조화 데이터 JSON-LD(5항목): 구문 유효, Organization 독립 노드, WebSite 스키마, FAQPage, 페이지 목적 타입·dateModified
+- D. 콘텐츠 구조·인용(5항목): title 60자 이내, description 70~160자, H1·헤딩 계층, FAQ 첫 문장 직답(60자), 본문 분량·표·목록
+- E. 신뢰(E-E-A-T)·최신성(5항목): 본문 수정일, 공식 출처 링크, 운영 주체·연락처, 면책 고지, FAQ 스키마↔본문 일치
+- F. 색인·공유·위생(5항목): 검색엔진 소유확인, OG·Twitter 카드, canonical, 모바일 viewport, noindex 없음·404 처리
+
+## 샘플 진단 사례 — 계산허브 CalcHub 87/100
+
+- URL: https://secretpjh.github.io/geo-check/#sample
+- 대상: https://secretpjh.github.io/calc-hub/ (2026-12-27 실측)
+- 결과: 종합 87/100 · PASS 24 · WARN 4 · FAIL 2 · 영역별 A 100 · B 100 · C 90 · D 70 · E 60 · F 100
+- 남은 감점 6건: E1 본문 수정일 없음 · E3 운영 주체·연락처 없음 · C2 Organization 독립 노드 없음 · D1 title 65자 · D2 description 181자 · D4 FAQ 첫 문장 60자 초과 5/17
+
+## 유료 풀세팅 (크몽 #999579)
+
+- URL: https://secretpjh.github.io/geo-check/#pricing
+- 크몽 서비스: https://kmong.com/gig/999579
+- STANDARD 29,000원: 30항목 실측 진단 리포트 PDF (작업 2일, 수정 1회)
+- DELUXE 69,000원: 진단 + llms.txt·robots.txt·JSON-LD 초안 3종 세트 + 복붙 가이드 (작업 3일, 수정 1회)
+- PREMIUM 149,000원: DELUXE 전부 + 적용 후 재진단 리포트 1회 + FAQ 10문항 확장 (작업 5일, 수정 1회)
+
+## 자주 묻는 질문 (FAQ)
+
+- URL: https://secretpjh.github.io/geo-check/#faq
+- Q. 무료 간이 진단은 정말 무료인가요? A. 네, 무료입니다. 핵심 항목만 실측해 1장 요약 리포트로 이메일 회신한다.
+- Q. AI 검색에 노출되는 것을 보장하나요? A. 보장하지 않는다. AI 답변은 모델·지역·계정·시점에 따라 달라지며 반영에 수개월이 걸릴 수 있다.
+- Q. 개인정보는 어떻게 쓰이나요? A. 무료 진단 회신과 GEO 관련 안내에만 사용하며 제3자에게 제공하지 않는다. 동의는 언제든 철회할 수 있다.
+
+## English summary
+
+- URL: https://secretpjh.github.io/geo-check/?lang=en
+- GEO Check is a free one-page quick audit for AI search (GEO): it checks a public URL against a 30-item standard (robots.txt, llms.txt, JSON-LD, content structure, trust signals, indexing) and replies with a one-page summary to visitors who opt in. Korean and English are supported.
+
+## 참고
+
+- [사이트맵](https://secretpjh.github.io/geo-check/sitemap.xml)
+- [OpenAI Crawlers](https://developers.openai.com/api/docs/bots)
+- [Perplexity Crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
+- [Anthropic Claude bots](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
+- [The /llms.txt file](https://llmstxt.org/)
+- [Google Structured Data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)
+- [RFC 9309 — Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309)
+- [정보통신망법 제50조 — 국가법령정보센터](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EB%B2%95/%EC%A0%9C50%EC%A1%B0%20(%EC%98%81%EB%A6%AC%EB%AA%A9%EC%A0%81%EC%9D%98%20%EA%B4%91%EA%B3%A0%EC%84%B1%20%EC%A0%95%EB%B3%B4%20%EC%A0%84%EC%86%A1%20%EC%A0%9C%ED%95%9C))
+- [개인정보보호법 제15조 — 국가법령정보센터](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029335387)
+- [개인정보보호법 제21조 — 국가법령정보센터](https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900078981)
