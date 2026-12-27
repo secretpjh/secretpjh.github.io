@@ -1,0 +1,35 @@
+# secretpjh.github.io — 루트 허브 robots.txt
+# 계산허브(CalcHub) · 티켓톡톡 LIVE · K-Printables Studio
+# 모든 일반 검색엔진과 주요 AI 검색·학습 크롤러에 공개합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://secretpjh.github.io/calc-hub/sitemap.xml

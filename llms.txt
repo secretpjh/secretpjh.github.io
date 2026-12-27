@@ -1,0 +1,18 @@
+# secretpjh.github.io — 생활 웹 도구 허브
+
+> 로그인 없이 무료로 바로 쓸 수 있는 계산기와 실시간 안내 페이지, 한국 디지털 상품을 모은 공개 디렉토리입니다.
+
+- 사이트: https://secretpjh.github.io/
+- 마지막 업데이트: 2026-12-27
+- 언어: 한국어 (ko)
+
+## 서비스
+
+- [계산허브 (CalcHub)](https://secretpjh.github.io/calc-hub/): 2026~2027년 최신 세법·복지·노동 기준 무료 웹 계산기 6종 — 해외주식 양도세(250만원 공제·손익통산), 연말정산 신용·체크카드 황금비율, 부모급여·육아휴직·다자녀, 퇴직금·퇴직소득세·IRP, 실업급여(구직급여), 건강보험 피부양자·임의계속가입. 회원가입·서버 저장 없이 브라우저에서만 계산합니다.
+- [티켓톡톡 LIVE](https://secretpjh.github.io/ticket-toktok-live/): 서울 인기 키즈 공연·전시 TOP 8 추천과 공식 예매처 공개 잔여석·취소표 변동을 한 화면에서 보여 주는 실시간 안내판.
+- [K-Printables Studio (Gumroad)](https://topsicrit.gumroad.com): 한글 워크북 시리즈(1~3탄)와 서울 4박 5일 여행 플래너 등 한국 디지털 상품을 파는 Gumroad 스토어.
+
+## 참고
+
+- [계산허브 llms.txt](https://secretpjh.github.io/calc-hub/llms.txt)
+- [계산허브 사이트맵](https://secretpjh.github.io/calc-hub/sitemap.xml)
