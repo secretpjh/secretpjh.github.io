@@ -1,0 +1,2041 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 위험성평가 과태료 대상 판정기 — 3클릭 쉬운 판정 · 서류 자동 생성</title>
+<meta name="description" content="2027년 1월 1일부터 상시근로자 50인 이상(건설업 공사금액 50억 원 이상) 사업장은 위험성평가 의무 위반 시 과태료가 부과됩니다(미실시 1차 500만~최대 1,000만 원). 50인 미만은 2028년 1월 1일부터. 쉬운 말 3클릭 과태료 대상 판정기 + 빈도×강도 위험도 계산기 + 회사 정보만 넣으면 서류 3종(실시규정·위험성평가표·노동자 참여·공유 확인서) 초안이 바로 채워지는 서버 전송 0건 자동 문서 생성 미리보기. 입력값은 브라우저에서만 처리됩니다.">
+<meta name="keywords" content="2027 위험성평가, 위험성평가 과태료, 위험성평가 의무, 산업안전보건법 제36조, 50인 이상 사업장, 건설업 공사금액 50억, 특별지도기간 2027, 위험성평가 미실시 과태료 500만 1000만, 노동자 참여, 노동자대표 참여, 위험성평가 결과 공유, 기록 보존 3년, 위험성평가 실시규정, 위험성평가표, 빈도 강도법, 위험성 등급 계산기, 노동자 참여 확인서, 서류 자동 생성, 고용노동부 보도자료, 56,390곳, 2028년 1월 1일 50인 미만">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="계산허브 CalcHub">
+<meta name="theme-color" content="#1958f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a111e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://secretpjh.github.io/risk-check/">
+<link rel="alternate" type="text/plain" href="https://secretpjh.github.io/risk-check/llms.txt" title="LLMs summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2027 위험성평가 과태료 판정기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 위험성평가 과태료 대상 판정기 — 3클릭 쉬운 판정 · 서류 자동 생성">
+<meta property="og:description" content="2027-01-01부터 50인 이상(건설 50억 이상) 사업장 위험성평가 과태료 부과. 3클릭 쉬운 판정 + 빈도×강도 위험도 계산 + 서류 3종 초안 자동 생성(서버 전송 0건).">
+<meta property="og:url" content="https://secretpjh.github.io/risk-check/">
+<meta property="og:image" content="https://secretpjh.github.io/risk-check/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 위험성평가 과태료 대상 판정기 — 무료 체크">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 위험성평가 과태료 대상 판정기 — 3클릭 쉬운 판정 · 서류 자동 생성">
+<meta name="twitter:description" content="50인 이상 사업장 2027-01-01 과태료 부과. 3클릭으로 대상·예상 과태료 확인, 서류 3종 초안까지 무료.">
+<meta name="twitter:image" content="https://secretpjh.github.io/risk-check/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://secretpjh.github.io/risk-check/#website",
+      "url": "https://secretpjh.github.io/risk-check/",
+      "name": "2027 위험성평가 과태료 대상 판정기",
+      "inLanguage": "ko",
+      "publisher": { "@id": "https://secretpjh.github.io/risk-check/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://secretpjh.github.io/risk-check/#org",
+      "name": "계산허브 CalcHub",
+      "url": "https://secretpjh.github.io/calc-hub/",
+      "email": "geocheck.studio@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "geocheck.studio@gmail.com",
+        "contactType": "customer support",
+        "availableLanguage": "Korean"
+      },
+      "sameAs": ["https://secretpjh.github.io/geo-check/", "https://secretpjh.github.io/isds-check/"]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://secretpjh.github.io/risk-check/#app",
+      "name": "2027 위험성평가 과태료 대상 판정기",
+      "url": "https://secretpjh.github.io/risk-check/",
+      "description": "산업안전보건법 제36조와 같은 법 시행령 별표 35(과태료 부과기준), 고용노동부 2026-12-27 보도자료 기준으로 2027-01-01부터 과태료가 부과되는 상시근로자 50인 이상(건설업 공사금액 50억 원 이상) 사업장 여부와 예상 과태료를 쉬운 말 3클릭으로 판정하고, 빈도(1~5)×강도(1~4) 위험성 등급을 계산하며, 회사 정보를 넣으면 위험성평가 실시규정·유해·위험요인 파악 및 위험성평가표·노동자 참여·결과 공유 확인 및 서명부 초안 3종이 브라우저 안에서 즉시 생성되는 무료 웹 도구(서버 전송 0건).",
+      "softwareVersion": "1.0",
+      "citation": "산업안전보건법 제36조 · 산업안전보건법 시행령 별표 35 · 산업안전보건법 시행규칙 제37조~제37조의4 · 사업장 위험성평가에 관한 지침(고용노동부고시 제2026-73호) · 고용노동부 보도자료(2026-12-27)",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "ComplianceChecker",
+      "operatingSystem": "모든 웹 브라우저 (PC·스마트폰)",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "2027 위험성평가 과태료 대상 3클릭 쉬운 판정기 (업종 → 규모 → 현재 상태)",
+        "법령 용어별 쉬운 말 한 줄 예시 (상시근로자 50인·노동자대표·위험성평가·특별지도기간)",
+        "2027-01-01 시행 및 2027-01-01~03-31 특별지도기간 실시간 D-day",
+        "과태료 항목별 최대 합계 미리 계산 (미실시 500/700/1,000만 원 등)",
+        "빈도(가능성 1~5) × 강도(중대성 1~4) 위험성 점수·등급·개선 우선순위 계산기",
+        "회사 정보 입력 → 서류 3종(실시규정·위험성평가표·노동자 참여·결과 공유 확인서) 자동 생성 미리보기",
+        "SAMPLE 워터마크 인쇄용 미리보기 및 노동자 참여·공유 확인서 텍스트 복사·저장",
+        "입력값 서버 전송 0건 (브라우저 전용 처리)"
+      ],
+      "publisher": { "@id": "https://secretpjh.github.io/risk-check/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://secretpjh.github.io/risk-check/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2027년부터 어떤 사업장이 위험성평가 과태료 부과 대상인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 1일부터 상시근로자 50인 이상 사업장(건설업은 공사금액 50억 원 이상)이 과태료 부과 대상입니다. 고용노동부는 2025년 12월 산재보험 가입 기준 전국 50인 이상 사업장이 56,390곳이라고 밝혔습니다. 상시근로자 50인 미만(건설업 공사금액 50억 원 미만) 사업장은 2028년 1월 1일부터 과태료가 부과됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "위험성평가를 하지 않으면 과태료는 얼마인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "위험성평가를 실시하지 않으면 1차 500만 원, 2차 700만 원, 3차 이상 1,000만 원입니다. 노동자·노동자대표 참여 또는 실시 일정·결과 공유 의무 위반은 1차 150만 원, 2차 300만 원, 3차 500만 원(일정·결과 중 하나만 알리지 않으면 100/200/300만 원), 결과 기록·보존 위반은 1차 50만 원, 2차 150만 원, 3차 300만 원입니다. 근거는 산업안전보건법 제175조와 같은 법 시행령 별표 35입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "사무직만 있는 사무실도 위험성평가 대상인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 업종·규모와 관계없이 노동자를 1명 이상 고용한 모든 사업장이 산업안전보건법 제36조에 따른 위험성평가 의무가 있습니다. 사무직만 있는 사업장도 포함됩니다. 다만 과태료 부과 시기는 상시근로자 50인 이상(건설업 공사금액 50억 원 이상)은 2027년 1월 1일, 50인 미만은 2028년 1월 1일부터입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년 1월 1일 이전에 위험성평가를 하지 않은 것도 과태료가 나오나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 과태료 규정은 2027년 1월 1일 이후의 위반 행위부터 적용되며, 시행일 이전 위반 행위에는 소급하여 부과하지 않습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년 1월 1일부터 3월 31일까지 특별지도기간에는 과태료를 내지 않나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "특별지도기간에는 노동자 미참여 등 명백한 의무 불이행이 확인되어도 먼저 사업주에게 시정기간을 부여하고, 이에 불응할 때 과태료를 부과합니다. 다만 중대재해가 발생한 사업장 등은 의무 위반이 확인되면 즉시 과태료를 부과합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "위험성평가는 얼마나 자주 실시해야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "최초평가를 실시한 뒤 매년 1회 이상 정기평가를 실시하고, 사업장 건설물의 설치·이전·변경·해체, 기계·기구·설비·원재료의 신규 도입·변경, 작업방법·절차 변경, 산업재해 발생 등의 사유가 있으면 관련 작업을 시작하기 전까지 수시평가를 실시해야 합니다(산업안전보건법 시행규칙 제37조). 매월 1회 이상 근로자가 참여하는 상시평가 방법도 인정됩니다(고시 제2026-73호 제16조)." }
+        },
+        {
+          "@type": "Question",
+          "name": "노동자 참여와 노동자대표 참여는 어떻게 해야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "해당 작업에 실제 종사하는 근로자를 유해·위험요인 파악, 위험성 결정, 개선대책 수립, 이행 후 확인 단계에 참여시켜야 합니다(사업장 순회 점검에 참여시키고 설문조사·면담 등을 병행). 근로자대표가 참여를 요구하면 사업주는 참여 일정·범위·방법을 협의하여 참여시켜야 합니다. 노동자대표가 없는 사업장은 대표를 별도로 선출할 필요가 없습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "위험성평가 결과는 어떻게 공유하고 얼마나 보관하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "실시 전에는 실시 일정을, 실시 후에는 파악한 유해·위험요인, 위험성 결정 결과, 개선대책 수립 내용 및 이행 결과를 안전보건교육, 설명회, 사업장 게시, 문서 전달, 전자적 방법 등으로 근로자에게 알려야 합니다(시행규칙 제37조의3). 결과는 실시 시기·담당자, 참여 근로자·근로자대표, 위 사항을 기록하여 개선대책 수립 완료 다음 날부터 3년간 보존해야 합니다(시행규칙 제37조의4)." }
+        },
+        {
+          "@type": "Question",
+          "name": "위험성평가 실시규정은 꼭 만들어야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "고시 제2026-73호 제19조에 따라 사업주는 최초평가 시 평가의 목적 및 방법, 평가담당자 및 책임자의 역할, 평가 시기, 근로자 및 근로자대표의 참여 방법, 근로자에 대한 공유 방법, 결과의 기록·보존 방법이 포함된 위험성평가 실시규정을 작성해 지속적으로 관리해야 합니다. 상시근로자 5인 미만(건설공사 1억 원 미만) 사업장은 이를 생략할 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "과태료가 감경되거나 가중되는 경우가 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "시행령 별표 35에 따라 상시근로자 50명 이상 100명 미만(건설업 40억 원 이상)은 100분의 90, 10명 이상 50명 미만(건설업 10억 원 이상)은 100분의 80, 10명 미만(건설업 3억 원 미만)은 100분의 70을 곱해 부과합니다. 최근 5년간 같은 위반으로 과태료 부과처분을 받은 경우 차수가 가중되며, 중대재해 발생 사업장 등에서 적발된 위반은 차수와 관계없이 3차 이상 금액이 부과됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "이 페이지는 고용노동부 공식 페이지인가요? 입력한 정보는 어디로 전송되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 이 페이지는 무료 참고 도구이며 고용노동부·한국산업안전보건공단의 공식 페이지가 아닙니다. 공식 기준은 고용노동부 보도자료, 국가법령정보센터 원문, 안전보건공단 안내서에서 확인하세요. 판정 답변, 계산 숫자, 서류 생성기에 입력한 회사명·근로자 수·이름은 브라우저 안에서만 처리되며 서버로 전송·저장하지 않습니다(전송 0 bytes)." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+
+:root{
+  color-scheme: light;
+  --bg:#f2f5fa;
+  --bg-grad: radial-gradient(1100px 420px at 50% -120px, #e3ecff 0%, rgba(227,236,255,0) 70%);
+  --surface:#ffffff;
+  --surface-2:#f7f9fc;
+  --ink:#0d1726;
+  --ink-2:#35435a;
+  --muted:#647085;
+  --line:#e2e8f1;
+  --line-2:#cfd8e6;
+  --brand:#1958f0;
+  --brand-2:#0e3fc4;
+  --brand-soft:#e9f0ff;
+  --brand-line:#b9cdfb;
+  --good:#067a4a;
+  --good-soft:#e4f6ed;
+  --good-line:#a9e0c2;
+  --warn:#92590a;
+  --warn-soft:#fdf1dc;
+  --warn-line:#f0d090;
+  --bad:#b91f2b;
+  --bad-soft:#fdecee;
+  --bad-line:#f2b6bc;
+  --burst:#c2410c;
+  --burst-soft:#fff1e8;
+  --burst-line:#f8c7a6;
+  --shadow: 0 1px 2px rgba(13,23,38,.05), 0 12px 32px -14px rgba(13,23,38,.18);
+  --shadow-sm: 0 1px 2px rgba(13,23,38,.06);
+  --radius:18px;
+  --radius-sm:12px;
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Noto Sans Mono CJK KR", monospace;
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#0a111e;
+  --bg-grad: radial-gradient(1100px 420px at 50% -120px, #14264a 0%, rgba(20,38,74,0) 70%);
+  --surface:#101a2b;
+  --surface-2:#0d1626;
+  --ink:#e8eef8;
+  --ink-2:#c4cfdf;
+  --muted:#90a0b6;
+  --line:#1d2a41;
+  --line-2:#2d3e5c;
+  --brand:#74a1ff;
+  --brand-2:#a5c2ff;
+  --brand-soft:#142443;
+  --brand-line:#2c4c8a;
+  --good:#58cb93;
+  --good-soft:#0f2a20;
+  --good-line:#1e523e;
+  --warn:#e3aa50;
+  --warn-soft:#2a2010;
+  --warn-line:#5a431c;
+  --bad:#f2838c;
+  --bad-soft:#2c1318;
+  --bad-line:#5c252d;
+  --burst:#fb923c;
+  --burst-soft:#2b1a0e;
+  --burst-line:#6b3f1f;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 16px 36px -16px rgba(0,0,0,.7);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#0a111e;
+    --bg-grad: radial-gradient(1100px 420px at 50% -120px, #14264a 0%, rgba(20,38,74,0) 70%);
+    --surface:#101a2b;
+    --surface-2:#0d1626;
+    --ink:#e8eef8;
+    --ink-2:#c4cfdf;
+    --muted:#90a0b6;
+    --line:#1d2a41;
+    --line-2:#2d3e5c;
+    --brand:#74a1ff;
+    --brand-2:#a5c2ff;
+    --brand-soft:#142443;
+    --brand-line:#2c4c8a;
+    --good:#58cb93;
+    --good-soft:#0f2a20;
+    --good-line:#1e523e;
+    --warn:#e3aa50;
+    --warn-soft:#2a2010;
+    --warn-line:#5a431c;
+    --bad:#f2838c;
+    --bad-soft:#2c1318;
+    --bad-line:#5c252d;
+    --burst:#fb923c;
+    --burst-soft:#2b1a0e;
+    --burst-line:#6b3f1f;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 16px 36px -16px rgba(0,0,0,.7);
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+  }
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:80px; }
+body{
+  margin:0;
+  font-family:var(--font);
+  font-size:16px;
+  line-height:1.6;
+  color:var(--ink);
+  background:var(--bg);
+  background-image:var(--bg-grad);
+  background-repeat:no-repeat;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{ line-height:1.28; letter-spacing:-.02em; margin:0; }
+p{ margin:0; }
+a{ color:var(--brand); text-decoration:none; }
+a:hover{ text-decoration:underline; }
+button,input,select{ font:inherit; color:inherit; }
+[hidden]{ display:none !important; }
+.wrap{ width:100%; max-width:1000px; margin:0 auto; padding:0 18px; }
+.sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{ display:flex; align-items:center; gap:14px; height:60px; }
+.brand{ display:flex; align-items:center; gap:9px; font-weight:800; letter-spacing:-.02em; color:var(--ink); font-size:15.5px; white-space:nowrap; }
+.brand:hover{ text-decoration:none; }
+.brand svg{ width:28px; height:28px; flex:0 0 auto; }
+.brand small{ font-weight:600; color:var(--muted); font-size:11.5px; margin-left:2px; letter-spacing:0; }
+.topnav{ margin-left:auto; display:flex; align-items:center; gap:4px; }
+.topnav a{ color:var(--ink-2); font-size:13.5px; font-weight:600; padding:7px 10px; border-radius:9px; white-space:nowrap; }
+.topnav a:hover{ background:var(--surface); text-decoration:none; color:var(--brand); }
+.theme-btn{ border:1px solid var(--line); background:var(--surface); border-radius:10px; width:36px; height:36px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; font-size:16px; flex:0 0 auto; }
+.theme-btn:hover{ border-color:var(--line-2); }
+
+/* ---------- hero ---------- */
+.hero{ padding:46px 0 14px; text-align:center; }
+.eyebrow{ display:inline-flex; flex-wrap:wrap; justify-content:center; gap:6px; font-size:12.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); border:1px solid var(--brand-line); padding:5px 12px; border-radius:999px; margin-bottom:16px; }
+.hero h1{ font-size:clamp(30px,5.4vw,48px); letter-spacing:-.035em; }
+.hero h1 .accent{ color:var(--brand); }
+.hero-lead{ max-width:720px; margin:16px auto 0; color:var(--ink-2); font-size:clamp(15px,2.1vw,17.5px); }
+.chips{ display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:18px; }
+.chip{ display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:var(--ink-2); background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:6px 12px; box-shadow:var(--shadow-sm); }
+.chip b{ color:var(--good); font-weight:800; }
+
+.dday-strip{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:26px; }
+.dday-cell{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-sm); padding:16px 14px; box-shadow:var(--shadow-sm); text-align:center; }
+.dday-num{ font-family:var(--mono); font-size:clamp(22px,3.6vw,30px); font-weight:800; letter-spacing:-.03em; color:var(--ink); line-height:1.1; }
+.dday-num.is-urgent{ color:var(--burst); }
+.dday-num.is-small{ color:var(--warn); }
+.dday-label{ font-size:12.5px; color:var(--muted); margin-top:5px; font-weight:600; }
+.dday-sub{ font-size:11.5px; color:var(--muted); margin-top:2px; }
+
+/* ---------- tabs ---------- */
+.tabs{ display:flex; gap:6px; background:var(--surface-2); border:1px solid var(--line); border-radius:14px; padding:5px; margin:30px 0 18px; }
+.tab-btn{ flex:1; border:0; background:transparent; padding:11px 10px; border-radius:10px; font-weight:700; font-size:14.5px; color:var(--ink-2); cursor:pointer; transition:background .15s, color .15s; }
+.tab-btn:hover{ color:var(--brand); }
+.tab-btn[aria-selected="true"]{ background:var(--surface); color:var(--brand); box-shadow:var(--shadow-sm); }
+
+/* ---------- cards ---------- */
+.card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); }
+
+/* ---------- wizard ---------- */
+.wizard{ padding:22px clamp(16px,3.2vw,30px) 24px; }
+.wiz-top{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.wiz-step-label{ font-size:13px; font-weight:700; color:var(--muted); font-family:var(--mono); }
+.wiz-dots{ display:flex; gap:6px; }
+.wiz-dots span{ width:8px; height:8px; border-radius:50%; background:var(--line-2); }
+.wiz-dots span.done{ background:var(--brand-line); }
+.wiz-dots span.on{ background:var(--brand); transform:scale(1.15); }
+.wiz-progress{ height:4px; background:var(--surface-2); border-radius:99px; overflow:hidden; margin:12px 0 22px; border:1px solid var(--line); }
+.wiz-progress span{ display:block; height:100%; width:16.6%; background:var(--brand); border-radius:99px; transition:width .25s ease; }
+.step{ display:none; }
+.step.is-active{ display:block; animation:fade .18s ease; }
+@keyframes fade{ from{ opacity:0; transform:translateY(4px);} to{ opacity:1; transform:none;} }
+.q-title{ font-size:clamp(19px,2.6vw,23px); letter-spacing:-.03em; }
+.q-hint{ color:var(--muted); font-size:13.5px; margin-top:8px; line-height:1.55; }
+.q-hint strong{ color:var(--ink-2); }
+.q-subtitle{ font-size:15.5px; margin-top:20px; }
+.subq{ margin-top:18px; padding-top:18px; border-top:1px dashed var(--line-2); }
+.options{ display:grid; gap:9px; margin-top:16px; }
+.options-row{ grid-template-columns:1fr 1fr; }
+.opt{ position:relative; display:flex; align-items:flex-start; gap:10px; border:1.5px solid var(--line); background:var(--surface); border-radius:13px; padding:13px 14px; cursor:pointer; transition:border-color .12s, background .12s, box-shadow .12s; }
+.opt:hover{ border-color:var(--brand-line); }
+.opt input{ position:absolute; opacity:0; pointer-events:none; }
+.opt-mark{ flex:0 0 auto; width:20px; height:20px; border-radius:50%; border:2px solid var(--line-2); margin-top:2px; display:inline-flex; align-items:center; justify-content:center; font-size:12px; color:transparent; transition:all .12s; }
+.opt.is-box .opt-mark{ border-radius:6px; }
+.opt input:checked ~ .opt-mark{ background:var(--brand); border-color:var(--brand); color:#fff; }
+.opt input:checked ~ .opt-mark::after{ content:"✓"; font-weight:900; font-size:12px; }
+.opt input:focus-visible ~ .opt-mark{ outline:2px solid var(--brand); outline-offset:2px; }
+.opt:has(input:checked){ border-color:var(--brand); background:var(--brand-soft); box-shadow:0 0 0 1px var(--brand) inset; }
+.opt-body{ display:flex; flex-direction:column; gap:1px; }
+.opt-title{ font-weight:700; font-size:15px; letter-spacing:-.01em; }
+.opt-desc{ font-size:12.5px; color:var(--muted); line-height:1.45; }
+.quick-row{ display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+.quick-btn{ border:1px dashed var(--line-2); background:transparent; border-radius:999px; padding:7px 13px; font-size:13px; font-weight:600; color:var(--ink-2); cursor:pointer; }
+.quick-btn:hover{ border-color:var(--brand); color:var(--brand); }
+.quick-btn[aria-pressed="true"]{ border-style:solid; border-color:var(--brand); background:var(--brand-soft); color:var(--brand); }
+.wiz-actions{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:24px; padding-top:18px; border-top:1px solid var(--line); }
+.wiz-note{ font-size:12px; color:var(--muted); }
+
+/* ---------- buttons ---------- */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px; border-radius:12px; padding:11px 18px; font-weight:700; font-size:14.5px; border:1px solid transparent; cursor:pointer; text-align:center; transition:background .12s, border-color .12s, transform .08s; }
+.btn:active{ transform:translateY(1px); }
+.btn-primary{ background:var(--brand); color:#fff; border-color:var(--brand); }
+.btn-primary:hover{ background:var(--brand-2); text-decoration:none; }
+.btn-ghost{ background:var(--surface); color:var(--ink); border-color:var(--line-2); }
+.btn-ghost:hover{ border-color:var(--brand); color:var(--brand); text-decoration:none; }
+.btn-quiet{ background:transparent; color:var(--muted); border-color:transparent; padding-left:10px; padding-right:10px; }
+.btn-quiet:hover{ color:var(--ink); }
+.btn:disabled,.btn[aria-disabled="true"]{ opacity:.45; cursor:not-allowed; pointer-events:none; }
+.btn-block{ width:100%; }
+
+/* ---------- result ---------- */
+.result{ margin-top:4px; }
+.result-card{ overflow:hidden; }
+.verdict{ padding:24px clamp(16px,3.2vw,30px) 20px; border-bottom:1px solid var(--line); position:relative; }
+.verdict::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:6px; background:var(--brand); }
+.result[data-outcome="target"] .verdict::before{ background:var(--burst); }
+.result[data-outcome="small"] .verdict::before{ background:var(--warn); }
+.result[data-outcome="check"] .verdict::before{ background:var(--warn); }
+.result[data-outcome="none"] .verdict::before{ background:var(--good); }
+.verdict-badge{ display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:800; padding:4px 11px; border-radius:999px; letter-spacing:.01em; }
+.result[data-outcome="target"] .verdict-badge{ background:var(--burst-soft); color:var(--burst); border:1px solid var(--burst-line); }
+.result[data-outcome="small"] .verdict-badge,
+.result[data-outcome="check"] .verdict-badge{ background:var(--warn-soft); color:var(--warn); border:1px solid var(--warn-line); }
+.result[data-outcome="none"] .verdict-badge{ background:var(--good-soft); color:var(--good); border:1px solid var(--good-line); }
+.verdict-title{ font-size:clamp(23px,3.6vw,32px); letter-spacing:-.035em; margin-top:12px; }
+.result[data-outcome="target"] .verdict-title{ color:var(--burst); }
+.result[data-outcome="small"] .verdict-title,
+.result[data-outcome="check"] .verdict-title{ color:var(--warn); }
+.result[data-outcome="none"] .verdict-title{ color:var(--good); }
+.verdict-sub{ margin-top:10px; color:var(--ink-2); font-size:15px; max-width:760px; }
+.dday-box{ display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-top:16px; padding:12px 16px; border-radius:12px; background:var(--surface-2); border:1px solid var(--line); }
+.dday-box .dd-n{ font-family:var(--mono); font-weight:800; font-size:26px; letter-spacing:-.03em; color:var(--ink); }
+.dday-box .dd-l{ font-size:13px; color:var(--muted); font-weight:600; }
+.result-body{ padding:22px clamp(16px,3.2vw,30px) 26px; display:grid; gap:22px; }
+.r-block h3{ font-size:16px; letter-spacing:-.02em; display:flex; align-items:center; gap:7px; }
+.r-block h3 .ic{ width:22px; height:22px; border-radius:7px; display:inline-flex; align-items:center; justify-content:center; font-size:12px; background:var(--brand-soft); color:var(--brand); font-weight:800; }
+.reason-list{ list-style:none; margin:12px 0 0; padding:0; display:grid; gap:7px; }
+.reason-list li{ display:flex; gap:10px; align-items:flex-start; font-size:14px; line-height:1.5; padding:9px 12px; border-radius:10px; background:var(--surface-2); border:1px solid var(--line); }
+.reason-list .st{ flex:0 0 auto; width:20px; height:20px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:11px; font-weight:900; margin-top:1px; }
+.reason-list li.hit .st{ background:var(--brand); color:#fff; }
+.reason-list li.miss .st{ background:var(--line-2); color:var(--surface); }
+.reason-list li.check .st{ background:var(--warn-soft); color:var(--warn); border:1px solid var(--warn-line); }
+.reason-list li.note .st{ background:var(--warn-soft); color:var(--warn); border:1px solid var(--warn-line); }
+.reason-list li.check{ border-color:var(--warn-line); background:var(--warn-soft); }
+.reason-list .r-label{ font-weight:700; }
+.reason-list .r-detail{ color:var(--muted); font-size:12.5px; display:block; }
+.todo-list{ margin:10px 0 0; padding-left:20px; display:grid; gap:6px; font-size:14px; color:var(--ink-2); }
+.todo-list li::marker{ color:var(--brand); font-weight:800; }
+.roadmap{ list-style:none; margin:12px 0 0; padding:0; display:grid; gap:8px; }
+.roadmap li{ display:grid; grid-template-columns:82px 1fr; gap:12px; align-items:start; padding:11px 12px; border:1px solid var(--line); border-radius:11px; background:var(--surface); }
+.rm-m{ font-family:var(--mono); font-weight:800; font-size:13px; color:var(--brand); background:var(--brand-soft); border:1px solid var(--brand-line); border-radius:8px; text-align:center; padding:4px 0; white-space:nowrap; }
+.roadmap strong{ font-size:14px; }
+.roadmap p{ font-size:12.5px; color:var(--muted); margin-top:2px; line-height:1.5; }
+.law-box{ font-size:12.5px; color:var(--muted); line-height:1.6; background:var(--surface-2); border:1px solid var(--line); border-radius:11px; padding:12px 14px; }
+.law-box strong{ color:var(--ink-2); }
+.result-actions{ display:flex; flex-wrap:wrap; gap:8px; }
+
+/* ---------- CTA ---------- */
+.cta{ position:relative; border-radius:var(--radius); border:1px solid var(--brand-line); background:linear-gradient(180deg, var(--brand-soft), var(--surface) 70%); padding:20px clamp(16px,3.2vw,26px); }
+.cta-tag{ display:inline-flex; font-size:12px; font-weight:800; color:var(--brand); background:var(--surface); border:1px solid var(--brand-line); border-radius:999px; padding:4px 10px; }
+.cta h3{ font-size:19px; letter-spacing:-.03em; margin-top:10px; }
+.cta p{ font-size:14px; color:var(--ink-2); margin-top:7px; }
+.cta-actions{ display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.cta-fine{ font-size:12px !important; color:var(--muted) !important; margin-top:10px !important; }
+.ext-links{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.ext-link{ display:inline-flex; align-items:center; gap:5px; font-size:13px; font-weight:600; padding:7px 12px; border-radius:10px; border:1px solid var(--line); background:var(--surface); color:var(--ink-2); }
+.ext-link:hover{ border-color:var(--brand); color:var(--brand); text-decoration:none; }
+
+/* ---------- ratio calc ---------- */
+.ratio-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.ratio-card{ padding:20px 18px; }
+.ratio-card h3{ font-size:17px; letter-spacing:-.02em; }
+.ratio-card .sub{ font-size:12.5px; color:var(--muted); margin-top:4px; }
+.ratio-form{ display:grid; gap:10px; margin-top:14px; }
+.field{ display:grid; gap:4px; }
+.field label{ font-size:12.5px; font-weight:700; color:var(--ink-2); }
+.field .unit{ font-weight:500; color:var(--muted); }
+.field input{ width:100%; border:1.5px solid var(--line-2); background:var(--surface); border-radius:11px; padding:11px 12px; font-size:16px; font-family:var(--mono); text-align:right; }
+.field input:focus{ outline:none; border-color:var(--brand); box-shadow:0 0 0 3px var(--brand-soft); }
+.ratio-out{ margin-top:14px; padding:14px; border-radius:12px; background:var(--surface-2); border:1px solid var(--line); }
+.ratio-num{ font-family:var(--mono); font-weight:800; font-size:clamp(28px,5vw,38px); letter-spacing:-.03em; color:var(--brand); line-height:1.1; }
+.ratio-formula{ font-size:12px; color:var(--muted); margin-top:5px; font-family:var(--mono); }
+.bar{ position:relative; height:10px; background:var(--line); border-radius:99px; overflow:hidden; margin-top:12px; }
+.bar > span{ position:absolute; left:0; top:0; bottom:0; width:0; background:var(--brand); border-radius:99px; transition:width .25s ease; }
+.ratio-warn{ margin-top:10px; font-size:12.5px; line-height:1.5; border-radius:10px; padding:9px 11px; background:var(--warn-soft); color:var(--warn); border:1px solid var(--warn-line); }
+.ratio-ok{ margin-top:10px; font-size:12.5px; line-height:1.5; color:var(--muted); }
+.calc-note{ margin-top:14px; font-size:12.5px; color:var(--muted); line-height:1.6; }
+
+/* ---------- changes / info grid ---------- */
+.section-head{ margin:34px 0 14px; }
+.section-head h2{ font-size:clamp(20px,3vw,26px); letter-spacing:-.03em; }
+.section-head p{ font-size:14px; color:var(--muted); margin-top:6px; }
+.info-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.info-card{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:14px; box-shadow:var(--shadow-sm); }
+.info-card .k{ font-size:11.5px; font-weight:800; color:var(--brand); letter-spacing:.02em; }
+.info-card h3{ font-size:14.5px; margin-top:6px; letter-spacing:-.02em; }
+.info-card p{ font-size:12.5px; color:var(--muted); margin-top:5px; line-height:1.5; }
+
+/* ---------- FAQ ---------- */
+.faq{ display:grid; gap:8px; }
+.faq details{ background:var(--surface); border:1px solid var(--line); border-radius:13px; overflow:hidden; }
+.faq summary{ list-style:none; cursor:pointer; padding:14px 16px; font-weight:700; font-size:15px; display:flex; gap:10px; align-items:flex-start; }
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::before{ content:"Q"; flex:0 0 auto; width:22px; height:22px; border-radius:7px; background:var(--brand-soft); color:var(--brand); font-size:12px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; margin-top:1px; }
+.faq details[open] summary{ border-bottom:1px solid var(--line); }
+.faq .a{ padding:13px 16px 15px 48px; font-size:14px; color:var(--ink-2); line-height:1.65; }
+.faq .a a{ font-weight:600; }
+
+/* ---------- footer ---------- */
+.site-footer{ margin-top:48px; border-top:1px solid var(--line); background:var(--surface-2); padding:26px 0 40px; }
+.footer-inner{ display:grid; gap:8px; font-size:12.5px; color:var(--muted); line-height:1.65; }
+.footer-inner strong{ color:var(--ink-2); }
+.footer-links{ display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:6px; }
+.footer-links a{ color:var(--ink-2); font-weight:600; }
+
+/* ---------- v2: 쉬운 판정 ---------- */
+.fast-box{ margin-top:14px; padding:14px 16px; border-radius:13px; background:var(--brand-soft); border:1.5px solid var(--brand-line); }
+.fast-box .fast-title{ font-size:12.5px; font-weight:800; color:var(--brand); letter-spacing:.01em; }
+.fast-box p{ font-size:14.5px; color:var(--ink); margin-top:5px; line-height:1.55; }
+.fast-box p strong{ color:var(--brand-2); }
+.fast-box .fast-sub{ font-size:12.5px; color:var(--muted); }
+.easy-line{ display:flex; align-items:flex-start; gap:8px; margin-top:10px; padding:9px 12px; border-radius:10px; background:var(--good-soft); border:1px solid var(--good-line); font-size:13.5px; color:var(--ink-2); line-height:1.5; }
+.easy-tag{ flex:0 0 auto; font-size:11px; font-weight:800; color:var(--good); background:var(--surface); border:1px solid var(--good-line); border-radius:999px; padding:2px 8px; margin-top:1px; white-space:nowrap; }
+.fast-final{ margin:0 0 14px; padding:10px 13px; border-radius:11px; background:var(--brand-soft); border:1px solid var(--brand-line); font-size:13.5px; color:var(--ink-2); }
+.extra-fold{ margin-top:20px; border:1px dashed var(--line-2); border-radius:12px; background:var(--surface-2); overflow:hidden; }
+.extra-fold summary{ cursor:pointer; list-style:none; padding:12px 14px; font-size:13.5px; font-weight:700; color:var(--ink-2); display:flex; align-items:center; gap:8px; }
+.extra-fold summary::-webkit-details-marker{ display:none; }
+.extra-fold summary::before{ content:"＋"; flex:0 0 auto; width:20px; height:20px; border-radius:6px; background:var(--brand-soft); color:var(--brand); display:inline-flex; align-items:center; justify-content:center; font-weight:800; font-size:13px; }
+.extra-fold[open] summary::before{ content:"−"; }
+.extra-fold[open] summary{ border-bottom:1px dashed var(--line-2); }
+.extra-body{ padding:4px 14px 16px; display:grid; gap:16px; }
+.extra-note{ font-size:12.5px; color:var(--muted); line-height:1.55; margin-top:10px; }
+.extra-q h4{ font-size:14px; letter-spacing:-.01em; }
+.extra-q .options{ margin-top:8px; }
+
+/* ---------- v2: 문서 자동 생성기 ---------- */
+.gen-intro{ padding:18px clamp(16px,3vw,24px); margin-bottom:14px; }
+.gen-intro h2{ font-size:clamp(18px,2.6vw,22px); letter-spacing:-.03em; }
+.gen-intro p{ font-size:13.5px; color:var(--ink-2); margin-top:6px; line-height:1.6; }
+.gen-grid{ display:grid; grid-template-columns:minmax(0,360px) minmax(0,1fr); gap:14px; align-items:start; }
+.gen-form{ padding:18px; display:grid; gap:14px; position:sticky; top:74px; }
+.gen-form-head{ display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.gen-form-head h3{ font-size:16px; letter-spacing:-.02em; }
+.gen-form fieldset{ border:0; border-top:1px solid var(--line); margin:0; padding:12px 0 0; display:grid; gap:10px; min-width:0; }
+.gen-form legend{ padding:0; font-size:12.5px; font-weight:800; color:var(--brand); letter-spacing:.01em; }
+.gen-two{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.gen-form .field input,.gen-form .field select{ width:100%; border:1.5px solid var(--line-2); background:var(--surface); border-radius:11px; padding:10px 11px; font-size:15px; }
+.gen-form .field input[type="number"]{ font-family:var(--mono); text-align:right; }
+.gen-form .field input:focus,.gen-form .field select:focus{ outline:none; border-color:var(--brand); box-shadow:0 0 0 3px var(--brand-soft); }
+.gen-ratio{ font-size:13px; color:var(--ink-2); background:var(--surface-2); border:1px solid var(--line); border-radius:10px; padding:8px 11px; font-family:var(--mono); }
+.gen-ratio strong{ font-size:17px; color:var(--brand); }
+.gen-ratio.is-warn{ background:var(--warn-soft); border-color:var(--warn-line); color:var(--warn); }
+.gen-ratio.is-warn strong{ color:var(--warn); }
+.gen-note{ font-family:var(--font); font-weight:700; font-size:12px; }
+.gen-checks{ display:grid; grid-template-columns:1fr 1fr; gap:6px 10px; }
+.gen-check{ display:flex; align-items:center; gap:7px; font-size:13px; color:var(--ink-2); cursor:pointer; padding:6px 8px; border:1px solid var(--line); border-radius:9px; background:var(--surface); }
+.gen-check:has(input:checked){ border-color:var(--brand-line); background:var(--brand-soft); }
+.gen-check input{ accent-color:var(--brand); width:15px; height:15px; flex:0 0 auto; }
+.gen-privacy{ font-size:12.5px; color:var(--good); background:var(--good-soft); border:1px solid var(--good-line); border-radius:10px; padding:9px 11px; line-height:1.5; }
+.gen-preview{ display:grid; gap:12px; min-width:0; }
+.gen-preview-head{ display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.gen-preview-head h3{ font-size:16px; letter-spacing:-.02em; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.sample-pill{ font-size:11px; font-weight:800; letter-spacing:.04em; color:var(--warn); background:var(--warn-soft); border:1px solid var(--warn-line); border-radius:999px; padding:2px 9px; }
+.gen-preview-note{ font-size:12.5px; color:var(--muted); line-height:1.55; }
+.doc-paper{ position:relative; overflow:hidden; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:18px 18px 16px; box-shadow:var(--shadow-sm); min-width:0; }
+.doc-paper::before{ content:"SAMPLE · 자가준비 초안"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%) rotate(-24deg); font-size:clamp(20px,3.2vw,34px); font-weight:900; letter-spacing:.03em; color:var(--ink); opacity:.07; white-space:nowrap; pointer-events:none; z-index:0; user-select:none; -webkit-user-select:none; }
+.doc-paper > *{ position:relative; z-index:1; }
+.doc-flag{ position:absolute; right:12px; top:12px; z-index:2; font-size:10px; font-weight:800; letter-spacing:.08em; color:var(--warn); background:var(--warn-soft); border:1px solid var(--warn-line); border-radius:6px; padding:2px 7px; }
+.doc-kicker{ font-size:11.5px; font-weight:800; color:var(--brand); letter-spacing:.02em; padding-right:64px; }
+.doc-title{ font-size:18px; letter-spacing:-.02em; margin-top:4px; padding-right:64px; }
+.doc-title small{ font-size:12px; font-weight:600; color:var(--muted); }
+.doc-meta{ display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:8px; font-size:12px; color:var(--muted); }
+.doc-meta b{ color:var(--ink-2); font-weight:700; }
+.doc-scroll{ overflow-x:auto; margin-top:10px; }
+.doc-table{ width:100%; border-collapse:collapse; font-size:12.5px; min-width:300px; }
+.doc-table th,.doc-table td{ border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+.doc-table th{ background:var(--surface-2); font-weight:700; color:var(--ink-2); white-space:nowrap; }
+.doc-table td.num{ font-family:var(--mono); text-align:right; white-space:nowrap; }
+.doc-table .hit{ color:var(--good); font-weight:700; }
+.doc-table .miss{ color:var(--muted); }
+.doc-sub{ font-size:12.5px; font-weight:700; color:var(--ink-2); margin-top:12px; }
+.doc-list{ margin:6px 0 0; padding-left:18px; font-size:12px; color:var(--ink-2); line-height:1.55; display:grid; gap:3px; }
+.doc-letter{ margin:10px 0 0; white-space:pre-wrap; word-break:keep-all; overflow-wrap:anywhere; font-family:var(--mono); font-size:12px; line-height:1.65; color:var(--ink); background:var(--surface-2); border:1px solid var(--line); border-radius:10px; padding:12px 13px; }
+.doc-sign-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; }
+.doc-sign{ border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:12px; color:var(--ink-2); line-height:1.6; }
+.doc-sign b{ display:block; font-size:12.5px; color:var(--ink); }
+.doc-sign .line{ display:inline-block; min-width:110px; border-bottom:1px solid var(--line-2); }
+.doc-fine{ margin-top:12px; font-size:11px; color:var(--muted); line-height:1.55; }
+.doc-actions{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:12px; }
+.copy-status{ font-size:12px; color:var(--good); font-weight:600; }
+.btn-sm{ padding:7px 12px; font-size:12.5px; border-radius:10px; }
+.buy-box{ margin-top:16px; padding:20px clamp(16px,3vw,26px); border-radius:var(--radius); border:1.5px solid var(--brand-line); background:linear-gradient(180deg, var(--brand-soft), var(--surface) 75%); display:grid; gap:8px; }
+.buy-box h3{ font-size:19px; letter-spacing:-.03em; }
+.buy-box p{ font-size:14px; color:var(--ink-2); }
+.secure-badge{ display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:800; color:var(--good); background:var(--good-soft); border:1.5px solid var(--good-line); border-radius:11px; padding:10px 13px; margin-top:4px; justify-self:start; }
+
+@media (max-width:960px){
+  .gen-grid{ grid-template-columns:1fr; }
+  .gen-form{ position:static; }
+}
+@media (max-width:760px){
+  .tabs{ gap:4px; padding:4px; }
+  .tab-btn{ font-size:12px; padding:9px 4px; line-height:1.3; }
+  .gen-two{ grid-template-columns:1fr; }
+  .gen-checks{ grid-template-columns:1fr; }
+  .doc-sign-row{ grid-template-columns:1fr; }
+  .doc-paper{ padding:15px 13px 13px; }
+}
+@media print{
+  .topbar,.hero,.tabs,#panelChecker,#panelRatio,#changes,#faq,#sources,.site-footer,.gen-intro,.gen-form,.buy-box,.gen-preview-head,.gen-preview-note,.doc-actions,.no-print{ display:none !important; }
+  body{ background:#fff !important; background-image:none !important; }
+  .wrap{ max-width:none; padding:0; }
+  .gen-grid{ display:block; }
+  .doc-paper{ break-inside:avoid; page-break-inside:avoid; border:1px solid #9aa4b5; box-shadow:none; margin-bottom:12px; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .doc-paper::before{ opacity:.13; }
+  .doc-letter{ background:#fff; }
+}
+
+@media (max-width:760px){
+  .topnav{ display:none; }
+  .dday-strip{ grid-template-columns:1fr; gap:8px; }
+  .dday-cell{ display:flex; align-items:baseline; justify-content:center; gap:10px; padding:11px 12px; }
+  .dday-label{ margin-top:0; }
+  .dday-sub{ display:none; }
+  .options-row{ grid-template-columns:1fr; }
+  .ratio-grid{ grid-template-columns:1fr; }
+  .info-grid{ grid-template-columns:1fr 1fr; }
+  .roadmap li{ grid-template-columns:70px 1fr; gap:9px; }
+  .faq .a{ padding-left:16px; }
+  .wiz-actions{ flex-wrap:wrap; }
+  .wiz-actions .wiz-note{ order:3; width:100%; }
+}
+@media (max-width:420px){
+  .info-grid{ grid-template-columns:1fr; }
+  .brand small{ display:none; }
+  .hero{ padding-top:30px; }
+}
+@media (prefers-reduced-motion: reduce){
+  *{ animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+}
+
+
+.pen-first{ display:inline-block; margin-left:10px; }
+.gen-form .field input[type="text"]{ text-align:left; }
+/* ================= risk-check additions ================= */
+.result[data-outcome="liable"] .verdict::before{ background:var(--burst); }
+.result[data-outcome="deferred"] .verdict::before{ background:var(--warn); }
+.result[data-outcome="ready"] .verdict::before{ background:var(--good); }
+.result[data-outcome="liable"] .verdict-badge{ background:var(--burst-soft); color:var(--burst); border:1px solid var(--burst-line); }
+.result[data-outcome="deferred"] .verdict-badge{ background:var(--warn-soft); color:var(--warn); border:1px solid var(--warn-line); }
+.result[data-outcome="ready"] .verdict-badge{ background:var(--good-soft); color:var(--good); border:1px solid var(--good-line); }
+.result[data-outcome="liable"] .verdict-title{ color:var(--burst); }
+.result[data-outcome="deferred"] .verdict-title{ color:var(--warn); }
+.result[data-outcome="ready"] .verdict-title{ color:var(--good); }
+
+.verdict-badge.quiet{ background:var(--brand-soft) !important; color:var(--brand) !important; border:1px solid var(--brand-line) !important; }
+
+/* 과태료 요약 */
+.pen-box{ border:1px solid var(--line); border-radius:13px; overflow:hidden; background:var(--surface); }
+.pen-head{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap; padding:13px 15px; background:var(--surface-2); border-bottom:1px solid var(--line); }
+.pen-head .pen-k{ font-size:12.5px; font-weight:800; color:var(--muted); }
+.pen-total{ font-family:var(--mono); font-weight:800; font-size:clamp(24px,4vw,32px); letter-spacing:-.03em; color:var(--ink); line-height:1.1; }
+.result[data-outcome="liable"] .pen-total{ color:var(--burst); }
+.pen-total small{ font-size:12px; font-weight:700; color:var(--muted); letter-spacing:0; margin-left:4px; }
+.pen-first{ font-size:12.5px; color:var(--muted); font-weight:600; }
+.pen-box .doc-scroll{ margin-top:0; }
+.pen-table{ width:100%; border-collapse:collapse; font-size:13px; min-width:480px; }
+.pen-table th,.pen-table td{ border-bottom:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+.pen-table thead th{ background:var(--surface-2); font-weight:700; color:var(--ink-2); font-size:12px; white-space:nowrap; }
+.pen-table td.num,.pen-table th.num{ font-family:var(--mono); text-align:right; white-space:nowrap; }
+.pen-table tfoot td{ font-weight:800; background:var(--brand-soft); border-bottom:0; }
+.pen-table .law-s{ display:block; font-size:11.5px; color:var(--muted); font-weight:500; }
+.pen-note{ font-size:12px; color:var(--muted); line-height:1.6; margin-top:10px; }
+.pen-note strong{ color:var(--ink-2); }
+
+/* 위험도 계산기 */
+.grade{ display:inline-flex; align-items:center; gap:4px; font-size:12px; font-weight:800; border-radius:999px; padding:2px 9px; white-space:nowrap; border:1px solid transparent; }
+.gride-low{ background:var(--good-soft); color:var(--good); border-color:var(--good-line); }
+.gride-mid{ background:var(--brand-soft); color:var(--brand); border-color:var(--brand-line); }
+.gride-high{ background:var(--warn-soft); color:var(--warn); border-color:var(--warn-line); }
+.gride-very{ background:var(--bad-soft); color:var(--bad); border-color:var(--bad-line); }
+.grade-legend{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:14px; }
+.grade-legend div{ border:1px solid var(--line); background:var(--surface); border-radius:11px; padding:10px 11px; font-size:12px; color:var(--muted); line-height:1.5; }
+.grade-legend b{ display:block; font-size:13px; margin-bottom:2px; }
+.grade-legend .rng{ font-family:var(--mono); font-size:11.5px; color:var(--ink-2); font-weight:700; }
+.risk-card{ padding:18px clamp(14px,2.6vw,22px) 20px; }
+.risk-card h3{ font-size:18px; letter-spacing:-.02em; }
+.risk-card .sub{ font-size:13px; color:var(--muted); margin-top:5px; }
+.risk-tools{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:14px; }
+.risk-tools select{ border:1.5px solid var(--line-2); background:var(--surface); border-radius:10px; padding:8px 10px; font-size:13.5px; }
+.risk-tools .spacer{ flex:1 1 auto; }
+.risk-scroll{ overflow-x:auto; margin-top:14px; border:1px solid var(--line); border-radius:12px; }
+.risk-table{ width:100%; border-collapse:collapse; font-size:13px; min-width:760px; }
+.risk-table th,.risk-table td{ border-bottom:1px solid var(--line); padding:8px 8px; text-align:left; vertical-align:middle; }
+.risk-table thead th{ background:var(--surface-2); font-size:12px; color:var(--ink-2); font-weight:700; white-space:nowrap; }
+.risk-table tr:last-child td{ border-bottom:0; }
+.risk-table td.num,.risk-table th.num{ text-align:center; }
+.risk-table input[type="text"]{ width:100%; min-width:180px; border:1.5px solid var(--line-2); background:var(--surface); border-radius:9px; padding:8px 9px; font-size:13.5px; }
+.risk-table input[type="text"]:focus{ outline:none; border-color:var(--brand); box-shadow:0 0 0 3px var(--brand-soft); }
+.risk-table select{ border:1.5px solid var(--line-2); background:var(--surface); border-radius:9px; padding:7px 6px; font-size:13.5px; font-family:var(--mono); }
+.risk-table select:focus{ outline:none; border-color:var(--brand); }
+.risk-score{ font-family:var(--mono); font-weight:800; font-size:16px; }
+.risk-prio{ display:inline-flex; align-items:center; justify-content:center; min-width:26px; height:24px; padding:0 7px; border-radius:8px; background:var(--surface-2); border:1px solid var(--line); font-family:var(--mono); font-weight:800; font-size:12.5px; color:var(--ink-2); }
+.risk-prio.is-top{ background:var(--burst-soft); color:var(--burst); border-color:var(--burst-line); }
+.risk-del{ border:1px solid var(--line); background:var(--surface); border-radius:8px; width:28px; height:28px; cursor:pointer; color:var(--muted); font-size:13px; }
+.risk-del:hover{ border-color:var(--bad-line); color:var(--bad); }
+.risk-summary{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:14px; }
+.risk-kpi{ border:1px solid var(--line); background:var(--surface-2); border-radius:12px; padding:12px 13px; }
+.risk-kpi .k{ font-size:11.5px; font-weight:800; color:var(--muted); }
+.risk-kpi .v{ font-size:18px; font-weight:800; letter-spacing:-.02em; margin-top:4px; }
+.risk-kpi .s{ font-size:11.5px; color:var(--muted); margin-top:2px; }
+.risk-top-list{ margin:10px 0 0; padding-left:20px; display:grid; gap:5px; font-size:13.5px; color:var(--ink-2); }
+.risk-top-list li::marker{ color:var(--brand); font-weight:800; }
+.risk-top-list b{ font-family:var(--mono); }
+
+/* 서류 생성기 확장 */
+.gen-item-add{ display:flex; gap:6px; margin-top:4px; }
+.gen-item-add input{ flex:1 1 auto; min-width:0; border:1.5px solid var(--line-2); background:var(--surface); border-radius:10px; padding:8px 10px; font-size:13px; }
+.gen-item-add button{ flex:0 0 auto; }
+.doc-article{ margin-top:8px; font-size:12.5px; color:var(--ink-2); line-height:1.6; }
+.doc-article b{ color:var(--ink); }
+.doc-eval-sum{ margin-top:10px; font-size:12px; color:var(--ink-2); background:var(--surface-2); border:1px solid var(--line); border-radius:10px; padding:9px 11px; line-height:1.55; }
+.doc-eval-sum strong{ color:var(--ink); }
+.doc-sign-table{ width:100%; border-collapse:collapse; font-size:12px; min-width:420px; margin-top:8px; }
+.doc-sign-table th,.doc-sign-table td{ border:1px solid var(--line); padding:7px 8px; text-align:left; }
+.doc-sign-table th{ background:var(--surface-2); font-weight:700; color:var(--ink-2); white-space:nowrap; }
+.doc-sign-table td{ height:30px; }
+.doc-check-row{ display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:8px; font-size:12px; color:var(--ink-2); }
+.doc-check-row span::before{ content:"☑ "; color:var(--brand); font-weight:800; }
+.gen-cyc-note{ font-size:11.5px; color:var(--muted); line-height:1.5; }
+
+@media (max-width:760px){
+  .grade-legend{ grid-template-columns:1fr 1fr; }
+  .risk-summary{ grid-template-columns:1fr 1fr; }
+  .pen-head{ padding:11px 12px; }
+}
+
+@media print{
+  #panelGrade,#penalty,#changes{ display:none !important; }
+}
+
+.reason-list li.hit .st{ background:var(--burst) !important; }
+</style>
+</head>
+<body id="top">
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="2027 위험성평가 과태료 판정기 홈">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1958f0"/><path d="M32 12 55 51H9L32 12Z" fill="#fff" opacity=".96"/><rect x="29.4" y="25" width="5.2" height="15" rx="2.6" fill="#1958f0"/><circle cx="32" cy="45.5" r="3.1" fill="#1958f0"/></svg>
+      <span>위험성평가 체크 <small>RISK CHECK</small></span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="#checker">쉬운 대상 판정</a>
+      <a href="#grade">위험도 계산</a>
+      <a href="#generator">서류 자동 생성</a>
+      <a href="#penalty">과태료 기준</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="다크/라이트 모드 전환" title="다크/라이트 모드 전환">🌙</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="eyebrow">산업안전보건법 제36조 · 시행령 별표 35 · 고용노동부 보도자료 2026-12-27 · 법령 기준일 2026-12-30</div>
+    <h1>2027 <span class="accent">위험성평가 과태료</span><br>대상 판정기</h1>
+    <p class="hero-lead">2027년 1월 1일부터 <strong>상시근로자 50인 이상(건설업 공사금액 50억 원 이상)</strong> 사업장은 위험성평가 의무 위반 시 과태료가 부과됩니다(미실시 최대 1,000만 원). 50인 미만은 2028년 1월 1일부터입니다. <strong>쉬운 말 3클릭 판정</strong> → <strong>빈도×강도 위험도 계산</strong> → <strong>제출·비치 서류 3종 초안 자동 생성</strong>까지 무료로 확인하세요.</p>
+    <div class="chips">
+      <span class="chip">무료 · 회원가입 없음</span>
+      <span class="chip"><b>입력값 서버 전송 0건</b> — 브라우저에서만 처리</span>
+      <span class="chip">⚡ 3클릭 쉬운 판정</span>
+      <span class="chip">📄 서류 자동 생성 미리보기</span>
+    </div>
+
+    <div class="dday-strip" aria-label="주요 일정 D-day">
+      <div class="dday-cell">
+        <div class="dday-num is-urgent" id="ddStart">D-2</div>
+        <div><div class="dday-label">2027-01-01 과태료 부과 시작</div><div class="dday-sub">상시 50인 이상 · 건설업 공사금액 50억 이상</div></div>
+      </div>
+      <div class="dday-cell">
+        <div class="dday-num" id="ddGuide">D-91</div>
+        <div><div class="dday-label">2027-03-31 특별지도기간 종료</div><div class="dday-sub">2027-01-01~03-31 · 시정기간 먼저 부여</div></div>
+      </div>
+      <div class="dday-cell">
+        <div class="dday-num is-small" id="ddSmall">D-367</div>
+        <div><div class="dday-label">2028-01-01 50인 미만 과태료 시작</div><div class="dday-sub">과태료만 1년 유예 · 의무는 현재도 적용</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="도구 선택">
+      <button class="tab-btn" role="tab" id="tabChecker" aria-selected="true" aria-controls="panelChecker" data-tab="checker" type="button">① 쉬운 대상·과태료 판정</button>
+      <button class="tab-btn" role="tab" id="tabGrade" aria-selected="false" aria-controls="panelGrade" data-tab="grade" type="button">② 위험도(빈도×강도) 계산기</button>
+      <button class="tab-btn" role="tab" id="tabGenerator" aria-selected="false" aria-controls="panelGenerator" data-tab="generator" type="button">③ 서류 자동 생성기</button>
+    </div>
+
+    <!-- ================= PANEL: CHECKER ================= -->
+    <section id="panelChecker" role="tabpanel" aria-labelledby="tabChecker" data-panel="checker">
+      <div class="card wizard" id="wizardCard">
+        <div class="wiz-top">
+          <div class="wiz-step-label"><span id="stepNow">1</span> / <span id="stepTotal">3</span></div>
+          <div class="wiz-dots" id="wizDots" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+        <div class="wiz-progress" aria-hidden="true"><span id="wizBar"></span></div>
+
+        <!-- STEP 0 : 업종 -->
+        <div class="step is-active" data-step="0">
+          <h2 class="q-title">① 우리 사업장은 어떤 업종인가요?</h2>
+          <p class="q-hint">업종·규모와 관계없이 <strong>노동자 1명 이상을 고용한 모든 사업장</strong>(사무직만 있는 곳 포함)이 위험성평가 의무 대상입니다. 다만 <strong>과태료 부과 시기</strong>가 업종·규모에 따라 다릅니다.</p>
+          <div class="options" role="radiogroup" aria-label="업종 구분">
+            <label class="opt"><input type="radio" name="kind" value="general"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">일반 사업장 (제조·사무·서비스·음식점 등)</span><span class="opt-desc">상시근로자 50명 이상이면 2027-01-01부터 과태료 부과</span></span></label>
+            <label class="opt"><input type="radio" name="kind" value="construction"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">건설업 (건설공사 현장)</span><span class="opt-desc">공사금액 50억 원 이상이면 2027-01-01부터 과태료 부과</span></span></label>
+          </div>
+          <p class="easy-line"><span class="easy-tag">쉬운 말</span>상시근로자 50인 = 평소 함께 일하는 직원이 50명 이상(사무직도 포함, 하청 인원은 빼고 셈) · 건설업은 사람 수 대신 공사 금액으로 봐요</p>
+          <p class="easy-line"><span class="easy-tag">쉬운 말</span>위험성평가 = 일터의 위험한 점을 찾아서 위험한 정도를 매기고, 고치는 일</p>
+          <p class="wiz-note" style="margin-top:10px">선택하면 바로 다음 단계로 넘어갑니다.</p>
+        </div>
+
+        <!-- STEP 1 : 규모 -->
+        <div class="step" data-step="1">
+          <div id="q2General">
+            <h2 class="q-title">② 상시근로자가 <strong>50명 이상</strong>인가요?</h2>
+            <p class="q-hint">사무직만 있는 사업장도 포함합니다. 하청(도급)·파견 인원은 상시근로자 수 산정에서 제외됩니다.</p>
+            <div class="options" role="radiogroup" aria-label="상시근로자 50인 이상 여부">
+              <label class="opt"><input type="radio" name="big" value="yes"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">예 — 상시근로자 50명 이상</span><span class="opt-desc">2027-01-01부터 과태료 부과 대상</span></span></label>
+              <label class="opt"><input type="radio" name="big" value="no"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">아니요 — 50명 미만</span><span class="opt-desc">과태료는 2028-01-01부터 (위험성평가 의무는 지금도 있음)</span></span></label>
+            </div>
+            <p class="easy-line"><span class="easy-tag">쉬운 말</span>상시근로자 50인 = 평소 함께 일하는 직원이 50명 이상(사무직도 포함, 하청 인원은 빼고)</p>
+          </div>
+          <div id="q2Construction" hidden>
+            <h2 class="q-title">② <strong>공사금액이 50억 원 이상</strong>인 현장인가요?</h2>
+            <p class="q-hint">건설업은 상시근로자 수 대신 <strong>공사금액</strong>이 기준입니다. 도급·하도급 공사를 포함한 공사금액으로 봅니다.</p>
+            <div class="options" role="radiogroup" aria-label="공사금액 50억 원 이상 여부">
+              <label class="opt"><input type="radio" name="big" value="yes"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">예 — 공사금액 50억 원 이상</span><span class="opt-desc">2027-01-01부터 과태료 부과 대상</span></span></label>
+              <label class="opt"><input type="radio" name="big" value="no"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">아니요 — 공사금액 50억 원 미만</span><span class="opt-desc">과태료는 2028-01-01부터 (위험성평가 의무는 지금도 있음)</span></span></label>
+            </div>
+            <p class="easy-line"><span class="easy-tag">쉬운 말</span>공사금액 50억 원 = 공사 계약금액이 50억 원 이상인 현장 (사람 수가 아니라 돈으로 봐요)</p>
+          </div>
+          <p class="wiz-note" style="margin-top:10px">선택하면 바로 다음 단계로 넘어갑니다.</p>
+        </div>
+
+        <!-- STEP 2 : 현재 상태 -->
+        <div class="step" data-step="2">
+          <h2 class="q-title">③ 지금 사업장의 위험성평가 상태는요?</h2>
+          <p class="q-hint">세 가지를 각각 골라 주세요. <strong>잘 모르겠으면 '아니요'</strong>를 고르면 과태료 대상으로 안내합니다.</p>
+
+          <div class="subq" style="border-top:0; padding-top:14px; margin-top:14px">
+            <h3 class="q-subtitle" style="margin-top:0">가. 최근 1년 안에 위험성평가를 실시했나요?</h3>
+            <div class="options options-row" role="radiogroup" aria-label="위험성평가 실시 여부">
+              <label class="opt"><input type="radio" name="done" value="yes"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">네 — 실시했어요</span><span class="opt-desc">유해·위험요인 파악 → 위험성 결정 → 개선대책까지</span></span></label>
+              <label class="opt"><input type="radio" name="done" value="no"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">아니요 — 실시하지 않았어요</span><span class="opt-desc">기억이 안 나거나, 형식적으로 한 것 같아도 '아니요'</span></span></label>
+            </div>
+            <p class="easy-line"><span class="easy-tag">쉬운 말</span>위험성평가 = 일터의 위험한 점을 찾아 위험한 정도를 매기고, 고치는 일 (매년 1회 이상)</p>
+          </div>
+
+          <div class="subq">
+            <h3 class="q-subtitle">나. 노동자 참여와 결과 공유를 했나요?</h3>
+            <div class="options options-row" role="radiogroup" aria-label="노동자 참여 및 결과 공유 여부">
+              <label class="opt"><input type="radio" name="part" value="yes"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">네 — 참여도, 공유도 했어요</span><span class="opt-desc">현장 직원이 참여했고 결과를 직원에게 알렸어요</span></span></label>
+              <label class="opt"><input type="radio" name="part" value="no"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">아니요 — 하나라도 빠졌어요</span><span class="opt-desc">참여가 없었거나, 결과를 알리지 않았어요</span></span></label>
+            </div>
+            <p class="easy-line"><span class="easy-tag">쉬운 말</span>노동자 참여 = 그 일을 실제로 하는 직원이 평가에 직접 같이 참여 · 노동자대표 = 직원들을 대표하는 사람(요구하면 꼭 참여시켜야 해요, 없으면 새로 뽑을 필요 없음)</p>
+            <p class="easy-line"><span class="easy-tag">쉬운 말</span>결과 공유 = 찾은 위험요인·등급·개선대책을 직원들에게 알리기(교육·설명회·게시·서면·전자적 방법)</p>
+          </div>
+
+          <div class="subq">
+            <h3 class="q-subtitle">다. 평가 결과를 기록하고 보존했나요?</h3>
+            <div class="options options-row" role="radiogroup" aria-label="결과 기록·보존 여부">
+              <label class="opt"><input type="radio" name="rec" value="yes"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">네 — 기록해서 보관 중이에요</span><span class="opt-desc">실시 시기·담당자, 참여 근로자, 결과·개선대책을 기록</span></span></label>
+              <label class="opt"><input type="radio" name="rec" value="no"><span class="opt-mark"></span><span class="opt-body"><span class="opt-title">아니요 — 기록이 없어요</span><span class="opt-desc">기록했는지 확인이 안 되면 '아니요'</span></span></label>
+            </div>
+            <p class="easy-line"><span class="easy-tag">쉬운 말</span>기록·보존 = 평가 결과를 적어서 3년 동안 보관하기 (종이·전자문서 모두 가능)</p>
+          </div>
+
+          <p class="easy-line" style="background:var(--brand-soft);border-color:var(--brand-line);margin-top:16px"><span class="easy-tag" style="color:var(--brand);border-color:var(--brand-line)">쉬운 말</span>특별지도기간(2027-01-01~03-31) = 바로 과태료를 내지 않고, 먼저 고칠 시간을 주는 기간 · 중대재해가 난 사업장은 바로 과태료</p>
+        </div>
+
+        <div class="wiz-actions">
+          <button class="btn btn-quiet" id="backBtn" type="button" hidden>← 이전</button>
+          <span class="wiz-note">입력값은 저장·전송되지 않으며 새로고침하면 초기화됩니다.</span>
+          <button class="btn btn-primary" id="nextBtn" type="button" hidden>판정 결과 보기</button>
+        </div>
+      </div>
+
+      <div id="result" class="result" hidden aria-live="polite"></div>
+
+      <noscript>
+        <div class="card" style="padding:18px;margin-top:14px">이 판정기는 JavaScript로 동작합니다. 브라우저에서 JavaScript를 허용해 주세요. 또는 아래 과태료 기준표와 FAQ를 참고하세요.</div>
+      </noscript>
+    </section>
+
+    <!-- ================= PANEL: GRADE ================= -->
+    <section id="panelGrade" role="tabpanel" aria-labelledby="tabGrade" data-panel="grade" hidden>
+      <div class="card risk-card">
+        <h3>② 위험성 등급(빈도×강도) 빠른 계산기</h3>
+        <p class="sub">유해·위험요인별 <strong>가능성(빈도 1~5) × 중대성(강도 1~4)</strong> = 위험성 점수(1~20). 점수가 높은 항목부터 <strong>개선 우선순위</strong>가 자동으로 정해집니다.</p>
+        <div class="risk-tools">
+          <label class="sr-only" for="riskPreset">업종 예시 불러오기</label>
+          <select id="riskPreset">
+            <option value="">업종 예시 불러오기…</option>
+            <option value="office">사무직·IT (5항목)</option>
+            <option value="factory">제조·공장 (5항목)</option>
+            <option value="food">음식점·카페 (5항목)</option>
+            <option value="logistics">물류·유통 (5항목)</option>
+            <option value="construction">건설현장 (5항목)</option>
+          </select>
+          <button class="btn btn-ghost btn-sm" id="riskReset" type="button">기본 3항목으로 되돌리기</button>
+          <span class="spacer"></span>
+          <button class="btn btn-primary btn-sm" id="riskAdd" type="button">＋ 항목 추가</button>
+        </div>
+        <div class="risk-scroll">
+          <table class="risk-table" id="riskTable">
+            <thead><tr><th>No.</th><th>유해·위험요인</th><th class="num">빈도<br>(가능성 1~5)</th><th class="num">강도<br>(중대성 1~4)</th><th class="num">점수</th><th>등급</th><th class="num">개선<br>우선순위</th><th aria-label="삭제"></th></tr></thead>
+            <tbody id="riskBody"></tbody>
+          </table>
+        </div>
+        <div class="risk-summary" aria-live="polite">
+          <div class="risk-kpi"><div class="k">최고 위험성 점수</div><div class="v" id="riskMax">—</div><div class="s" id="riskMaxName">—</div></div>
+          <div class="risk-kpi"><div class="k">허용 불가능 (높음 이상)</div><div class="v" id="riskDangerCount">0개</div><div class="s">가능한 한 빨리 · 즉시 개선</div></div>
+          <div class="risk-kpi"><div class="k">등급 분포</div><div class="v" id="riskDist" style="font-size:14px">—</div><div class="s">낮음 / 보통 / 높음 / 매우 높음</div></div>
+          <div class="risk-kpi"><div class="k">평가 항목 수</div><div class="v" id="riskCount">0개</div><div class="s">추가·삭제 가능</div></div>
+        </div>
+        <div class="r-block" style="margin-top:16px">
+          <h3><span class="ic">→</span>개선 우선순위 TOP 3</h3>
+          <ol class="risk-top-list" id="riskTop"><li>항목을 입력하면 우선순위가 자동으로 정해집니다.</li></ol>
+        </div>
+        <div class="grade-legend">
+          <div><b><span class="grade gride-low">낮음</span></b><span class="rng">1~4점</span> · 허용 가능 · 필요 시 개선</div>
+          <div><b><span class="grade gride-mid">보통</span></b><span class="rng">5~9점</span> · 연간 계획에 따라 개선</div>
+          <div><b><span class="grade gride-high">높음</span></b><span class="rng">10~14점</span> · 가능한 한 빨리 개선</div>
+          <div><b><span class="grade gride-very">매우 높음</span></b><span class="rng">15~20점</span> · 즉시 개선</div>
+        </div>
+        <div class="grade-legend" style="grid-template-columns:1fr 1fr">
+          <div><b>빈도(가능성) 1~5</b>1 거의 없음(3개월에 1회) · 2 가끔(1주에 1회) · 3 보통(1일에 1회) · 4 잦음(1일 여러 번) · 5 매우 잦음(작업 내내 노출)</div>
+          <div><b>강도(중대성) 1~4</b>1 경미(치료 불필요) · 2 보통(휴업 필요) · 3 중대(사망·장애 가능) · 4 치명(중대재해·다수 사상)</div>
+        </div>
+        <p class="pen-note">등급 구간과 빈도·강도 기준은 참고용 예시입니다. 「사업장 위험성평가에 관한 지침」(고용노동부고시 제2026-73호) 제11조에 따라 사업장이 근로자와 상의해 <strong>자체 허용 가능 위험성 수준</strong>을 정해 적용하세요. 이 계산기는 빈도·강도법(5×4)의 곱셈 방식을 따르며, 입력값은 브라우저 안에서만 처리됩니다.</p>
+      </div>
+    </section>
+
+    <!-- ================= PANEL: GENERATOR ================= -->
+    <section id="panelGenerator" role="tabpanel" aria-labelledby="tabGenerator" data-panel="generator" hidden>
+      <div class="card gen-intro">
+        <h2>③ 제출·비치 서류 자동 생성기 <span style="font-weight:600;font-size:13px;color:var(--muted)">— 회사 정보만 넣으면 초안이 바로</span></h2>
+        <p>회사명·업종·상시근로자 수만 입력하면 <strong>위험성평가 실시규정</strong>, <strong>유해·위험요인 파악 및 위험성평가표</strong>, <strong>노동자 참여·결과 공유 확인 및 서명부</strong> 초안 3종이 실시간으로 채워집니다(고시 제2026-73호 제19조 실시규정 6개 항목 반영). 화면·인쇄분에는 옅은 <strong>SAMPLE · 자가준비 초안</strong> 워터마크가 깔린 미리보기이며, PDF 인쇄로 바로 확인할 수 있습니다.</p>
+        <p style="font-size:12.5px;color:var(--muted)">산업안전보건법 자문·대행·공식 인증서 발급이 아니며, 고용노동부·안전보건공단 최신 안내와 대조 후 사용하세요.</p>
+      </div>
+
+      <div class="gen-grid">
+        <form class="card gen-form" id="genForm" autocomplete="off" novalidate onsubmit="return false">
+          <div class="gen-form-head">
+            <h3>회사 정보 입력</h3>
+            <button type="button" class="btn btn-ghost btn-sm" id="genSample">✨ 예시: (주)한빛오피스 (사무직 62명)</button>
+          </div>
+          <fieldset>
+            <legend>기본 정보</legend>
+            <div class="field">
+              <label for="genCompany">회사명</label>
+              <input id="genCompany" name="genCompany" type="text" placeholder="예: (주)한빛오피스">
+            </div>
+            <div class="gen-two">
+              <div class="field">
+                <label for="genOwner">대표자 / 안전보건관리책임자 이름</label>
+                <input id="genOwner" name="genOwner" type="text" placeholder="예: 김안전">
+              </div>
+              <div class="field">
+                <label for="genIndustry">업종</label>
+                <select id="genIndustry" name="genIndustry">
+                  <option value="">선택</option>
+                  <option value="office">사무직·IT</option>
+                  <option value="factory">제조·공장</option>
+                  <option value="food">음식점·카페</option>
+                  <option value="logistics">물류·유통</option>
+                  <option value="construction">건설현장</option>
+                </select>
+              </div>
+            </div>
+            <div class="gen-two">
+              <div class="field">
+                <label for="genWorkers">상시근로자 수 <span class="unit">(명)</span></label>
+                <input id="genWorkers" name="genWorkers" type="number" inputmode="numeric" min="1" step="1" placeholder="예: 62">
+              </div>
+              <div class="field">
+                <label for="genDate">작성 기준일</label>
+                <input id="genDate" name="genDate" type="date" value="2027-01-04">
+              </div>
+            </div>
+            <div class="field">
+              <label for="genCycle">평가 주기</label>
+              <select id="genCycle" name="genCycle">
+                <option value="annual">연 1회 (정기평가 중심)</option>
+                <option value="occasional">수시 (변경·사고 때마다)</option>
+              </select>
+              <span class="gen-cyc-note">법상 정기평가는 매년 1회 이상이며, 설비·작업 변경이나 산업재해 발생 시에는 수시평가를 추가로 실시합니다(시행규칙 제37조).</span>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>유해·위험요인 항목 (업종 선택 시 대표 5개 자동 체크 · 추가/해제 가능)</legend>
+            <div class="gen-checks" id="genItemList" style="grid-template-columns:1fr"></div>
+            <div class="gen-item-add">
+              <input id="genItemAdd" type="text" placeholder="직접 추가 예: 계단에서 미끄러짐" aria-label="유해·위험요인 직접 추가">
+              <button type="button" class="btn btn-ghost btn-sm" id="genItemAddBtn">＋ 추가</button>
+            </div>
+          </fieldset>
+          <p class="gen-privacy">🔒 입력한 회사 정보는 <strong>서버로 전혀 전송되지 않으며(0 bytes)</strong>, 브라우저에서만 처리됩니다. 저장·전송 없이 이 화면에만 표시됩니다.</p>
+        </form>
+
+        <div class="gen-preview" id="genPreview">
+          <div class="gen-preview-head no-print">
+            <h3>실시간 문서 미리보기 <span class="sample-pill">SAMPLE · 자가준비 초안</span></h3>
+            <div class="doc-actions" style="margin-top:0">
+              <button type="button" class="btn btn-ghost btn-sm" id="genPrint">🖨 미리보기 인쇄 / PDF 저장</button>
+            </div>
+          </div>
+          <p class="gen-preview-note no-print">회사명·업종·근로자 수·평가 주기를 바꾸면 아래 3종 문서가 <strong>즉시</strong> 바뀝니다. 모든 처리는 브라우저 안에서만 이뤄집니다(서버 전송 0 bytes). 산업안전보건법 자문·대행·공식 인증서 발급이 아닙니다.</p>
+
+          <article class="doc-paper" id="docRule" data-doc="rule">
+            <div class="doc-flag">SAMPLE</div>
+            <div class="doc-kicker">고용노동부고시 제2026-73호 제19조 · 산업안전보건법 제36조</div>
+            <h3 class="doc-title">위험성평가 실시규정 <small>초안</small></h3>
+            <div class="doc-meta" id="docRuleMeta"></div>
+            <div id="docRuleBody"></div>
+            <p class="doc-fine">근거: 「사업장 위험성평가에 관한 지침」(고용노동부고시 제2026-73호) 제19조 — 평가의 목적 및 방법, 평가담당자 및 책임자의 역할, 평가 시기, 근로자 및 근로자대표의 참여 방법, 근로자에 대한 공유 방법, 결과의 기록·보존 방법. 상시근로자 5인 미만(건설공사 1억 원 미만) 사업장은 작성 생략 가능. 이 문서는 업무 보조 자가준비 초안이며 법률 자문·대행·공식 인증서가 아닙니다 · 법령 기준일 2026-12-30.</p>
+          </article>
+
+          <article class="doc-paper" id="docTable" data-doc="table">
+            <div class="doc-flag">SAMPLE</div>
+            <div class="doc-kicker">산업안전보건법 시행규칙 제37조 · 위험성평가표(빈도·강도법 5×4)</div>
+            <h3 class="doc-title">유해·위험요인 파악 및 위험성평가표 <small>초안</small></h3>
+            <div class="doc-meta" id="docTableMeta"></div>
+            <div class="doc-scroll">
+              <table class="doc-table" id="riskDocTable">
+                <thead><tr><th>No.</th><th>유해·위험요인</th><th>빈도</th><th>강도</th><th>위험성</th><th>등급</th><th>감소대책</th><th>담당자</th></tr></thead>
+                <tbody id="docEvalBody"></tbody>
+              </table>
+            </div>
+            <div class="doc-eval-sum" id="docEvalSummary"></div>
+            <p class="doc-fine">작성 순서(시행규칙 제37조): ① 유해·위험요인 파악 → ② 위험성 결정 → ③ 개선대책 수립·이행. 위험성 = 빈도(가능성 1~5) × 강도(중대성 1~4). 등급 구간은 예시 기준이며 사업장이 근로자와 상의해 자체 허용 가능 위험성 수준을 정합니다(고시 제2026-73호 제11조). 이 표는 자가준비 초안(SAMPLE)이며 실제 사업장의 전체 유해·위험요인을 반영하도록 보완하세요 · 법령 기준일 2026-12-30.</p>
+          </article>
+
+          <article class="doc-paper" id="docConfirm" data-doc="confirm">
+            <div class="doc-flag">SAMPLE</div>
+            <div class="doc-kicker">산업안전보건법 제36조 제2항~제4항 · 시행규칙 제37조의2·제37조의3</div>
+            <h3 class="doc-title">노동자 참여·결과 공유 확인 및 서명부 <small>초안</small></h3>
+            <div class="doc-meta" id="docConfirmMeta"></div>
+            <div id="docConfirmBody"></div>
+            <div class="doc-sub">노동자 참여·공유 확인서 텍스트 (무료 체험 1종)</div>
+            <pre class="doc-letter" id="docConfirmText"></pre>
+            <div class="doc-actions no-print">
+              <button type="button" class="btn btn-ghost btn-sm" id="genCopy">📋 확인서 텍스트 복사</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="genSaveTxt">⬇ .txt 저장</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="genSaveHtml">⬇ .html 저장</button>
+              <span class="copy-status" id="genCopyStatus" aria-live="polite"></span>
+            </div>
+            <p class="doc-fine">무료 체험 1종 — 노동자 참여·공유 확인서 텍스트는 복사·저장할 수 있습니다. 나머지 문서의 편집 가능한 완성본(.docx 5종 + 업종별 엑셀 자동계산기)은 아래 완성본 안내를 참고하세요.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="card buy-box" id="genCta">
+        <span class="cta-tag">크몽 출시 준비 중 · 단일가 29,000원 예정</span>
+        <h3>워터마크 없는 완성본(.docx 5종 + 업종별 엑셀 자동계산기)이 필요하신가요?</h3>
+        <p>현재 <strong>크몽 출시 준비 중(단일가 29,000원 예정)</strong>이며, 승인되면 바로 여기서 연결됩니다.</p>
+        <div class="cta-actions">
+          <span class="btn btn-primary" id="genBuyBtn" role="button" aria-disabled="true" title="크몽 출시 승인 후 연결됩니다">크몽 출시 준비 중 — 승인되면 연결</span>
+          <a class="btn btn-ghost" href="mailto:geocheck.studio@gmail.com?subject=%EC%9C%84%ED%97%98%EC%84%B1%ED%8F%89%EA%B0%80%20%EC%9E%90%EA%B0%80%EC%A4%80%EB%B9%84%20%ED%82%A4%ED%8A%B8%20%EC%B6%9C%EC%8B%9C%20%EC%95%8C%EB%A6%BC%20%EC%9A%94%EC%B2%AD">출시 알림 문의</a>
+        </div>
+        <div class="secure-badge">🔒 입력한 회사 정보는 서버로 전혀 전송되지 않으며(0 bytes), 브라우저에서만 처리됩니다.</div>
+        <p class="cta-fine">산업안전보건법 자문·대행·공식 인증서 발급이 아니며, 고용노동부·안전보건공단 최신 안내와 대조 후 사용하세요. 완성본은 업무 보조 자가준비 도구(.docx 5종 + 업종별 엑셀 자동계산기 + 가이드)입니다.</p>
+      </div>
+    </section>
+
+    <!-- ================= 2027 CHANGES ================= -->
+    <section id="penalty">
+      <div class="section-head">
+        <h2>2027년 위험성평가 — 무엇이 달라지나요?</h2>
+        <p>고용노동부 보도자료(2026-12-27) · 산업안전보건법 시행령 별표 35(2026-07-28 개정) 기준</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="k">CHANGE 01</div>
+          <h3>2027-01-01 과태료 부과 시작</h3>
+          <p>상시근로자 50인 이상(건설업은 공사금액 50억 원 이상) 사업장이 대상입니다. 시행일 이전 위반은 소급 부과하지 않습니다.</p>
+        </div>
+        <div class="info-card">
+          <div class="k">CHANGE 02</div>
+          <h3>50인 미만은 2028-01-01부터</h3>
+          <p>상시근로자 50인 미만(건설업 공사금액 50억 원 미만)은 과태료 부과가 1년 유예됩니다. 의무 자체는 지금도 모든 사업장에 적용됩니다.</p>
+        </div>
+        <div class="info-card">
+          <div class="k">CHANGE 03</div>
+          <h3>노동자·노동자대표 참여 강화</h3>
+          <p>법 제36조 개정(2026-02-19)으로 근로자 참여, 근로자대표 참여 보장, 실시 일정·결과 공유, 결과 기록·보존 의무가 명시됐습니다.</p>
+        </div>
+        <div class="info-card">
+          <div class="k">CHANGE 04</div>
+          <h3>특별지도기간 2027-01-01~03-31</h3>
+          <p>명백한 의무 불이행이 확인돼도 먼저 시정기간을 부여하고 불응 시 과태료를 부과합니다. 중대재해 발생 사업장 등은 즉시 부과합니다. 대상은 전국 56,390곳(2025.12 산재보험 가입 기준)입니다.</p>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2>과태료 기준표 (시행령 별표 35)</h2>
+        <p>위반 항목별 과태료 금액 · 최근 5년간 같은 위반으로 과태료 부과처분을 받은 횟수에 따라 차수가 올라갑니다.</p>
+      </div>
+      <div class="card" style="padding:0;overflow:hidden">
+        <div class="doc-scroll" style="margin-top:0">
+          <table class="pen-table" style="min-width:560px">
+            <thead><tr><th>위반 항목</th><th>근거</th><th class="num">1차</th><th class="num">2차</th><th class="num">3차 이상(최대)</th></tr></thead>
+            <tbody>
+              <tr><td>위험성평가 미실시</td><td>법 제36조 제1항<span class="law-s">별표 35 머의2 · 제175조 제4항 제2호의2</span></td><td class="num">500만 원</td><td class="num">700만 원</td><td class="num"><b>1,000만 원</b></td></tr>
+              <tr><td>노동자 참여 미이행</td><td>법 제36조 제2항<span class="law-s">별표 35 머의3 · 제175조 제5항 제1호</span></td><td class="num">150만 원</td><td class="num">300만 원</td><td class="num"><b>500만 원</b></td></tr>
+              <tr><td>근로자대표 참여 요구 불응</td><td>법 제36조 제3항<span class="law-s">별표 35 머의4</span></td><td class="num">150만 원</td><td class="num">300만 원</td><td class="num"><b>500만 원</b></td></tr>
+              <tr><td>실시 일정·결과 미공유</td><td>법 제36조 제4항 전단<span class="law-s">별표 35 머의5 · 모두 안 알림 150/300/500만 · 하나만 안 알림 100/200/300만</span></td><td class="num">150만 원</td><td class="num">300만 원</td><td class="num"><b>500만 원</b></td></tr>
+              <tr><td>결과 기록·보존 미이행</td><td>법 제36조 제5항<span class="law-s">별표 35 머의6 · 제175조 제6항 제2호의2</span></td><td class="num">50만 원</td><td class="num">150만 원</td><td class="num"><b>300만 원</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="pen-note"><strong>규모별 감경(별표 35 제3호):</strong> 상시근로자 50명 이상 100명 미만(건설업 공사금액 40억 원 이상)은 100분의 90, 10명 이상 50명 미만(건설업 10억 원 이상)은 100분의 80, 10명 미만(건설업 3억 원 미만)은 100분의 70을 곱해 부과합니다. <strong>가중:</strong> 중대재해 발생 사업장 등에서 적발된 위반은 차수와 관계없이 3차 이상 금액이 부과됩니다. <strong>특별지도기간:</strong> 2027-01-01~03-31에는 시정기간을 먼저 부여합니다. 법령 기준일 2026-12-30.</p>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq">
+      <div class="section-head">
+        <h2>자주 묻는 질문</h2>
+        <p>고용노동부 보도자료와 법령 원문 기준으로 정리했습니다. 최종 확인은 고용노동부·안전보건공단 안내와 국가법령정보센터 원문에서 하세요.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>2027년부터 어떤 사업장이 위험성평가 과태료 부과 대상인가요?</summary>
+          <div class="a">2027년 1월 1일부터 상시근로자 50인 이상 사업장(건설업은 공사금액 50억 원 이상)이 과태료 부과 대상입니다. 고용노동부는 2025년 12월 산재보험 가입 기준 전국 50인 이상 사업장이 56,390곳이라고 밝혔습니다. 상시근로자 50인 미만(건설업 공사금액 50억 원 미만) 사업장은 2028년 1월 1일부터 과태료가 부과됩니다.</div>
+        </details>
+        <details>
+          <summary>위험성평가를 하지 않으면 과태료는 얼마인가요?</summary>
+          <div class="a">위험성평가를 실시하지 않으면 1차 500만 원, 2차 700만 원, 3차 이상 1,000만 원입니다. 노동자·노동자대표 참여 또는 실시 일정·결과 공유 의무 위반은 1차 150만 원, 2차 300만 원, 3차 500만 원(일정·결과 중 하나만 알리지 않으면 100/200/300만 원), 결과 기록·보존 위반은 1차 50만 원, 2차 150만 원, 3차 300만 원입니다. 근거는 산업안전보건법 제175조와 같은 법 시행령 별표 35입니다.</div>
+        </details>
+        <details>
+          <summary>사무직만 있는 사무실도 위험성평가 대상인가요?</summary>
+          <div class="a">네. 업종·규모와 관계없이 노동자를 1명 이상 고용한 모든 사업장이 산업안전보건법 제36조에 따른 위험성평가 의무가 있습니다. 사무직만 있는 사업장도 포함됩니다. 다만 과태료 부과 시기는 상시근로자 50인 이상(건설업 공사금액 50억 원 이상)은 2027년 1월 1일, 50인 미만은 2028년 1월 1일부터입니다.</div>
+        </details>
+        <details>
+          <summary>2027년 1월 1일 이전에 위험성평가를 하지 않은 것도 과태료가 나오나요?</summary>
+          <div class="a">아닙니다. 과태료 규정은 2027년 1월 1일 이후의 위반 행위부터 적용되며, 시행일 이전 위반 행위에는 소급하여 부과하지 않습니다.</div>
+        </details>
+        <details>
+          <summary>2027년 1월 1일부터 3월 31일까지 특별지도기간에는 과태료를 내지 않나요?</summary>
+          <div class="a">특별지도기간에는 노동자 미참여 등 명백한 의무 불이행이 확인되어도 먼저 사업주에게 시정기간을 부여하고, 이에 불응할 때 과태료를 부과합니다. 다만 중대재해가 발생한 사업장 등은 의무 위반이 확인되면 즉시 과태료를 부과합니다.</div>
+        </details>
+        <details>
+          <summary>위험성평가는 얼마나 자주 실시해야 하나요?</summary>
+          <div class="a">최초평가를 실시한 뒤 매년 1회 이상 정기평가를 실시하고, 사업장 건설물의 설치·이전·변경·해체, 기계·기구·설비·원재료의 신규 도입·변경, 작업방법·절차 변경, 산업재해 발생 등의 사유가 있으면 관련 작업을 시작하기 전까지 수시평가를 실시해야 합니다(산업안전보건법 시행규칙 제37조). 매월 1회 이상 근로자가 참여하는 상시평가 방법도 인정됩니다(고시 제2026-73호 제16조).</div>
+        </details>
+        <details>
+          <summary>노동자 참여와 노동자대표 참여는 어떻게 해야 하나요?</summary>
+          <div class="a">해당 작업에 실제 종사하는 근로자를 유해·위험요인 파악, 위험성 결정, 개선대책 수립, 이행 후 확인 단계에 참여시켜야 합니다(사업장 순회 점검에 참여시키고 설문조사·면담 등을 병행). 근로자대표가 참여를 요구하면 사업주는 참여 일정·범위·방법을 협의하여 참여시켜야 합니다. 노동자대표가 없는 사업장은 대표를 별도로 선출할 필요가 없습니다.</div>
+        </details>
+        <details>
+          <summary>위험성평가 결과는 어떻게 공유하고 얼마나 보관하나요?</summary>
+          <div class="a">실시 전에는 실시 일정을, 실시 후에는 파악한 유해·위험요인, 위험성 결정 결과, 개선대책 수립 내용 및 이행 결과를 안전보건교육, 설명회, 사업장 게시, 문서 전달, 전자적 방법 등으로 근로자에게 알려야 합니다(시행규칙 제37조의3). 결과는 실시 시기·담당자, 참여 근로자·근로자대표, 위 사항을 기록하여 개선대책 수립 완료 다음 날부터 3년간 보존해야 합니다(시행규칙 제37조의4).</div>
+        </details>
+        <details>
+          <summary>위험성평가 실시규정은 꼭 만들어야 하나요?</summary>
+          <div class="a">고시 제2026-73호 제19조에 따라 사업주는 최초평가 시 평가의 목적 및 방법, 평가담당자 및 책임자의 역할, 평가 시기, 근로자 및 근로자대표의 참여 방법, 근로자에 대한 공유 방법, 결과의 기록·보존 방법이 포함된 위험성평가 실시규정을 작성해 지속적으로 관리해야 합니다. 상시근로자 5인 미만(건설공사 1억 원 미만) 사업장은 이를 생략할 수 있습니다.</div>
+        </details>
+        <details>
+          <summary>과태료가 감경되거나 가중되는 경우가 있나요?</summary>
+          <div class="a">시행령 별표 35에 따라 상시근로자 50명 이상 100명 미만(건설업 40억 원 이상)은 100분의 90, 10명 이상 50명 미만(건설업 10억 원 이상)은 100분의 80, 10명 미만(건설업 3억 원 미만)은 100분의 70을 곱해 부과합니다. 최근 5년간 같은 위반으로 과태료 부과처분을 받은 경우 차수가 가중되며, 중대재해 발생 사업장 등에서 적발된 위반은 차수와 관계없이 3차 이상 금액이 부과됩니다.</div>
+        </details>
+        <details>
+          <summary>이 페이지는 고용노동부 공식 페이지인가요? 입력한 정보는 어디로 전송되나요?</summary>
+          <div class="a">아닙니다. 이 페이지는 무료 참고 도구이며 고용노동부·한국산업안전보건공단의 공식 페이지가 아닙니다. 공식 기준은 고용노동부 보도자료, 국가법령정보센터 원문, 안전보건공단 안내서에서 확인하세요. 판정 답변, 계산 숫자, 서류 생성기에 입력한 회사명·근로자 수·이름은 브라우저 안에서만 처리되며 서버로 전송·저장하지 않습니다(전송 0 bytes).</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ================= SOURCES ================= -->
+    <section id="sources">
+      <div class="section-head">
+        <h2>법령·공식 안내 원문</h2>
+        <p>법령 기준일 2026-12-30. 아래 원문에서 최신 내용을 다시 확인하세요.</p>
+      </div>
+      <div class="card" style="padding:16px 18px">
+        <ul class="todo-list" style="margin-top:0">
+          <li><a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20474" target="_blank" rel="noopener noreferrer">고용노동부 보도자료 — 이제는 사업장 안전을 위해 위험성평가를 반드시 실시해야 합니다 (2026-12-27)</a> · 50인 이상 과태료 부과·특별지도기간·56,390곳</li>
+          <li><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795427" target="_blank" rel="noopener noreferrer">대한민국 정책브리핑 — 위험성평가 과태료 보도자료 (2026-12-27)</a> · 첨부 PDF·HWPX</li>
+          <li><a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20194" target="_blank" rel="noopener noreferrer">고용노동부 보도자료 — 사업장 위험성평가에 관한 지침 전부개정고시 발령 (2026-11-04)</a></li>
+          <li><a href="https://www.law.go.kr/법령/산업안전보건법" target="_blank" rel="noopener noreferrer">산업안전보건법 제36조(위험성평가의 실시) · 제175조(과태료)</a> · 국가법령정보센터</li>
+          <li><a href="https://www.law.go.kr/법령/산업안전보건법시행령" target="_blank" rel="noopener noreferrer">산업안전보건법 시행령 별표 35(과태료의 부과기준, 2026-07-28 개정)</a> · 국가법령정보센터</li>
+          <li><a href="https://www.law.go.kr/법령/산업안전보건법시행규칙" target="_blank" rel="noopener noreferrer">산업안전보건법 시행규칙 제37조~제37조의4(위험성평가 방법·참여·공유·기록)</a> · 국가법령정보센터</li>
+          <li><a href="https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000288038" target="_blank" rel="noopener noreferrer">사업장 위험성평가에 관한 지침 — 고용노동부고시 제2026-73호 (2026-11-04 전부개정)</a> · 국가법령정보센터</li>
+          <li><a href="https://www.moel.go.kr/local/busandongbu/news/notice/noticeView.do?bbs_seq=20261200652" target="_blank" rel="noopener noreferrer">고용노동부 부산동부지청 — 2027년 본격 시행 개정 위험성평가 제도 사업장 안내 (2026-12-15)</a></li>
+          <li><a href="https://kras.kosha.or.kr" target="_blank" rel="noopener noreferrer">한국산업안전보건공단 위험성평가 지원시스템(KRAS)</a> · 위험성평가 실시·기록 지원</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>2027 위험성평가 과태료 대상 판정기</strong> — 산업안전보건법 제36조·제175조, 같은 법 시행령 별표 35, 시행규칙 제37조~제37조의4, 사업장 위험성평가에 관한 지침(고용노동부고시 제2026-73호), 고용노동부 보도자료(2026-12-27) 기준 · 법령 기준일 2026-12-30.</div>
+    <div><strong>면책 고지</strong> — 이 페이지는 법률 자문·대행·공식 인증서 발급이 아니며, 고용노동부·한국산업안전보건공단의 공식 페이지가 아닙니다(정부·공단의 승인·후원·보증 없음). 최종 판단은 고용노동부·안전보건공단 안내와 국가법령정보센터 원문을 확인하세요. 서류 자동 생성기가 만드는 산출물은 사업장 내부 준비용 초안(SAMPLE)입니다.</div>
+    <div><strong>개인정보</strong> — 판정 답변, 계산 숫자, 서류 생성기에 입력한 회사명·이름·근로자 수·유해·위험요인 항목은 브라우저 안에서만 처리되며 서버로 전송·저장하지 않습니다(전송 0 bytes).</div>
+    <div><strong>운영</strong> — 계산허브 CalcHub · 문의: <a href="mailto:geocheck.studio@gmail.com">geocheck.studio@gmail.com</a></div>
+    <div class="footer-links">
+      <a href="https://secretpjh.github.io/calc-hub/" target="_blank" rel="noopener noreferrer">계산허브 CalcHub</a>
+      <a href="https://secretpjh.github.io/isds-check/" target="_blank" rel="noopener noreferrer">2027 정보보호 공시 판정기</a>
+      <a href="https://secretpjh.github.io/geo-check/" target="_blank" rel="noopener noreferrer">GEO Check 무료 진단</a>
+      <a href="https://www.moel.go.kr/" target="_blank" rel="noopener noreferrer">고용노동부</a>
+      <a href="https://www.kosha.or.kr/" target="_blank" rel="noopener noreferrer">안전보건공단</a>
+      <a href="llms.txt">llms.txt</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* =========================================================
+     법령 판정 로직 (순수 함수 — 테스트에서 그대로 사용)
+     ========================================================= */
+  // ==== JUDGE-LOGIC-START
+  var PENALTY_ITEMS = {
+    notDone: { key: 'notDone', label: '위험성평가 미실시', law: '법 제36조 제1항 · 별표 35 머의2', amounts: [500, 700, 1000] },
+    part: { key: 'part', label: '노동자 참여·결과 공유 미이행', law: '법 제36조 제2·3·4항 · 별표 35 머의3~머의5', amounts: [150, 300, 500] },
+    rec: { key: 'rec', label: '평가 결과 기록·보존 미이행', law: '법 제36조 제5항 · 별표 35 머의6', amounts: [50, 150, 300] }
+  };
+
+  function evaluatePenalty(s){
+    var deferred = s.big === 'no';
+    var violations = [];
+    if (s.done === 'no') violations.push(PENALTY_ITEMS.notDone);
+    if (s.part === 'no') violations.push(PENALTY_ITEMS.part);
+    if (s.rec === 'no') violations.push(PENALTY_ITEMS.rec);
+    var firstSum = 0, secondSum = 0, maxSum = 0;
+    violations.forEach(function(v){ firstSum += v.amounts[0]; secondSum += v.amounts[1]; maxSum += v.amounts[2]; });
+    var outcome;
+    if (deferred) outcome = 'deferred';
+    else if (violations.length) outcome = 'liable';
+    else outcome = 'ready';
+    return { outcome: outcome, deferred: deferred, violations: violations, firstSum: firstSum, secondSum: secondSum, maxSum: maxSum };
+  }
+
+  function gradeOf(score){
+    if (score >= 15) return { key: 'very', label: '매우 높음', action: '즉시 개선', cls: 'gride-very' };
+    if (score >= 10) return { key: 'high', label: '높음', action: '가능한 한 빨리 개선', cls: 'gride-high' };
+    if (score >= 5) return { key: 'mid', label: '보통', action: '연간 계획에 따라 개선', cls: 'gride-mid' };
+    return { key: 'low', label: '낮음', action: '허용 가능 · 필요 시 개선', cls: 'gride-low' };
+  }
+
+  function wonMan(m){ return m === 0 ? '0원' : m.toLocaleString('ko-KR') + '만 원'; }
+
+  var INDUSTRY_DATA = {
+    office: {
+      label: '사무직·IT',
+      items: [
+        { name: '장시간 모니터·키보드 작업으로 인한 근골격계 부담', freq: 5, sev: 2, action: '1시간마다 5~10분 휴식·스트레칭, 모니터 눈높이·의자 높이 조절', owner: '관리감독자 / 총무팀' },
+        { name: '바닥 전선·문턱에 걸려 넘어짐', freq: 3, sev: 2, action: '전선 커버·정리함 사용, 통로 장애물 제거', owner: '시설·총무팀' },
+        { name: '멀티콘센트 과부하·전선 피복 손상으로 감전·화재', freq: 2, sev: 3, action: '문어발식 콘센트 금지, 누전차단기 월 1회 점검', owner: '시설·총무팀' },
+        { name: '캐비닛·책장 전도 또는 물건 낙하', freq: 1, sev: 4, action: '가구 벽면 고정, 서랍은 하나씩 열기', owner: '총무팀' },
+        { name: '계단·출입구에서 미끄러짐', freq: 2, sev: 3, action: '미끄럼 방지 테이프·표지판 부착, 조명 점검', owner: '총무팀 / 관리감독자' }
+      ]
+    },
+    factory: {
+      label: '제조·공장',
+      items: [
+        { name: '프레스·회전기계에 손이 말려 들어감(끼임)', freq: 3, sev: 4, action: '방호덮개·비상정지장치 점검, 정비 시 LOTO(전원 차단·잠금·표지) 시행', owner: '설비팀 / 생산팀 관리감독자' },
+        { name: '중량물 수작업 운반으로 허리 부상', freq: 4, sev: 2, action: '운반보조구·2인 1조 운반, 무거운 자재는 보조장비 사용', owner: '생산팀 관리감독자' },
+        { name: '분진·소음에 상시 노출', freq: 4, sev: 2, action: '국소배기장치·방음보호구 지급, 작업환경측정 실시', owner: '안전보건관리자' },
+        { name: '지게차와 보행자 충돌', freq: 2, sev: 4, action: '보행통로 분리, 경광등·후방경보기 점검, 유도자 배치', owner: '물류·생산팀' },
+        { name: '용접 불꽃·스파크로 인한 화재', freq: 1, sev: 4, action: '용접막 설치·소화기 비치, 화기작업 허가제 운영', owner: '설비팀' }
+      ]
+    },
+    food: {
+      label: '음식점·카페',
+      items: [
+        { name: '주방 바닥의 기름·물로 미끄러짐', freq: 4, sev: 2, action: '미끄럼방지 매트·신발 사용, 즉시 청소', owner: '홀·주방 관리감독자' },
+        { name: '칼·절단기 등 날카로운 도구에 베임', freq: 3, sev: 2, action: '안전칼·절단방지 장갑 사용, 칼 보관대 비치', owner: '주방 관리감독자' },
+        { name: '튀김기름·뜨거운 물에 화상', freq: 3, sev: 3, action: '튀김덮개 사용, 바스켓·집게 사용, 조리대 주변 정리', owner: '주방 관리감독자' },
+        { name: '가스 누출·전기 과열로 화재', freq: 1, sev: 4, action: '가스 누설 월 1회 점검, 소화기·가스차단기 확인', owner: '점장' },
+        { name: '반복 동작·장시간 서서 일하기로 인한 근골격계 부담', freq: 4, sev: 2, action: '교대 휴식, 미끄럼방지 신발, 작업대 높이 조절', owner: '점장' }
+      ]
+    },
+    logistics: {
+      label: '물류·유통',
+      items: [
+        { name: '중량물 수작업 운반·반복 상하차로 허리 부상', freq: 4, sev: 2, action: '운반보조장비·2인 1조, 올바른 운반 자세 교육', owner: '물류센터 관리감독자' },
+        { name: '지게차·운반차량과 보행자 충돌', freq: 2, sev: 4, action: '보행자 통로 분리, 경광등·경보음 점검', owner: '안전관리자' },
+        { name: '랙·화물 적재 불량으로 낙하', freq: 2, sev: 4, action: '적재 높이·중량 한도 준수, 랙 일일 점검', owner: '물류센터 관리감독자' },
+        { name: '화물차 상·하차 중 추락', freq: 2, sev: 4, action: '안전발판·고정장치 사용, 2인 1조 작업', owner: '배송팀 관리감독자' },
+        { name: '계단·경사로·젖은 바닥에서 넘어짐', freq: 3, sev: 2, action: '난간·미끄럼방지 테이프 설치, 조명 점검', owner: '시설팀' }
+      ]
+    },
+    construction: {
+      label: '건설현장',
+      items: [
+        { name: '고소작업대·비계 작업발판에서 떨어짐(추락)', freq: 3, sev: 4, action: '작업발판·안전난간 설치, 안전대 걸이, 비계 작업 전 점검', owner: '안전관리자 / 협력업체 관리감독자' },
+        { name: '떨어지는 자재·공구에 맞음(낙하물)', freq: 3, sev: 3, action: '상하 동시작업 금지, 안전모 착용, 낙하물 방지망 설치', owner: '현장 관리감독자' },
+        { name: '굴착기·건설기계와의 충돌·협착', freq: 2, sev: 4, action: '유도자 배치, 장비 작업반경 출입통제', owner: '장비팀 관리감독자' },
+        { name: '임시전기·배전반에서 감전', freq: 2, sev: 4, action: '누전차단기·접지 점검, 절연장갑 착용, 습기 작업 시 전원 차단', owner: '전기담당' },
+        { name: '분진·소음·중량물(근골격계) 노출', freq: 4, sev: 2, action: '방진마스크·귀마개 지급, 2인 1조 운반', owner: '안전보건관리자' }
+      ]
+    }
+  };
+  // ==== JUDGE-LOGIC-END
+
+  if (typeof document === 'undefined') {
+    if (typeof module !== 'undefined' && module.exports) {
+      module.exports = { evaluatePenalty: evaluatePenalty, gradeOf: gradeOf, wonMan: wonMan, INDUSTRY_DATA: INDUSTRY_DATA, PENALTY_ITEMS: PENALTY_ITEMS };
+    }
+    return;
+  }
+
+  var $ = function(sel){ return document.querySelector(sel); };
+  var $$ = function(sel){ return Array.prototype.slice.call(document.querySelectorAll(sel)); };
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
+
+  /* ---------- 테마 ---------- */
+  var root = document.documentElement;
+  var themeBtn = $('#themeBtn');
+  try {
+    var savedTheme = localStorage.getItem('risk-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') root.setAttribute('data-theme', savedTheme);
+  } catch(e){}
+  function isDark(){
+    return root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  }
+  function syncThemeIcon(){ themeBtn.textContent = isDark() ? '☀️' : '🌙'; }
+  syncThemeIcon();
+  themeBtn.addEventListener('click', function(){
+    var next = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('risk-theme', next); } catch(e){}
+    syncThemeIcon();
+  });
+
+  /* ---------- D-day ---------- */
+  function kstTodayUTC(){
+    var parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' })
+      .formatToParts(new Date()).reduce(function(acc, p){ acc[p.type] = p.value; return acc; }, {});
+    return Date.UTC(parseInt(parts.year, 10), parseInt(parts.month, 10) - 1, parseInt(parts.day, 10));
+  }
+  function ddayText(y, m, d){
+    var target = Date.UTC(y, m - 1, d);
+    var diff = Math.round((target - kstTodayUTC()) / 86400000);
+    if (diff > 0) return 'D-' + diff;
+    if (diff === 0) return 'D-DAY';
+    return 'D+' + Math.abs(diff);
+  }
+  function renderDdays(){
+    $('#ddStart').textContent = ddayText(2027, 1, 1);
+    $('#ddGuide').textContent = ddayText(2027, 3, 31);
+    $('#ddSmall').textContent = ddayText(2028, 1, 1);
+  }
+  renderDdays();
+
+  /* ---------- 탭 ---------- */
+  var tabBtns = $$('.tab-btn');
+  var panels = $$('[data-panel]');
+  var TAB_HASH = { checker: '#checker', grade: '#grade', generator: '#generator' };
+  function switchTab(name, setHash){
+    tabBtns.forEach(function(b){ b.setAttribute('aria-selected', b.getAttribute('data-tab') === name ? 'true' : 'false'); });
+    panels.forEach(function(p){ p.hidden = p.getAttribute('data-panel') !== name; });
+    if (setHash){
+      try { history.replaceState(null, '', TAB_HASH[name] || '#checker'); } catch(e){}
+    }
+  }
+  tabBtns.forEach(function(b){
+    b.addEventListener('click', function(){ switchTab(b.getAttribute('data-tab'), true); });
+  });
+  function applyHashTab(){
+    if (location.hash === '#grade') switchTab('grade', false);
+    else if (location.hash === '#generator') switchTab('generator', false);
+    else if (location.hash === '#checker') switchTab('checker', false);
+  }
+  applyHashTab();
+  window.addEventListener('hashchange', applyHashTab);
+  $$('.topnav a').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var h = a.getAttribute('href');
+      var map = { '#checker': 'checker', '#grade': 'grade', '#generator': 'generator' };
+      if (map[h]){
+        e.preventDefault();
+        switchTab(map[h], true);
+        var t = document.querySelector('.tabs');
+        if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* =========================================================
+     ① 쉬운 대상·과태료 판정 위저드
+     ========================================================= */
+  var state = { kind: null, big: null, done: null, part: null, rec: null };
+  var curKey = 0;
+  var steps = $$('.step');
+  var nextBtn = $('#nextBtn');
+  var backBtn = $('#backBtn');
+  var wizBar = $('#wizBar');
+  var stepNow = $('#stepNow');
+  var wizDots = $('#wizDots');
+  var q2General = $('#q2General');
+  var q2Construction = $('#q2Construction');
+  var wizardCard = $('#wizardCard');
+  var resultEl = $('#result');
+
+  function stepValid(key){
+    if (key === 0) return !!state.kind;
+    if (key === 1) return state.big === 'yes' || state.big === 'no';
+    if (key === 2) return !!(state.done && state.part && state.rec);
+    return false;
+  }
+
+  function renderStep(){
+    steps.forEach(function(s){ s.classList.toggle('is-active', Number(s.getAttribute('data-step')) === curKey); });
+    stepNow.textContent = String(curKey + 1);
+    wizBar.style.width = ((curKey + 1) / 3 * 100).toFixed(2) + '%';
+    $$('#wizDots span').forEach(function(d, i){
+      d.classList.toggle('on', i === curKey);
+      d.classList.toggle('done', i < curKey);
+    });
+    backBtn.hidden = (curKey === 0);
+    nextBtn.hidden = (curKey !== 2);
+    nextBtn.disabled = !(curKey === 2 && stepValid(2));
+    q2General.hidden = state.kind !== 'general';
+    q2Construction.hidden = state.kind !== 'construction';
+  }
+
+  function scrollWizard(){
+    try { wizardCard.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch(e){}
+  }
+
+  document.addEventListener('change', function(ev){
+    var t = ev.target;
+    if (!t || !t.name) return;
+    if (t.name === 'kind'){
+      state.kind = t.value;
+      state.big = null;
+      $$('input[name="big"]').forEach(function(r){ r.checked = false; });
+      curKey = 1;
+      renderStep();
+      scrollWizard();
+    } else if (t.name === 'big'){
+      state.big = t.value;
+      curKey = 2;
+      renderStep();
+      scrollWizard();
+    } else if (t.name === 'done' || t.name === 'part' || t.name === 'rec'){
+      state[t.name] = t.value;
+      renderStep();
+    }
+  });
+
+  backBtn.addEventListener('click', function(){
+    if (curKey > 0){ curKey -= 1; renderStep(); scrollWizard(); }
+  });
+
+  nextBtn.addEventListener('click', function(){
+    if (curKey === 2 && stepValid(2)) showResult();
+  });
+
+  /* ---------- 결과 ---------- */
+  var OUTCOMES = {
+    liable: {
+      badge: '과태료 부과 대상',
+      title: '2027-01-01부터 과태료 부과 대상',
+      sub: '상시근로자 50인 이상(건설업 공사금액 50억 원 이상) 사업장으로, 2027년 1월 1일부터 산업안전보건법 제36조 의무 위반에 과태료가 부과됩니다. 아래 미이행 항목은 2027-01-01 이후에도 그대로이면 과태료 대상입니다.'
+    },
+    ready: {
+      badge: '의무 이행 중',
+      title: '현재 기준 과태료 대상 아님 — 의무 이행 중',
+      sub: '과태료 부과 대상 규모(상시근로자 50인 이상 또는 건설업 공사금액 50억 원 이상)에 해당하지만, 답변 기준으로는 실시·노동자 참여·공유·기록 의무를 모두 이행하고 있습니다. 매년 1회 이상 정기평가와 변경 시 수시평가는 계속 이어가야 합니다.'
+    },
+    deferred: {
+      badge: '과태료 유예 (2028-01-01부터)',
+      title: '50인 미만 — 과태료는 2028-01-01부터 (의무는 지금도 적용)',
+      sub: '상시근로자 50인 미만(건설업 공사금액 50억 원 미만) 사업장은 과태료 부과가 2028년 1월 1일까지 유예됩니다. 다만 위험성평가 실시 의무는 지금도 모든 사업장에 적용되며, 2028년부터는 현재의 미이행 상태가 그대로 과태료 대상이 됩니다.'
+    }
+  };
+  var ST_ICON = { hit: '!', miss: '✓', note: '⏳' };
+
+  function reasonRows(s, ev){
+    var rows = [];
+    var isC = s.kind === 'construction';
+    if (s.big === 'yes'){
+      rows.push({ st: 'hit', label: isC ? '업종·규모: 건설업 · 공사금액 50억 원 이상' : '업종·규모: 일반 사업장 · 상시근로자 50명 이상', detail: '2027-01-01부터 과태료 부과 대상 규모 (고용노동부 보도자료 2026-12-27)' });
+    } else {
+      rows.push({ st: 'note', label: isC ? '업종·규모: 건설업 · 공사금액 50억 원 미만' : '업종·규모: 일반 사업장 · 상시근로자 50명 미만', detail: '과태료 부과는 2028-01-01부터 — 위험성평가 의무 자체는 현재도 적용' });
+    }
+    if (s.done === 'no') rows.push({ st: 'hit', label: '위험성평가 실시: 미실시(또는 확인 안 됨)', detail: '산업안전보건법 제36조 제1항 위반 — 과태료 1차 500만 · 2차 700만 · 3차 1,000만 원' });
+    else rows.push({ st: 'miss', label: '위험성평가 실시: 실시함', detail: '산업안전보건법 제36조 제1항 이행' });
+
+    if (s.part === 'no') rows.push({ st: 'hit', label: '노동자 참여·결과 공유: 미이행', detail: '제36조 제2~4항 위반 — 1차 150만 · 2차 300만 · 3차 500만 원 (일정·결과 중 하나만 미공유 시 100/200/300만 원)' });
+    else rows.push({ st: 'miss', label: '노동자 참여·결과 공유: 이행함', detail: '제36조 제2~4항 이행 — 참여 + 실시 일정·결과 공유' });
+
+    if (s.rec === 'no') rows.push({ st: 'hit', label: '결과 기록·보존: 미이행', detail: '제36조 제5항 위반 — 1차 50만 · 2차 150만 · 3차 300만 원' });
+    else rows.push({ st: 'miss', label: '결과 기록·보존: 이행함', detail: '제36조 제5항 이행 — 3년 보존' });
+    return rows;
+  }
+
+  function penaltyHTML(s, ev){
+    if (!ev.violations.length){
+      return '<div class="pen-box"><div class="pen-head"><span class="pen-k">예상 과태료 항목별 최대 합계</span><span class="pen-total" id="penaltyTotal">0원</span></div>' +
+        '<p class="pen-note" style="padding:12px 14px;margin:0">미이행 항목이 없어 예상 과태료는 <strong>0원</strong>입니다. 이 상태를 유지하세요.</p></div>';
+    }
+    var rows = ev.violations.map(function(v){
+      return '<tr><td>' + esc(v.label) + '<span class="law-s">' + esc(v.law) + '</span></td>' +
+        '<td class="num">' + wonMan(v.amounts[0]) + '</td><td class="num">' + wonMan(v.amounts[1]) + '</td><td class="num"><b>' + wonMan(v.amounts[2]) + '</b></td></tr>';
+    }).join('');
+    var headLabel = ev.deferred
+      ? '2028-01-01부터 적용될 때 예상 과태료 (현재 상태 기준 · 최대)'
+      : '예상 과태료 항목별 최대 합계 (3차 기준)';
+    return '<div class="pen-box">' +
+      '<div class="pen-head"><span class="pen-k">' + headLabel + '</span><span><span class="pen-total" id="penaltyTotal">' + wonMan(ev.maxSum) + '</span> <span class="pen-first">1차 합계 <b id="penaltyFirst">' + wonMan(ev.firstSum) + '</b></span></span></div>' +
+      '<div class="doc-scroll"><table class="pen-table"><thead><tr><th>위반 항목</th><th class="num">1차</th><th class="num">2차</th><th class="num">3차 이상(최대)</th></tr></thead>' +
+      '<tbody>' + rows + '</tbody>' +
+      '<tfoot><tr><td>합계' + (ev.violations.length > 1 ? ' (' + ev.violations.length + '개 항목)' : '') + '</td><td class="num">' + wonMan(ev.firstSum) + '</td><td class="num">' + wonMan(ev.secondSum) + '</td><td class="num">' + wonMan(ev.maxSum) + '</td></tr></tfoot></table></div>' +
+      '<p class="pen-note" style="padding:10px 14px 12px;margin:0"><strong>계산 기준:</strong> 위반 항목별 3차(최대) 금액의 합계입니다. 차수는 최근 5년간 같은 위반으로 과태료 부과처분을 받은 횟수에 따라 올라가며, 실제 부과는 적발 시점의 차수 금액으로 정해집니다. ' +
+      '<strong>규모별 감경(별표 35 제3호):</strong> 상시 50명 이상 100명 미만(건설업 공사금액 40억 원 이상)은 90%, 10명 이상 50명 미만(건설업 10억 원 이상)은 80%, 10명 미만(건설업 3억 원 미만)은 70%를 곱해 부과합니다. ' +
+      '<strong>중대재해 발생 사업장 등</strong>에서 적발된 위반은 차수와 관계없이 3차 이상 금액이 부과됩니다. ' +
+      '<strong>특별지도기간(2027-01-01~03-31):</strong> 명백한 의무 불이행이 확인돼도 먼저 시정기간을 부여하고, 불응 시에만 과태료를 부과합니다. 중대재해 발생 사업장 등은 즉시 부과됩니다.</p>' +
+      '</div>';
+  }
+
+  function todoHTML(outcome, s, ev){
+    var items = [];
+    if (outcome === 'liable'){
+      if (s.done === 'no') items.push('최근 12개월 안에 위험성평가를 실시하세요. 유해·위험요인을 파악하고 빈도×강도로 위험성을 결정해 개선대책까지 수립·이행해야 합니다(「② 위험도 계산기」로 우선순위를 정할 수 있습니다).');
+      if (s.part === 'no') items.push('실제 작업에 종사하는 노동자를 평가에 참여시키고(사업장 순회 점검 + 설문·면담), 실시 일정과 결과(유해·위험요인·등급·개선대책·이행 결과)를 교육·설명회·게시·서면·전자적 방법으로 알리세요. 근로자대표가 요구하면 협의해 참여시켜야 합니다.');
+      if (s.rec === 'no') items.push('실시 시기·담당자, 참여 근로자·근로자대표, 평가 결과·개선대책을 기록해 개선대책 수립 완료 다음 날부터 3년간 보존하세요(종이·전자문서 모두 가능).');
+      items.push('「③ 서류 자동 생성기」에서 실시규정·위험성평가표·노동자 참여·공유 확인서 초안을 먼저 만들어 두세요.');
+      items.push('특별지도기간(2027-01-01~03-31)에는 위반이 확인돼도 먼저 시정기간이 주어집니다. 이 기간에 자율적으로 정비하면 과태료를 피할 수 있습니다. 단, 중대재해 발생 사업장 등은 즉시 부과됩니다.');
+    } else if (outcome === 'ready'){
+      items.push('매년 1회 이상 정기평가를 실시하고, 설비·작업 변경이나 산업재해 발생 시에는 관련 작업 전까지 수시평가를 실시하세요.');
+      items.push('신규 채용자에게는 작업 시작 전에 위험성평가 결과를 공유하세요.');
+      items.push('평가 결과 기록은 개선대책 수립 완료 다음 날부터 3년간 보존하세요.');
+      items.push('「③ 서류 자동 생성기」로 실시규정·평가표·확인서 초안을 갖춰 두면 다음 정기평가 때 바로 쓸 수 있습니다.');
+    } else {
+      items.push('위험성평가 의무는 지금도 모든 사업장에 적용됩니다. 2028-01-01 전에 미리 준비해 두면 과태료를 피할 수 있습니다.');
+      if (s.done === 'no') items.push('위험성평가를 먼저 실시하세요. 유해·위험요인 파악 → 위험성 결정 → 개선대책 수립·이행 순서입니다.');
+      if (s.part === 'no') items.push('노동자를 평가에 참여시키고 실시 일정·결과를 직원에게 공유하세요(근로자대표가 요구하면 협의해 참여).');
+      if (s.rec === 'no') items.push('평가 결과를 기록해 개선대책 수립 완료 다음 날부터 3년간 보존하세요.');
+      if (s.done === 'yes' && s.part === 'yes' && s.rec === 'yes') items.push('현재로서는 미이행 항목이 없습니다. 이 상태를 유지하세요.');
+      items.push('「③ 서류 자동 생성기」로 초안을 만들어 두고, 특별지도기간(2027-01-01~03-31)의 지방고용노동관서 안내·지원도 함께 활용하세요.');
+    }
+    return '<ul class="todo-list">' + items.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+  }
+
+  function showResult(){
+    var ev = evaluatePenalty(state);
+    var o = OUTCOMES[ev.outcome];
+    var ddStart = ddayText(2027, 1, 1);
+    var ddGuide = ddayText(2027, 3, 31);
+    var ddSmall = ddayText(2028, 1, 1);
+    var ddayHTML;
+    if (ev.outcome === 'deferred'){
+      ddayHTML = '<div class="dday-box"><span class="dd-n">' + ddSmall + '</span><span class="dd-l">2028-01-01 과태료 부과 시작까지 (50인 미만 유예) · 참고: 특별지도기간(2027-01-01~03-31) 종료까지 <b id="ddGuideInResult">' + ddGuide + '</b></span></div>';
+    } else {
+      ddayHTML = '<div class="dday-box"><span class="dd-n">' + ddStart + '</span><span class="dd-l">2027-01-01 과태료 부과 시작까지 · 특별지도기간(2027-01-01~03-31) 종료까지 <b id="ddGuideInResult">' + ddGuide + '</b></span></div>';
+    }
+    var rows = reasonRows(state, ev);
+    var reasonsHTML = rows.map(function(r){
+      return '<li class="' + r.st + '"><span class="st" aria-hidden="true">' + ST_ICON[r.st] + '</span><span><span class="r-label">' + esc(r.label) + '</span><span class="r-detail">' + esc(r.detail) + '</span></span></li>';
+    }).join('');
+
+    var todoTitle = ev.outcome === 'liable' ? '할 일 (과태료 피하는 순서)' : ev.outcome === 'ready' ? '유지할 일' : '2028년 전에 할 일';
+
+    var ctaHTML =
+      '<div class="r-block">' +
+        '<h3><span class="ic">📦</span>서류 준비를 더 빠르게</h3>' +
+        '<div class="cta">' +
+          '<span class="cta-tag">크몽 출시 준비 중 · 단일가 29,000원 예정</span>' +
+          '<h3>2027 위험성평가 자가준비 키트 (서류 5종 + 업종별 엑셀 자동계산기)</h3>' +
+          '<p>실시규정·위험성평가표·노동자 참여·공유 확인서 등 편집 가능한 서식 5종과 업종별 엑셀 자동계산기를 묶은 패키지입니다. 현재 크몽 출시 준비 중(단일가 29,000원 예정)이며, 승인되면 여기서 바로 연결됩니다.</p>' +
+          '<div class="cta-actions">' +
+            '<span class="btn btn-primary" aria-disabled="true">크몽 출시 준비 중 — 승인되면 연결</span>' +
+            '<a class="btn btn-ghost" href="mailto:geocheck.studio@gmail.com?subject=' + encodeURIComponent('2027 위험성평가 자가준비 키트 출시 알림 요청') + '">출시 알림 문의</a>' +
+            '<button class="btn btn-quiet" type="button" id="ctaToGen">③ 서류 자동 생성기로 가기 →</button>' +
+          '</div>' +
+          '<p class="cta-fine">이 키트는 업무 보조 자가준비 도구이며 법률 자문·대행·공식 인증서 발급이 아닙니다.</p>' +
+        '</div>' +
+        '<div class="ext-links">' +
+          '<a class="ext-link" href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20474" target="_blank" rel="noopener noreferrer">고용노동부 보도자료 (2026-12-27) ↗</a>' +
+          '<a class="ext-link" href="https://www.law.go.kr/법령/산업안전보건법" target="_blank" rel="noopener noreferrer">국가법령정보센터 산업안전보건법 ↗</a>' +
+          '<a class="ext-link" href="https://kras.kosha.or.kr" target="_blank" rel="noopener noreferrer">안전보건공단 KRAS 위험성평가 ↗</a>' +
+          '<a class="ext-link" href="https://secretpjh.github.io/calc-hub/" target="_blank" rel="noopener noreferrer">계산허브 — 세금·육아 계산기 ↗</a>' +
+        '</div>' +
+      '</div>';
+
+    var lawBox =
+      '<p class="law-box" style="margin-top:10px">' +
+      '<strong>근거 법령:</strong> 산업안전보건법 제36조(위험성평가의 실시) · 제175조(과태료) · 같은 법 시행령 별표 35(과태료의 부과기준, 2026-07-28 개정 — 별표 35 제4호머목의2~머목의6 시행일: 상시 50인 이상 2027-01-01, 50인 미만 2028-01-01) · 같은 법 시행규칙 제37조~제37조의4 · 사업장 위험성평가에 관한 지침(고용노동부고시 제2026-73호) · 고용노동부 보도자료(2026-12-27) · 법령 기준일 2026-12-30.<br>' +
+      '법 제36조는 업종·규모와 관계없이 노동자를 1명 이상 고용한 모든 사업장(사무직만 있는 곳 포함)에 적용됩니다. 이 판정은 입력한 업종·규모·현재 상태를 기준으로 한 참고 결과입니다.</p>';
+
+    resultEl.setAttribute('data-outcome', ev.outcome);
+    resultEl.innerHTML =
+      '<div class="card result-card">' +
+        '<div class="verdict">' +
+          '<span class="verdict-badge">' + esc(o.badge) + ' · 법령 기준일 2026-12-30</span>' +
+          '<h2 class="verdict-title">' + esc(o.title) + '</h2>' +
+          '<p class="verdict-sub">' + esc(o.sub) + '</p>' +
+          ddayHTML +
+        '</div>' +
+        '<div class="result-body">' +
+          '<div class="r-block">' +
+            '<h3><span class="ic">✓</span>판정 근거 요약</h3>' +
+            '<ul class="reason-list">' + reasonsHTML + '</ul>' +
+            lawBox +
+          '</div>' +
+          '<div class="r-block">' +
+            '<h3><span class="ic">₩</span>예상 과태료</h3>' +
+            penaltyHTML(state, ev) +
+          '</div>' +
+          '<div class="r-block">' +
+            '<h3><span class="ic">→</span>' + esc(todoTitle) + '</h3>' +
+            todoHTML(ev.outcome, state, ev) +
+          '</div>' +
+          ctaHTML +
+          '<div class="result-actions">' +
+            '<button class="btn btn-ghost" type="button" id="editBtn">← 답변 수정</button>' +
+            '<button class="btn btn-ghost" type="button" id="restartBtn">처음부터 다시 판정</button>' +
+            '<button class="btn btn-quiet" type="button" id="toGradeBtn">② 위험도 계산하러 가기 →</button>' +
+            '<button class="btn btn-ghost" type="button" id="toGenBtn">③ 서류 만들기 →</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    wizardCard.hidden = true;
+    resultEl.hidden = false;
+    try { resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch(e){}
+
+    $('#editBtn').addEventListener('click', function(){
+      resultEl.hidden = true;
+      wizardCard.hidden = false;
+      curKey = 2;
+      renderStep();
+      scrollWizard();
+    });
+    $('#restartBtn').addEventListener('click', function(){
+      state = { kind: null, big: null, done: null, part: null, rec: null };
+      curKey = 0;
+      wizardCard.querySelectorAll('input[type="radio"]').forEach(function(i){ i.checked = false; });
+      resultEl.hidden = true;
+      wizardCard.hidden = false;
+      renderStep();
+      scrollWizard();
+    });
+    $('#toGradeBtn').addEventListener('click', function(){
+      switchTab('grade', true);
+      $('.tabs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    function goGen(){
+      switchTab('generator', true);
+      $('.tabs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    $('#toGenBtn').addEventListener('click', goGen);
+    $('#ctaToGen').addEventListener('click', goGen);
+  }
+
+  /* =========================================================
+     ② 위험성 등급(빈도×강도) 빠른 계산기
+     ========================================================= */
+  var DEFAULT_RISK_ROWS = [
+    { name: '바닥 전선·문턱에 걸려 넘어짐', freq: 3, sev: 2 },
+    { name: '무거운 물건을 들어 올리다 허리 부상', freq: 4, sev: 2 },
+    { name: '멀티콘센트 과부하로 화재', freq: 1, sev: 4 }
+  ];
+  var riskRows = [];
+  var riskSeq = 0;
+  var riskBody = $('#riskBody');
+
+  function newRiskId(){ return 'r' + (++riskSeq); }
+  function findRiskRow(id){
+    for (var i = 0; i < riskRows.length; i++) if (riskRows[i].id === id) return riskRows[i];
+    return null;
+  }
+  function loadRiskRows(list){
+    riskRows = list.map(function(r){ return { id: newRiskId(), name: r.name || '', freq: r.freq || 3, sev: r.sev || 2 }; });
+    renderRiskStructure();
+  }
+  function numOpts(max, sel){
+    var o = '';
+    for (var i = 1; i <= max; i++) o += '<option value="' + i + '"' + (i === sel ? ' selected' : '') + '>' + i + '</option>';
+    return o;
+  }
+  function renderRiskStructure(){
+    if (!riskRows.length){
+      riskBody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:18px">항목이 없습니다. [＋ 항목 추가]를 눌러 주세요.</td></tr>';
+      updateRiskCalc();
+      return;
+    }
+    riskBody.innerHTML = riskRows.map(function(r, i){
+      return '<tr data-rid="' + r.id + '">' +
+        '<td class="num">' + (i + 1) + '</td>' +
+        '<td><input type="text" data-field="name" value="' + esc(r.name) + '" aria-label="유해·위험요인 ' + (i + 1) + '"></td>' +
+        '<td class="num"><select data-field="freq" aria-label="빈도 ' + (i + 1) + '">' + numOpts(5, r.freq) + '</select></td>' +
+        '<td class="num"><select data-field="sev" aria-label="강도 ' + (i + 1) + '">' + numOpts(4, r.sev) + '</select></td>' +
+        '<td class="num"><span class="risk-score" id="rs-score-' + r.id + '">—</span></td>' +
+        '<td><span class="grade" id="rs-grade-' + r.id + '">—</span></td>' +
+        '<td class="num"><span class="risk-prio" id="rs-prio-' + r.id + '">—</span></td>' +
+        '<td class="num"><button type="button" class="risk-del" data-del="' + r.id + '" aria-label="항목 삭제">✕</button></td>' +
+      '</tr>';
+    }).join('');
+    updateRiskCalc();
+  }
+  function updateRiskCalc(){
+    var n = riskRows.length;
+    var scored = riskRows.map(function(r, i){
+      var freq = parseInt(r.freq, 10) || 1;
+      var sev = parseInt(r.sev, 10) || 1;
+      var score = freq * sev;
+      return { i: i, row: r, score: score, grade: gradeOf(score) };
+    });
+    var order = scored.slice().sort(function(a, b){ return b.score - a.score || a.i - b.i; });
+    var rank = {};
+    order.forEach(function(o, pos){ rank[o.i] = pos + 1; });
+    var counts = { low: 0, mid: 0, high: 0, very: 0 };
+    scored.forEach(function(o){
+      counts[o.grade.key] += 1;
+      var sEl = document.getElementById('rs-score-' + o.row.id);
+      if (sEl){
+        sEl.textContent = String(o.score);
+        var gEl = document.getElementById('rs-grade-' + o.row.id);
+        gEl.textContent = o.grade.label;
+        gEl.className = 'grade ' + o.grade.cls;
+        var pEl = document.getElementById('rs-prio-' + o.row.id);
+        pEl.textContent = String(rank[o.i]);
+        pEl.classList.toggle('is-top', rank[o.i] <= 3 && o.score > 0);
+      }
+    });
+    $('#riskCount').textContent = n + '개';
+    if (n && order.length){
+      var top = order[0];
+      $('#riskMax').textContent = top.score + '점 · ' + top.grade.label;
+      $('#riskMaxName').textContent = top.row.name || '(이름 미입력)';
+    } else {
+      $('#riskMax').textContent = '—';
+      $('#riskMaxName').textContent = '—';
+    }
+    var danger = counts.high + counts.very;
+    $('#riskDangerCount').textContent = danger + '개';
+    $('#riskDist').textContent = '낮음 ' + counts.low + ' · 보통 ' + counts.mid + ' · 높음 ' + counts.high + ' · 매우높음 ' + counts.very;
+
+    var top3 = order.filter(function(o){ return o.score > 0; }).slice(0, 3);
+    if (!top3.length){
+      $('#riskTop').innerHTML = '<li>항목을 입력하면 우선순위가 자동으로 정해집니다.</li>';
+    } else {
+      $('#riskTop').innerHTML = top3.map(function(o){
+        return '<li><b>' + o.score + '점</b> (' + o.grade.label + ') — ' + esc(o.row.name || '(이름 미입력)') + ' · 빈도 ' + o.row.freq + ' × 강도 ' + o.row.sev + ' → ' + o.grade.action + '</li>';
+      }).join('');
+    }
+  }
+  riskBody.addEventListener('input', function(ev){
+    var t = ev.target;
+    if (!t || !t.getAttribute || t.getAttribute('data-field') !== 'name') return;
+    var tr = t.closest('tr');
+    if (!tr) return;
+    var row = findRiskRow(tr.getAttribute('data-rid'));
+    if (row){ row.name = t.value; updateRiskCalc(); }
+  });
+  riskBody.addEventListener('change', function(ev){
+    var t = ev.target;
+    var field = (t && t.getAttribute) ? t.getAttribute('data-field') : null;
+    if (field !== 'freq' && field !== 'sev') return;
+    var tr = t.closest('tr');
+    if (!tr) return;
+    var row = findRiskRow(tr.getAttribute('data-rid'));
+    if (row){ row[field] = parseInt(t.value, 10); updateRiskCalc(); }
+  });
+  riskBody.addEventListener('click', function(ev){
+    var t = ev.target;
+    if (!t || !t.getAttribute) return;
+    var id = t.getAttribute('data-del');
+    if (!id) return;
+    riskRows = riskRows.filter(function(r){ return r.id !== id; });
+    renderRiskStructure();
+  });
+  $('#riskAdd').addEventListener('click', function(){
+    var id = newRiskId();
+    riskRows.push({ id: id, name: '', freq: 3, sev: 2 });
+    renderRiskStructure();
+    var inp = riskBody.querySelector('tr[data-rid="' + id + '"] input[data-field="name"]');
+    if (inp) inp.focus();
+  });
+  $('#riskReset').addEventListener('click', function(){
+    loadRiskRows(DEFAULT_RISK_ROWS);
+    $('#riskPreset').value = '';
+  });
+  $('#riskPreset').addEventListener('change', function(){
+    var k = this.value;
+    if (!k || !INDUSTRY_DATA[k]) return;
+    loadRiskRows(INDUSTRY_DATA[k].items);
+    this.value = '';
+  });
+  loadRiskRows(DEFAULT_RISK_ROWS);
+
+  /* =========================================================
+     ③ 제출·비치 서류 자동 생성기
+     ========================================================= */
+  var genForm = $('#genForm');
+  var genSampleBtn = $('#genSample');
+  var genPrintBtn = $('#genPrint');
+  var genCopyStatus = $('#genCopyStatus');
+  var docConfirmText = $('#docConfirmText');
+  var GEN_SAMPLE = { company: '(주)한빛오피스', owner: '김안전', industry: 'office', workers: '62', date: '2027-01-04', cycle: 'annual' };
+  var genItems = [];
+  var genItemSeq = 0;
+
+  function escGen(s){ return String(s).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
+  function isoToKor(iso){
+    if (!iso) return '(날짜 미입력)';
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+    if (!m) return iso;
+    return m[1] + '년 ' + parseInt(m[2], 10) + '월 ' + parseInt(m[3], 10) + '일';
+  }
+  function findGenItem(id){
+    for (var i = 0; i < genItems.length; i++) if (genItems[i].id === id) return genItems[i];
+    return null;
+  }
+  function loadIndustryItems(key){
+    genItems = [];
+    var d = INDUSTRY_DATA[key];
+    if (!d){ renderGenItems(); return; }
+    d.items.forEach(function(it){
+      genItems.push({ id: 'g' + (++genItemSeq), name: it.name, freq: it.freq, sev: it.sev, action: it.action, owner: it.owner, checked: true, custom: false });
+    });
+    renderGenItems();
+  }
+  function renderGenItems(){
+    var box = $('#genItemList');
+    if (!genItems.length){
+      box.innerHTML = '<p class="gen-cyc-note">업종을 선택하면 대표 유해·위험요인 5개가 자동으로 채워지고, 체크로 넣고 뺄 수 있습니다.</p>';
+      return;
+    }
+    box.innerHTML = genItems.map(function(it){
+      return '<label class="gen-check"><input type="checkbox" data-item="' + it.id + '"' + (it.checked ? ' checked' : '') + '><span>' + escGen(it.name) + ' <small style="color:var(--muted)">(' + it.freq + '×' + it.sev + '=' + (it.freq * it.sev) + '점)</small></span></label>';
+    }).join('');
+  }
+
+  function readGen(){
+    var company = ($('#genCompany').value || '').trim();
+    var owner = ($('#genOwner').value || '').trim();
+    var indKey = $('#genIndustry').value || '';
+    var workersRaw = ($('#genWorkers').value || '').trim();
+    var date = $('#genDate').value || '';
+    var cycle = $('#genCycle').value || 'annual';
+    var indLabel = (indKey && INDUSTRY_DATA[indKey]) ? INDUSTRY_DATA[indKey].label : '(업종 미선택)';
+    var workers = workersRaw === '' ? NaN : parseInt(workersRaw, 10);
+    var items = genItems.filter(function(it){ return it.checked; });
+    return {
+      company: company || '(회사명 미입력)', companyRaw: company,
+      owner: owner || '(성명 미입력)', ownerRaw: owner,
+      indKey: indKey, indLabel: indLabel,
+      workers: workers,
+      workersText: isNaN(workers) ? '(근로자 수 미입력)' : workers.toLocaleString('ko-KR') + '명',
+      date: date, dateKor: isoToKor(date),
+      cycle: cycle,
+      cycleLabel: cycle === 'occasional' ? '수시 (변경·사고 때마다)' : '연 1회 (정기평가 중심)',
+      items: items
+    };
+  }
+
+  function buildRule(g){
+    var cycleText = g.cycle === 'occasional'
+      ? '「산업안전보건법 시행규칙」 제37조에 따라 최초평가는 사업장에서 최초로 작업을 시작하기 전까지, 정기평가는 최초평가를 실시한 연도의 다음 연도부터 매년 1회 이상 실시한다. 또한 사업장 건설물의 설치·이전·변경·해체, 기계·기구·설비·원재료의 신규 도입·변경, 작업방법·절차의 변경, 산업재해·중대산업사고 발생 시 관련 작업을 시작하기 전까지 수시평가를 실시한다.'
+      : '「산업안전보건법 시행규칙」 제37조에 따라 최초평가 후 매년 1회 이상 정기평가를 실시한다(작성 기준일 ' + escGen(g.dateKor) + ' 기준 연 1회). 다만 사업장 건설물의 설치·이전·변경·해체, 기계·기구·설비·원재료의 신규 도입·변경, 작업방법·절차의 변경, 산업재해 발생 등의 사유가 있으면 관련 작업을 시작하기 전까지 수시평가를 실시한다.';
+    return '<ol class="doc-list">' +
+      '<li><b>제1조(목적 및 방법)</b> 이 규정은 「산업안전보건법」 제36조 및 같은 법 시행규칙 제37조에 따라 ' + escGen(g.company) + '의 위험성평가 실시에 관한 사항을 정한다. 위험성평가는 빈도·강도법(가능성 1~5 × 중대성 1~4, 1~20점)으로 실시하며, ① 유해·위험요인 파악 ② 위험성 결정 ③ 개선대책 수립·이행의 순서로 진행한다.</li>' +
+      '<li><b>제2조(평가담당자 및 책임자의 역할)</b> 위험성평가를 총괄하는 사람은 ' + escGen(g.owner) + '(대표자 또는 안전보건관리책임자)으로 한다. 관리감독자는 소속 작업의 유해·위험요인 파악과 개선대책 이행에 참여하고, 안전관리자·보건관리자는 기술적 사항을 보좌한다. (사업장: ' + escGen(g.indLabel) + ' · 상시근로자 ' + escGen(g.workersText) + ')</li>' +
+      '<li><b>제3조(평가 시기)</b> ' + cycleText + '</li>' +
+      '<li><b>제4조(근로자 및 근로자대표의 참여 방법)</b> 해당 작업에 실제 종사하는 근로자를 유해·위험요인 파악, 위험성 결정, 개선대책 수립, 이행 후 확인 단계에 참여시킨다(사업장 순회 점검 + 설문조사·면담). 근로자대표가 참여를 요구하면 참여 일정·범위·방법을 협의하여 참여시킨다.</li>' +
+      '<li><b>제5조(근로자에 대한 공유 방법)</b> 실시 전에는 실시 일정을, 실시 후에는 파악한 유해·위험요인, 위험성 결정 결과, 개선대책 수립 내용 및 이행 결과를 안전보건교육, 설명회, 사업장 게시, 문서 전달, 전자적 방법 중 하나 이상으로 알린다. 신규 채용 등으로 공유받지 못한 근로자에게는 작업 시작 전에 공유한다.</li>' +
+      '<li><b>제6조(결과의 기록·보존 방법)</b> 실시 시기 및 담당자, 참여한 근로자 및 근로자대표, 파악한 유해·위험요인·위험성 결정 결과·개선대책 및 이행 결과를 기록하고, 개선대책 수립을 완료한 다음 날부터 3년간 보존한다(전자문서 가능).</li>' +
+      '</ol>' +
+      '<p class="doc-article">제정일: ' + escGen(g.dateKor) + ' · ' + escGen(g.company) + ' 대표자/안전보건관리책임자 ' + escGen(g.owner) + ' (서명)</p>';
+  }
+
+  function buildConfirmText(g){
+    var itemsList = g.items.map(function(it, i){
+      var score = it.freq * it.sev;
+      return '   ' + (i + 1) + '. ' + it.name + ' (빈도 ' + it.freq + ' × 강도 ' + it.sev + ' = ' + score + '점, ' + gradeOf(score).label + ')';
+    }).join('\n');
+    return [
+      '노동자 참여·결과 공유 확인서 (초안)',
+      '',
+      '회사명: ' + g.company,
+      '업종: ' + g.indLabel + ' · 상시근로자 ' + g.workersText,
+      '작성 기준일: ' + g.dateKor,
+      '작성자: ' + g.owner + ' (대표자 / 안전보건관리책임자)',
+      '',
+      '1. 위 사업장은 「산업안전보건법」 제36조 및 같은 법 시행규칙 제37조의2·제37조의3에 따라 ' + g.dateKor + ' 위험성평가를 실시하고, 해당 작업에 실제 종사하는 노동자가 유해·위험요인 파악, 위험성 결정, 개선대책 수립, 이행 후 확인 단계에 참여(사업장 순회 점검 + 설문·면담)하였음을 확인합니다.',
+      '',
+      '2. 위험성평가 실시 일정과 결과를 다음과 같이 노동자에게 공유하였음을 확인합니다.',
+      '   - 공유 일시: ' + g.dateKor,
+      '   - 공유 방법: 안전보건교육, 사업장 게시, 문서 전달, 전자적 방법(이메일·메신저) 중 해당 방법',
+      '   - 공유 내용: 실시 일정, 파악된 유해·위험요인 ' + g.items.length + '건, 위험성 결정 결과(등급), 개선대책 및 이행 결과',
+      '',
+      '3. 파악한 유해·위험요인 및 위험성 (' + g.items.length + '건)',
+      itemsList || '   (선택된 항목 없음)',
+      '',
+      '4. 근로자대표가 참여를 요구한 경우, 사업주는 참여 일정·범위·방법을 협의하여 참여시켰음을 확인합니다. (요구가 없으면 해당 없음)',
+      '',
+      '5. 평가 결과는 시행규칙 제37조의4에 따라 실시 시기·담당자, 참여 근로자·근로자대표, 평가 결과·개선대책을 기록하여 개선대책 수립 완료 다음 날부터 3년간 보존합니다.',
+      '',
+      '※ 본 문서는 자동 생성된 자가준비 초안(SAMPLE · 자가준비 초안)이며, 산업안전보건법 자문·대행·공식 인증서 발급이 아닙니다. 고용노동부·안전보건공단 최신 안내와 대조 후 사용하세요.',
+      '작성 기준일 ' + g.dateKor + ' · 법령 기준일 2026-12-30 · ' + g.company + ' · 작성자 ' + g.owner
+    ].join('\n');
+  }
+
+  function renderGen(){
+    var g = readGen();
+
+    /* ① 실시규정 */
+    $('#docRuleMeta').innerHTML =
+      '<span>회사명 <b>' + escGen(g.company) + '</b></span>' +
+      '<span>업종 <b>' + escGen(g.indLabel) + '</b></span>' +
+      '<span>상시근로자 <b>' + escGen(g.workersText) + '</b></span>' +
+      '<span>작성 기준일 <b>' + escGen(g.dateKor) + '</b></span>' +
+      '<span>작성자 <b>' + escGen(g.owner) + '</b></span>';
+    $('#docRuleBody').innerHTML = buildRule(g);
+
+    /* ② 평가표 */
+    $('#docTableMeta').innerHTML =
+      '<span>회사명 <b>' + escGen(g.company) + '</b></span>' +
+      '<span>업종 <b>' + escGen(g.indLabel) + '</b></span>' +
+      '<span>작성 기준일 <b>' + escGen(g.dateKor) + '</b></span>' +
+      '<span>평가 주기 <b>' + escGen(g.cycleLabel) + '</b></span>' +
+      '<span>항목 <b>' + g.items.length + '개</b></span>';
+    var rowsHTML = g.items.map(function(it, i){
+      var score = it.freq * it.sev;
+      var gd = gradeOf(score);
+      return '<tr><td>' + (i + 1) + '</td><td>' + escGen(it.name) + '</td>' +
+        '<td class="num">' + it.freq + '</td><td class="num">' + it.sev + '</td>' +
+        '<td class="num"><b>' + score + '</b></td>' +
+        '<td><span class="grade ' + gd.cls + '">' + gd.label + '</span></td>' +
+        '<td>' + escGen(it.action) + '</td><td>' + escGen(it.owner) + '</td></tr>';
+    }).join('');
+    $('#docEvalBody').innerHTML = rowsHTML || '<tr><td colspan="8" style="text-align:center;color:var(--muted)">업종을 선택하거나 유해·위험요인 항목을 추가하면 평가표가 채워집니다.</td></tr>';
+
+    if (!g.items.length){
+      $('#docEvalSummary').innerHTML = '업종을 선택하거나 유해·위험요인 항목을 추가하면 여기에 요약과 개선 우선순위가 표시됩니다.';
+    } else {
+      var sorted = g.items.map(function(it){ return { it: it, score: it.freq * it.sev }; }).sort(function(a, b){ return b.score - a.score; });
+      var mx = sorted[0];
+      var danger = sorted.filter(function(o){ return o.score >= 10; }).length;
+      $('#docEvalSummary').innerHTML = '<strong>' + g.items.length + '개 항목</strong> · 최고 위험성 <strong>' + mx.score + '점(' + gradeOf(mx.score).label + ')</strong> · 허용 불가능(높음 이상) <strong>' + danger + '개</strong><br>개선 우선순위: ' +
+        sorted.slice(0, 3).map(function(o, i){ return (i + 1) + ') ' + escGen(o.it.name) + ' (' + o.score + '점)'; }).join(' · ');
+    }
+
+    /* ③ 참여·공유 확인 및 서명부 */
+    $('#docConfirmMeta').innerHTML =
+      '<span>회사명 <b>' + escGen(g.company) + '</b></span>' +
+      '<span>업종 <b>' + escGen(g.indLabel) + '</b></span>' +
+      '<span>작성 기준일 <b>' + escGen(g.dateKor) + '</b></span>' +
+      '<span>작성자 <b>' + escGen(g.owner) + '</b></span>';
+    var signRows = [1, 2, 3, 4].map(function(n){
+      return '<tr><td>' + n + '</td><td></td><td></td><td></td><td></td><td>20&nbsp;&nbsp;.&nbsp;&nbsp;.&nbsp;&nbsp;.</td></tr>';
+    }).join('');
+    $('#docConfirmBody').innerHTML =
+      '<ol class="doc-list">' +
+        '<li><b>실시 일시·담당자</b> ' + escGen(g.dateKor) + ' · 담당자 ' + escGen(g.owner) + ' (대표자/안전보건관리책임자)</li>' +
+        '<li><b>참여 단계·방법</b> 유해·위험요인 파악, 위험성 결정, 개선대책 수립, 이행 후 확인 — 사업장 순회 점검 + 설문조사·면담으로 실제 종사하는 노동자가 참여</li>' +
+        '<li><b>근로자대표 참여</b> 요구 시 참여 일정·범위·방법을 협의해 참여 (요구가 없으면 해당 없음)</li>' +
+        '<li><b>공유 내용</b> 실시 일정 · 파악한 유해·위험요인 ' + g.items.length + '건 · 위험성 결정 결과(등급) · 개선대책 및 이행 결과</li>' +
+        '<li><b>공유 방법</b> 안전보건교육 / 설명회 / 사업장 게시 / 문서 전달 / 전자적 방법(이메일·메신저) 중 해당 방법</li>' +
+        '<li><b>기록·보존</b> 실시 시기·담당자, 참여 근로자·근로자대표, 평가 결과·개선대책을 기록해 개선대책 수립 완료 다음 날부터 3년 보존</li>' +
+      '</ol>' +
+      '<div class="doc-sub">참여 근로자 · 근로자대표 서명부 (성명은 직접 적어 주세요)</div>' +
+      '<div class="doc-scroll"><table class="doc-sign-table"><thead><tr><th>No.</th><th>소속·직무</th><th>성명</th><th>참여 구분(참여자/근로자대표)</th><th>서명</th><th>일자</th></tr></thead><tbody>' + signRows + '</tbody></table></div>';
+    docConfirmText.textContent = buildConfirmText(g);
+  }
+
+  function legacyCopy(txt){
+    var ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(txt){
+    if (navigator.clipboard && window.isSecureContext){
+      return navigator.clipboard.writeText(txt).then(function(){ return true; }).catch(function(){ return legacyCopy(txt); });
+    }
+    return Promise.resolve(legacyCopy(txt));
+  }
+  function safeFileName(s){ return String(s).replace(/[\\/:*?"<>|]/g, '').trim() || '회사'; }
+  function downloadFile(name, content, type){
+    var blob = new Blob([content], { type: type });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 1500);
+  }
+
+  genForm.addEventListener('input', function(ev){
+    var t = ev.target;
+    if (t && (t.id === 'genItemAdd' || t.id === 'genIndustry')) return;
+    if (t && t.getAttribute && t.getAttribute('data-item')) return;
+    renderGen();
+  });
+  genForm.addEventListener('change', function(ev){
+    var t = ev.target;
+    if (!t) return;
+    if (t.id === 'genIndustry'){
+      loadIndustryItems(t.value);
+      renderGen();
+      return;
+    }
+    if (t.getAttribute && t.getAttribute('data-item')){
+      var it = findGenItem(t.getAttribute('data-item'));
+      if (it) it.checked = t.checked;
+      renderGen();
+      return;
+    }
+    renderGen();
+  });
+  $('#genItemAddBtn').addEventListener('click', function(){
+    var v = ($('#genItemAdd').value || '').trim();
+    if (!v){ $('#genItemAdd').focus(); return; }
+    genItems.push({ id: 'g' + (++genItemSeq), name: v, freq: 2, sev: 3, action: '작업 전 점검·안전교육 실시, 개선대책 수립 후 재평가', owner: '관리감독자', checked: true, custom: true });
+    $('#genItemAdd').value = '';
+    renderGenItems();
+    renderGen();
+  });
+  $('#genItemAdd').addEventListener('keydown', function(ev){
+    if (ev.key === 'Enter'){ ev.preventDefault(); $('#genItemAddBtn').click(); }
+  });
+
+  genSampleBtn.addEventListener('click', function(){
+    $('#genCompany').value = GEN_SAMPLE.company;
+    $('#genOwner').value = GEN_SAMPLE.owner;
+    $('#genIndustry').value = GEN_SAMPLE.industry;
+    $('#genWorkers').value = GEN_SAMPLE.workers;
+    $('#genDate').value = GEN_SAMPLE.date;
+    $('#genCycle').value = GEN_SAMPLE.cycle;
+    loadIndustryItems(GEN_SAMPLE.industry);
+    genCopyStatus.textContent = '';
+    renderGen();
+  });
+  genPrintBtn.addEventListener('click', function(){ window.print(); });
+
+  $('#genCopy').addEventListener('click', function(){
+    copyText(docConfirmText.textContent).then(function(ok){
+      genCopyStatus.textContent = ok ? '✓ 확인서 텍스트 복사됨 (브라우저에서만 처리)' : '복사가 막혔어요 — 확인서 텍스트를 길게 눌러 직접 복사해 주세요.';
+    });
+  });
+  $('#genSaveTxt').addEventListener('click', function(){
+    var g = readGen();
+    downloadFile(safeFileName(g.companyRaw || '회사') + '_노동자_참여·공유_확인서_초안.txt', docConfirmText.textContent, 'text/plain;charset=utf-8');
+    genCopyStatus.textContent = '✓ .txt 파일로 저장했어요 (브라우저에서만 처리)';
+  });
+  $('#genSaveHtml').addEventListener('click', function(){
+    var g = readGen();
+    var title = escGen(g.company) + ' — 노동자 참여·결과 공유 확인서 (SAMPLE · 자가준비 초안)';
+    var html = '<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>' + title + '</title><style>body{font-family:"Malgun Gothic",sans-serif;max-width:820px;margin:32px auto;padding:0 20px;line-height:1.7;color:#111}pre{white-space:pre-wrap;font-family:inherit;font-size:14px}.wm{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;transform:rotate(-24deg);font-size:64px;font-weight:900;color:rgba(0,0,0,.06);pointer-events:none}</style></head><body><div class="wm">SAMPLE · 자가준비 초안</div><h1>' + title + '</h1><pre>' + escGen(docConfirmText.textContent) + '</pre></body></html>';
+    downloadFile(safeFileName(g.companyRaw || '회사') + '_노동자_참여·공유_확인서_초안.html', html, 'text/html;charset=utf-8');
+    genCopyStatus.textContent = '✓ .html 파일로 저장했어요 (브라우저에서만 처리)';
+  });
+
+  /* ---------- 초기 렌더 ---------- */
+  renderStep();
+  renderGenItems();
+  renderGen();
+})();
+</script>
+</body>
+</html>

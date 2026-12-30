@@ -1,0 +1,35 @@
+# 2027 위험성평가 과태료 대상 판정기 (Risk Check) — robots.txt
+# 무료 위험성평가 과태료 대상 판정기(3클릭 쉬운 판정) · 빈도×강도 위험도 계산기 · 서류 3종 자동 생성 미리보기(서버 전송 0건) · 법령 기준일 2026-12-30
+# 모든 일반 검색엔진과 주요 AI 검색·학습 크롤러에 공개합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://secretpjh.github.io/risk-check/sitemap.xml
