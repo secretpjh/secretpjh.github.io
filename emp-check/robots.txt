@@ -1,0 +1,35 @@
+# 2027 소득기반 고용보험·최저임금·4대보험 판정기 (EMP Check) — robots.txt
+# 무료 계산기 — 사장님 모드(2027 최저임금 10,700원·고용보험 월 보수 80만 원 기준·2026 vs 2027 4대보험·총인건비) + N잡러 모드(보수 합산 신청 기한·4대보험 변동) · 법령 기준일 2027-01-01
+# 모든 일반 검색엔진과 주요 AI 검색·학습 크롤러에 공개합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://secretpjh.github.io/emp-check/sitemap.xml
