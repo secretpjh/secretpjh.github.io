@@ -1,0 +1,35 @@
+# 2026 vs 2027 연말정산 헷갈림 종결 판정기 (tax-diff) — robots.txt
+# 2026년 귀속(2027년 1~2월 정산) vs 2027년 귀속(2028년 1~2월 정산) 공제 변경 즉시 분류 · 이번 1월 간소화 누락 서류 체크리스트 · 2027년 1월 D-day 일정 · 절세 효과 간이 계산(서버 전송 0건) · 법령 기준일 2027-01-01
+# 모든 일반 검색엔진과 주요 AI 검색·학습 크롤러에 공개합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://secretpjh.github.io/tax-diff/sitemap.xml
