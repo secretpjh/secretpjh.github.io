@@ -1,5 +1,5 @@
 # secretpjh.github.io — 루트 허브 robots.txt
-# 계산허브(CalcHub) · 티켓톡톡 LIVE · 정보보호 공시 판정기 · 위험성평가 과태료 판정기 · CI 분리보관 판정기 · K-Printables Studio
+# 계산허브(CalcHub) · 큰돈 이동 리허설 · 티켓톡톡 LIVE · 정보보호 공시 판정기 · 위험성평가 과태료 판정기 · CI 분리보관 판정기 · K-Printables Studio
 # 모든 일반 검색엔진과 주요 AI 검색·학습 크롤러에 공개합니다.
 
 User-agent: *
@@ -32,7 +32,9 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+Sitemap: https://secretpjh.github.io/sitemap.xml
 Sitemap: https://secretpjh.github.io/calc-hub/sitemap.xml
+Sitemap: https://secretpjh.github.io/wealth-rehearsal/sitemap.xml
 Sitemap: https://secretpjh.github.io/isds-check/sitemap.xml
 Sitemap: https://secretpjh.github.io/risk-check/sitemap.xml
 Sitemap: https://secretpjh.github.io/ci-check/sitemap.xml

@@ -1,0 +1,35 @@
+# 큰돈 이동 리허설 — 세무사 상담 전 3분 1단계 판정 (robots.txt)
+# 1주택 갈아타기 · 가족 증여/차용 · 해외주식 절세 무료 체험 + 크몽 정식 상품 #987632 (19,000원)
+# 모든 일반 검색엔진과 주요 AI 검색·학습 크롤러에 공개합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://secretpjh.github.io/wealth-rehearsal/sitemap.xml
