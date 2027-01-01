@@ -1,0 +1,35 @@
+# 2027 정보통신설비 유지보수·관리자 선임 의무 판정기 (ICT Check) — robots.txt
+# 무료 정보통신설비 유지보수·관리자 선임 의무 판정기 · 연면적 구간·시행일·과태료 유예 D-day · 필요 기술자 등급 · 항목별 과태료 시뮬레이션 · 서류 3종 초안 자동 생성 · 대가산정 참고(서버 전송 0건) · 법령 기준일 2027-01-01
+# 모든 일반 검색엔진과 주요 AI 검색·학습 크롤러에 공개합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://secretpjh.github.io/ict-check/sitemap.xml
