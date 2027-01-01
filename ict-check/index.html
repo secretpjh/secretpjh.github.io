@@ -1385,7 +1385,7 @@ button,input,select{ font:inherit; color:inherit; }
               <h3>설비별 수량 입력 <span class="sample-pill">표 1 기준인원 · 단위 주의</span></h3>
               <button type="button" class="btn btn-ghost btn-sm" id="costReset">수량 초기화</button>
             </div>
-            <p class="gen-preview-note" style="margin-top:6px">고시 별표 3 표 1은 설비별로 단위(식·세대·개소)와 기준인원(기술자 1명이 1회 유지보수·관리 또는 성능점검 시 투입되는 수량)을 정합니다. 수량을 넣은 설비만 합산됩니다.</p>
+            <p class="gen-preview-note" style="margin-top:6px">고시 별표 3 표 1은 설비별로 단위(식·세대·개소)와 기준인원(1단위를 1회 유지보수·관리 또는 성능점검할 때 투입되는 인원)을 정합니다. 산정 인원 = 수량 × 기준인원 × 연면적 조정계수(별표 3 산정식)이며, 수량을 넣은 설비만 합산됩니다.</p>
             <div class="doc-scroll" id="costEquip" style="max-height:360px; overflow-y:auto; border:1px solid var(--line); border-radius:10px; margin-top:10px">
               <table class="pen-table" style="min-width:520px">
                 <thead><tr><th>설비 (고시 별표 3 표 1)</th><th>단위</th><th class="num">기준인원</th><th>조정계수</th><th>수량</th></tr></thead>
@@ -2305,8 +2305,8 @@ button,input,select{ font:inherit; color:inherit; }
     Object.keys(s.qty).forEach(function(k){
       var e = EQUIP[Number(k)];
       var f = (e.adj && adj) ? adj : 1;
-      persons += (s.qty[k] / e.base) * f;
-      lines.push(e.name + ' ' + s.qty[k] + e.unit + ' ÷ ' + e.base.toFixed(2) + (f !== 1 ? ' × ' + f.toFixed(2) : ''));
+      persons += s.qty[k] * e.base * f;
+      lines.push(e.name + ' ' + s.qty[k] + e.unit + ' × ' + e.base.toFixed(2) + (f !== 1 ? ' × ' + f.toFixed(2) : ''));
     });
     var labor = Math.round(persons * s.wage);
     var overhead = Math.round(labor * s.overhead);
@@ -2317,7 +2317,7 @@ button,input,select{ font:inherit; color:inherit; }
     var total = sub + vat;
 
     var out = '<div class="cost-lines">' +
-      '<div class="cost-line is-sub"><span class="c-k">산정 인원 <small>= Σ(수량 ÷ 기준인원' + (adj ? ' × 조정계수' : '') + ') · 기준인원은 기술자 1명이 1회 처리하는 수량(고시 별표 3 표 1)</small></span><span class="c-v">' + (persons ? persons.toFixed(2) + '인' : '—') + '</span></div>' +
+      '<div class="cost-line is-sub"><span class="c-k">산정 인원 <small>= Σ(수량 × 기준인원' + (adj ? ' × 연면적 조정계수' : '') + ') · 고시 별표 3 표 1 기준인원(1단위당 투입 인원)</small></span><span class="c-v">' + (persons ? persons.toFixed(2) + '인' : '—') + '</span></div>' +
       '<div class="cost-line"><span class="c-k">1. 직접인건비 <small>' + (labourDetail(lines, s.wage)) + '</small></span><span class="c-v">' + won(labor) + '</span></div>' +
       '<div class="cost-line"><span class="c-k">2. 직접경비 <small>여비·차량운행비·현장소요경비 등</small></span><span class="c-v">' + won(s.direct) + '</span></div>' +
       '<div class="cost-line"><span class="c-k">3. 제경비 <small>직접인건비의 ' + Math.round(s.overhead * 100) + '% (110~120%)</small></span><span class="c-v">' + won(overhead) + '</span></div>' +
