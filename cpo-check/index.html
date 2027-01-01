@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 CPO·CISO 재지정 대상 판정기 — 3월 10일 CPO 신고 · 3월 31일 CISO 임원급 재지정 무료 확인</title>
+<meta name="description" content="2026년 9월·10월 시행 개정법으로 2027년 3월 10일까지 기존 CPO 지정 신고(개인정보 보호법 제31조 제3항·시행령 제32조·대통령령 제36671호 부칙 제2조), 2027년 3월 31일까지 부서장 CISO의 임원급 재지정·신고(정보통신망법 제45조의3·시행령 제36조의7·대통령령 제36735호 부칙 제2조)를 마쳐야 합니다. 3클릭 대상 판정(CPO 신고 대상·이사회 의결 필요 여부·CISO 임원급 재지정 대상), 실시간 D-day, 겸직·자격요건 체크리스트, 이사회 의결 안건·내부 기안문·자가점검표 초안 생성(무료 인쇄)까지 서버 전송 0건으로 제공합니다.">
+<meta name="keywords" content="2027 CPO 신고, 개인정보 보호책임자 지정 신고, CPO 이사회 의결, 2027년 3월 10일, 개인정보 보호법 제31조 제3항, 시행령 제32조, 대통령령 제36671호, CISO 임원급 재지정, 정보보호 최고책임자, 정보통신망법 제45조의3, 시행령 제36조의7, 대통령령 제36735호, 2027년 3월 31일, CISO 겸직 금지, CPO 자격요건 별표 1, CISO 자격요건, 과태료 3000만원, 개인정보 포털 CPO 신고, 과기정통부 CISO 신고, 무료 판정기, 자가준비 키트">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="계산허브 CalcHub">
+<meta name="theme-color" content="#1958f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a111e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://secretpjh.github.io/cpo-check/">
+<link rel="alternate" type="text/plain" href="https://secretpjh.github.io/cpo-check/llms.txt" title="LLMs summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2027 CPO·CISO 재지정 대상 판정기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="2027 CPO·CISO 재지정 대상 판정기 — CPO 신고 3/10 · CISO 임원급 재지정 3/31">
+<meta property="og:description" content="3클릭으로 우리 회사의 CPO 신고 대상·이사회 의결 필요 여부·CISO 임원급 재지정 대상을 확인하고, 이사회 의결 안건·내부 기안문·자가점검표 초안을 무료로 인쇄하세요. 서버 전송 0건.">
+<meta property="og:url" content="https://secretpjh.github.io/cpo-check/">
+<meta property="og:image" content="https://secretpjh.github.io/cpo-check/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 CPO·CISO 재지정 대상 판정기 — 무료 3클릭 확인">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 CPO·CISO 재지정 대상 판정기 — CPO 신고 3/10 · CISO 재지정 3/31">
+<meta name="twitter:description" content="CPO 신고 대상·이사회 의결 필요 여부·CISO 임원급 재지정 대상을 3클릭으로 판정. 이사회 의결 안건·기안문 초안 무료 인쇄. 서버 전송 0건.">
+<meta name="twitter:image" content="https://secretpjh.github.io/cpo-check/og-image.png">
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f2f5fa;
+  --bg-grad: radial-gradient(1100px 420px at 50% -120px, #e3ecff 0%, rgba(227,236,255,0) 70%);
+  --surface:#ffffff;
+  --surface-2:#f7f9fc;
+  --ink:#0d1726;
+  --ink-2:#35435a;
+  --muted:#647085;
+  --line:#e2e8f1;
+  --line-2:#cfd8e6;
+  --brand:#1958f0;
+  --brand-2:#0e3fc4;
+  --brand-soft:#e9f0ff;
+  --brand-line:#b9cdfb;
+  --good:#067a4a;
+  --good-soft:#e4f6ed;
+  --good-line:#a9e0c2;
+  --warn:#92590a;
+  --warn-soft:#fdf1dc;
+  --warn-line:#f0d090;
+  --bad:#b91f2b;
+  --bad-soft:#fdecee;
+  --bad-line:#f2b6bc;
+  --burst:#c2410c;
+  --burst-soft:#fff1e8;
+  --burst-line:#f8c7a6;
+  --shadow: 0 1px 2px rgba(13,23,38,.05), 0 12px 32px -14px rgba(13,23,38,.18);
+  --shadow-sm: 0 1px 2px rgba(13,23,38,.06);
+  --radius:18px;
+  --radius-sm:12px;
+  --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Noto Sans Mono CJK KR", monospace;
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#0a111e;
+  --bg-grad: radial-gradient(1100px 420px at 50% -120px, #14264a 0%, rgba(20,38,74,0) 70%);
+  --surface:#101a2b;
+  --surface-2:#0d1626;
+  --ink:#e8eef8;
+  --ink-2:#c4cfdf;
+  --muted:#90a0b6;
+  --line:#1d2a41;
+  --line-2:#2d3e5c;
+  --brand:#74a1ff;
+  --brand-2:#a5c2ff;
+  --brand-soft:#142443;
+  --brand-line:#2c4c8a;
+  --good:#58cb93;
+  --good-soft:#0f2a20;
+  --good-line:#1e523e;
+  --warn:#e3aa50;
+  --warn-soft:#2a2010;
+  --warn-line:#5a431c;
+  --bad:#f2838c;
+  --bad-soft:#2c1318;
+  --bad-line:#5c252d;
+  --burst:#fb923c;
+  --burst-soft:#2b1a0e;
+  --burst-line:#6b3f1f;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 16px 36px -16px rgba(0,0,0,.7);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#0a111e;
+    --bg-grad: radial-gradient(1100px 420px at 50% -120px, #14264a 0%, rgba(20,38,74,0) 70%);
+    --surface:#101a2b;
+    --surface-2:#0d1626;
+    --ink:#e8eef8;
+    --ink-2:#c4cfdf;
+    --muted:#90a0b6;
+    --line:#1d2a41;
+    --line-2:#2d3e5c;
+    --brand:#74a1ff;
+    --brand-2:#a5c2ff;
+    --brand-soft:#142443;
+    --brand-line:#2c4c8a;
+    --good:#58cb93;
+    --good-soft:#0f2a20;
+    --good-line:#1e523e;
+    --warn:#e3aa50;
+    --warn-soft:#2a2010;
+    --warn-line:#5a431c;
+    --bad:#f2838c;
+    --bad-soft:#2c1318;
+    --bad-line:#5c252d;
+    --burst:#fb923c;
+    --burst-soft:#2b1a0e;
+    --burst-line:#6b3f1f;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 16px 36px -16px rgba(0,0,0,.7);
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+  }
+}
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  margin:0; font-family:var(--font); color:var(--ink);
+  background:var(--bg); background-image:var(--bg-grad); background-repeat:no-repeat;
+  font-size:15.5px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  word-break:keep-all; overflow-wrap:anywhere;
+}
+a{ color:var(--brand); text-decoration:none; }
+a:hover{ text-decoration:underline; }
+button{ font-family:inherit; }
+.wrap{ width:100%; max-width:1020px; margin:0 auto; padding:0 18px; }
+.skip{ position:absolute; left:-9999px; top:0; background:var(--brand); color:#fff; padding:8px 12px; border-radius:0 0 10px 0; z-index:99; }
+.skip:focus{ left:0; }
+
+/* topbar */
+.topbar{ position:sticky; top:0; z-index:50; backdrop-filter:blur(10px); background:color-mix(in srgb, var(--bg) 82%, transparent); border-bottom:1px solid var(--line); }
+.topbar-inner{ display:flex; align-items:center; gap:12px; min-height:58px; }
+.brand{ font-weight:800; font-size:16px; color:var(--ink); letter-spacing:-.01em; white-space:nowrap; }
+.brand:hover{ text-decoration:none; }
+.topnav{ margin-left:auto; display:flex; align-items:center; gap:4px; overflow-x:auto; scrollbar-width:none; }
+.topnav::-webkit-scrollbar{ display:none; }
+.navlink{ border:0; background:transparent; color:var(--ink-2); font-weight:600; font-size:13.5px; padding:8px 10px; border-radius:9px; cursor:pointer; white-space:nowrap; }
+.navlink:hover{ background:var(--surface-2); }
+.navlink[aria-selected="true"]{ background:var(--brand-soft); color:var(--brand); }
+.icon-btn{ border:1px solid var(--line-2); background:var(--surface); color:var(--ink-2); width:34px; height:34px; border-radius:10px; cursor:pointer; font-size:14px; flex:0 0 auto; }
+
+/* hero */
+.hero{ padding:34px 18px 8px; }
+.eyebrow{ display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:700; color:var(--brand); background:var(--brand-soft); border:1px solid var(--brand-line); border-radius:999px; padding:5px 12px; }
+h1{ font-size:clamp(26px, 4.4vw, 40px); line-height:1.25; letter-spacing:-.02em; margin:14px 0 10px; font-weight:800; }
+h1 .hl{ color:var(--brand); }
+.lede{ margin:0 0 18px; color:var(--ink-2); font-size:clamp(14.5px, 1.6vw, 16.5px); max-width:760px; }
+.dday-strip{ display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin:18px 0 14px; }
+.dday-card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-sm); padding:13px 14px; box-shadow:var(--shadow-sm); position:relative; overflow:hidden; }
+.dday-card::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--brand); }
+.dday-card.urgent::before{ background:var(--burst); }
+.dday-card.soft::before{ background:var(--warn); }
+.dl-tag{ font-size:11.5px; font-weight:700; color:var(--muted); letter-spacing:.01em; }
+.dl-date{ font-size:13px; font-weight:700; color:var(--ink-2); margin-top:1px; }
+.dl-count{ font-size:clamp(22px, 3.4vw, 30px); font-weight:800; letter-spacing:-.02em; color:var(--ink); line-height:1.2; margin-top:4px; font-variant-numeric:tabular-nums; }
+.dday-card.urgent .dl-count{ color:var(--burst); }
+.dl-sub{ font-size:11.5px; color:var(--muted); margin-top:2px; line-height:1.4; }
+.trust-chips{ display:flex; flex-wrap:wrap; gap:7px; margin:4px 0 22px; }
+.chip{ font-size:12px; font-weight:600; color:var(--ink-2); background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:4px 11px; }
+
+/* tabs */
+.tabs{ display:flex; gap:6px; border-bottom:1px solid var(--line); margin:6px 0 18px; overflow-x:auto; scrollbar-width:none; }
+.tabs::-webkit-scrollbar{ display:none; }
+.tab{ border:0; background:transparent; padding:11px 14px; font-weight:700; font-size:14.5px; color:var(--muted); cursor:pointer; border-bottom:3px solid transparent; margin-bottom:-1px; white-space:nowrap; border-radius:8px 8px 0 0; }
+.tab:hover{ color:var(--ink); }
+.tab[aria-selected="true"]{ color:var(--brand); border-bottom-color:var(--brand); }
+.tab .tnum{ display:inline-flex; width:19px; height:19px; border-radius:50%; background:var(--brand-soft); color:var(--brand); font-size:11.5px; align-items:center; justify-content:center; margin-right:5px; }
+
+/* cards */
+.card{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); padding:20px clamp(14px, 2.4vw, 24px); margin-bottom:14px; }
+.q-title{ font-size:16px; font-weight:800; margin:0 0 10px; display:flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.q-num{ display:inline-flex; width:24px; height:24px; border-radius:50%; background:var(--brand); color:#fff; font-size:12.5px; align-items:center; justify-content:center; font-weight:800; flex:0 0 auto; }
+.q-subtitle{ font-size:13.5px; font-weight:700; color:var(--ink-2); margin:14px 0 8px; }
+.q-help{ font-size:12.5px; color:var(--muted); margin:-4px 0 10px; }
+.opts{ display:flex; flex-wrap:wrap; gap:8px; }
+.opt{ position:relative; display:inline-flex; flex-direction:column; gap:1px; border:1.5px solid var(--line-2); background:var(--surface-2); border-radius:12px; padding:9px 14px; cursor:pointer; min-width:120px; transition:border-color .12s, background .12s; }
+.opt:hover{ border-color:var(--brand); }
+.opt input{ position:absolute; opacity:0; pointer-events:none; }
+.opt .o-t{ font-weight:700; font-size:14px; color:var(--ink); }
+.opt .o-s{ font-size:11.5px; color:var(--muted); line-height:1.35; }
+.opt:has(input:checked){ border-color:var(--brand); background:var(--brand-soft); }
+.opt:has(input:checked) .o-t{ color:var(--brand); }
+.opt:has(input:focus-visible){ outline:2px solid var(--brand); outline-offset:2px; }
+.cond{ display:none; margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); }
+.cond.is-show{ display:block; }
+.cond .q-subtitle:first-child{ margin-top:0; }
+.field-grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+.field{ display:flex; flex-direction:column; gap:4px; }
+.field label{ font-size:12.5px; font-weight:700; color:var(--ink-2); }
+.field input, .field select{ font-family:inherit; font-size:14px; padding:9px 10px; border-radius:10px; border:1px solid var(--line-2); background:var(--surface); color:var(--ink); width:100%; }
+.field input:focus, .field select:focus{ outline:2px solid var(--brand-line); border-color:var(--brand); }
+.inline-note{ font-size:12px; color:var(--muted); margin-top:6px; }
+
+/* buttons */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:6px; border-radius:12px; padding:11px 18px; font-weight:700; font-size:14.5px; border:1px solid transparent; cursor:pointer; text-align:center; transition:background .12s, border-color .12s, transform .08s; }
+.btn:active{ transform:translateY(1px); }
+.btn-primary{ background:var(--brand); color:#fff; border-color:var(--brand); }
+.btn-primary:hover{ background:var(--brand-2); text-decoration:none; }
+.btn-ghost{ background:var(--surface); color:var(--ink); border-color:var(--line-2); }
+.btn-ghost:hover{ border-color:var(--brand); color:var(--brand); text-decoration:none; }
+.btn-quiet{ background:transparent; color:var(--muted); border-color:transparent; padding-left:10px; padding-right:10px; }
+.btn-quiet:hover{ color:var(--ink); }
+.btn-sm{ padding:7px 12px; font-size:13px; border-radius:10px; }
+.btn:disabled, .btn[aria-disabled="true"]{ opacity:.45; cursor:not-allowed; pointer-events:none; }
+.btn-block{ width:100%; }
+.wiz-actions{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:20px; padding-top:16px; border-top:1px solid var(--line); flex-wrap:wrap; }
+.wiz-note{ font-size:12px; color:var(--muted); }
+
+/* result */
+.result{ margin-top:4px; }
+.result-empty{ color:var(--muted); font-size:14px; text-align:center; padding:26px 12px; border:1px dashed var(--line-2); border-radius:var(--radius); }
+.verdict{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; margin-bottom:14px; position:relative; }
+.verdict::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:6px; background:var(--brand); }
+.verdict[data-outcome="target"]::before{ background:var(--burst); }
+.verdict[data-outcome="check"]::before{ background:var(--warn); }
+.verdict[data-outcome="none"]::before{ background:var(--good); }
+.verdict-head{ padding:18px 20px 14px 24px; border-bottom:1px solid var(--line); }
+.badge{ display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:800; border-radius:999px; padding:4px 11px; background:var(--brand-soft); color:var(--brand); border:1px solid var(--brand-line); }
+.verdict[data-outcome="target"] .badge, .badge.bad{ background:var(--burst-soft); color:var(--burst); border-color:var(--burst-line); }
+.verdict[data-outcome="check"] .badge, .badge.warn{ background:var(--warn-soft); color:var(--warn); border-color:var(--warn-line); }
+.verdict[data-outcome="none"] .badge, .badge.good{ background:var(--good-soft); color:var(--good); border-color:var(--good-line); }
+.verdict-title{ font-size:clamp(18px, 2.6vw, 23px); font-weight:800; margin:9px 0 4px; letter-spacing:-.02em; line-height:1.3; }
+.verdict-sub{ color:var(--ink-2); font-size:14px; margin:0; }
+.kv-grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:0; }
+.kv{ padding:12px 20px 12px 24px; border-bottom:1px solid var(--line); }
+.kv:nth-child(odd){ border-right:1px solid var(--line); }
+.kv .k{ font-size:11.5px; font-weight:700; color:var(--muted); margin-bottom:2px; }
+.kv .v{ font-size:14.5px; font-weight:700; color:var(--ink); line-height:1.45; }
+.kv .v small{ display:block; font-weight:500; font-size:12.5px; color:var(--muted); margin-top:2px; }
+.verdict-foot{ padding:12px 20px 14px 24px; background:var(--surface-2); font-size:13px; color:var(--ink-2); }
+.verdict-foot ul{ margin:4px 0 0; padding-left:18px; }
+.verdict-foot li{ margin:2px 0; }
+.result-actions{ display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+.overlap-note{ background:var(--brand-soft); border:1px solid var(--brand-line); border-radius:var(--radius-sm); padding:14px 16px; font-size:13.5px; color:var(--ink-2); margin-bottom:14px; }
+.overlap-note strong{ color:var(--brand); }
+
+/* timeline */
+.tl{ list-style:none; margin:0; padding:0 0 0 20px; border-left:2px solid var(--line-2); }
+.tl li{ position:relative; padding:0 0 18px 16px; }
+.tl li:last-child{ padding-bottom:0; }
+.tl li::before{ content:""; position:absolute; left:-27px; top:5px; width:12px; height:12px; border-radius:50%; background:var(--surface); border:3px solid var(--brand); }
+.tl li.done::before{ background:var(--good); border-color:var(--good); }
+.tl li.now::before{ background:var(--burst); border-color:var(--burst); }
+.tl .tl-date{ font-weight:800; font-size:14.5px; color:var(--ink); }
+.tl .tl-title{ font-weight:700; font-size:14px; color:var(--brand); margin-top:1px; }
+.tl .tl-desc{ font-size:13.5px; color:var(--ink-2); margin-top:2px; }
+
+/* tables */
+.tbl-wrap{ overflow-x:auto; }
+table.tbl{ width:100%; border-collapse:collapse; font-size:13.5px; }
+table.tbl th, table.tbl td{ border:1px solid var(--line); padding:9px 10px; text-align:left; vertical-align:top; }
+table.tbl th{ background:var(--surface-2); font-weight:700; color:var(--ink); white-space:nowrap; }
+table.tbl td b{ color:var(--ink); }
+table.tbl tr[data-hl="1"] td{ background:var(--burst-soft); }
+.mini-tag{ display:inline-block; font-size:11px; font-weight:700; border-radius:6px; padding:1px 6px; background:var(--brand-soft); color:var(--brand); }
+
+/* qualification checker */
+.qual-grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+.qual-box{ border:1px solid var(--line); border-radius:var(--radius-sm); padding:14px; background:var(--surface-2); }
+.qual-box h4{ margin:0 0 8px; font-size:14.5px; font-weight:800; }
+.qual-fields{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px; margin-bottom:8px; }
+.qual-fields .field input, .qual-fields .field select{ padding:7px 8px; font-size:13px; }
+.qual-res{ margin-top:8px; border-radius:10px; padding:10px 12px; font-size:13.5px; font-weight:700; border:1px solid var(--line); background:var(--surface); }
+.qual-res.ok{ background:var(--good-soft); border-color:var(--good-line); color:var(--good); }
+.qual-res.no{ background:var(--bad-soft); border-color:var(--bad-line); color:var(--bad); }
+.qual-res.wait{ background:var(--warn-soft); border-color:var(--warn-line); color:var(--warn); }
+.qual-res small{ display:block; font-weight:500; font-size:12px; margin-top:3px; color:var(--ink-2); }
+
+/* generator */
+.gen-inputs{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin-bottom:14px; }
+.doc-toolbar{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:14px 0 10px; }
+.doc-sheet{ position:relative; background:#fff; color:#111; border:1px solid #cfd8e6; border-radius:10px; padding:22px 24px; margin-bottom:14px; overflow:hidden; box-shadow:var(--shadow-sm); }
+.doc-sheet::before{ content:"SAMPLE · 자가준비 초안"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; transform:rotate(-24deg); font-size:44px; font-weight:900; color:rgba(13,23,38,.07); pointer-events:none; white-space:nowrap; letter-spacing:.04em; }
+.doc-title{ font-size:16px; font-weight:800; text-align:center; margin:0 0 14px; color:#0d1726; letter-spacing:.02em; }
+.doc-body{ white-space:pre-wrap; font-size:12.8px; line-height:1.7; color:#1b2434; margin:0; font-family:var(--font); position:relative; }
+.doc-actions{ display:flex; gap:6px; justify-content:flex-end; margin-bottom:6px; position:relative; }
+.doc-count{ font-size:12.5px; color:var(--muted); margin-bottom:8px; }
+
+/* CTA */
+.cta-band{ display:flex; align-items:center; gap:18px; background:linear-gradient(135deg,#0e2a63,#1958f0); color:#fff; border-radius:var(--radius); padding:22px clamp(16px,3vw,28px); margin:20px 0 14px; flex-wrap:wrap; }
+.cta-band h2{ margin:0 0 4px; font-size:19px; font-weight:800; }
+.cta-band p{ margin:0; font-size:13.5px; opacity:.9; }
+.cta-band .btn-primary{ background:#fff; color:#0e2a63; border-color:#fff; }
+.cta-band .btn-primary[aria-disabled="true"]{ background:rgba(255,255,255,.18); color:#fff; border-color:rgba(255,255,255,.3); opacity:.8; }
+.cta-right{ margin-left:auto; display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
+.cta-price{ font-size:12.5px; opacity:.85; }
+.related{ display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin:14px 0; }
+.rel-card{ display:block; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-sm); padding:14px; color:inherit; transition:border-color .12s; }
+.rel-card:hover{ border-color:var(--brand); text-decoration:none; }
+.rel-card .r-t{ font-weight:800; font-size:14px; color:var(--brand); }
+.rel-card .r-d{ font-size:12.5px; color:var(--muted); margin-top:3px; line-height:1.5; }
+
+/* law / faq */
+.pen-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin:10px 0; }
+.pen{ border:1px solid var(--line); border-radius:var(--radius-sm); padding:12px 14px; background:var(--surface-2); }
+.pen .p-t{ font-size:12.5px; font-weight:700; color:var(--muted); }
+.pen .p-v{ font-size:20px; font-weight:800; color:var(--ink); margin-top:2px; }
+.pen .p-s{ font-size:12px; color:var(--muted); margin-top:2px; }
+.faq-item{ border:1px solid var(--line); border-radius:var(--radius-sm); padding:13px 16px; margin-bottom:8px; background:var(--surface); }
+.faq-item h3{ margin:0 0 5px; font-size:14.5px; font-weight:800; line-height:1.45; }
+.faq-item h3 .q{ color:var(--brand); margin-right:5px; font-weight:900; }
+.faq-item p{ margin:0; font-size:13.8px; color:var(--ink-2); }
+.sources{ font-size:13px; color:var(--ink-2); }
+.sources li{ margin:3px 0; }
+.law-quote{ border-left:3px solid var(--brand-line); padding:2px 0 2px 12px; color:var(--ink-2); font-size:13.5px; margin:8px 0; }
+h2.sec{ font-size:20px; font-weight:800; letter-spacing:-.02em; margin:26px 0 10px; display:flex; align-items:center; gap:8px; }
+h2.sec .bar{ width:5px; height:20px; background:var(--brand); border-radius:3px; display:inline-block; }
+h2.sec .sub{ font-size:12.5px; font-weight:500; color:var(--muted); margin-left:auto; }
+h3.sub{ font-size:15.5px; font-weight:800; margin:16px 0 6px; }
+.muted{ color:var(--muted); }
+.small{ font-size:12.5px; }
+
+/* footer */
+.site-footer{ border-top:1px solid var(--line); margin-top:34px; padding:22px 0 34px; background:var(--surface); }
+.footer-inner{ font-size:12.5px; color:var(--muted); display:flex; flex-direction:column; gap:8px; }
+.footer-inner strong{ color:var(--ink-2); }
+.footer-links{ display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:4px; }
+
+/* toast */
+.toast{ position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(20px); background:#0d1726; color:#fff; padding:9px 16px; border-radius:999px; font-size:13px; font-weight:700; opacity:0; pointer-events:none; transition:opacity .18s, transform .18s; z-index:100; }
+.toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+@media (max-width: 760px){
+  .dday-strip{ grid-template-columns:1fr; }
+  .kv-grid{ grid-template-columns:1fr; }
+  .kv:nth-child(odd){ border-right:0; }
+  .field-grid, .gen-inputs, .qual-grid, .qual-fields{ grid-template-columns:1fr; }
+  .related, .pen-grid{ grid-template-columns:1fr; }
+  .cta-right{ margin-left:0; align-items:flex-start; }
+  .topbar-inner{ flex-wrap:nowrap; }
+  .brand{ font-size:14.5px; }
+  .navlink{ font-size:12.5px; padding:7px 8px; }
+  .doc-sheet{ padding:16px 14px; }
+  .doc-sheet::before{ font-size:30px; }
+}
+
+/* print: only documents */
+@media print{
+  body{ background:#fff !important; color:#000; font-size:11pt; }
+  .topbar, .hero, .tabs, .site-footer, .cta-band, .related, .doc-toolbar, .doc-count, #panelChecker, #panelTimeline, #panelLaw, .no-print, .toast{ display:none !important; }
+  main{ max-width:none; padding:0; margin:0; }
+  #panelGenerator{ display:block !important; }
+  #panelGenerator > .card:not(.gen-docs-card){ display:none !important; }
+  .gen-docs-card{ border:0; box-shadow:none; padding:0; margin:0; background:#fff; }
+  .doc-sheet{ border:0; border-radius:0; box-shadow:none; padding:0; margin:0 0 18mm; page-break-after:always; }
+  .doc-sheet:last-child{ page-break-after:auto; }
+  .doc-sheet::before{ position:fixed; font-size:70pt; color:rgba(0,0,0,.06); }
+  .doc-title{ font-size:16pt; }
+  .doc-body{ font-size:10pt; line-height:1.65; }
+  .doc-actions{ display:none !important; }
+  .print-only{ display:block !important; }
+}
+.print-only{ display:none; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://secretpjh.github.io/cpo-check/#website",
+      "url": "https://secretpjh.github.io/cpo-check/",
+      "name": "2027 CPO·CISO 재지정 대상 판정기",
+      "inLanguage": "ko",
+      "publisher": {
+        "@id": "https://secretpjh.github.io/cpo-check/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://secretpjh.github.io/cpo-check/#org",
+      "name": "계산허브 CalcHub",
+      "url": "https://secretpjh.github.io/calc-hub/",
+      "email": "secretpjh3@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "secretpjh3@gmail.com",
+        "contactType": "customer support",
+        "availableLanguage": "ko"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://secretpjh.github.io/cpo-check/#app",
+      "name": "2027 CPO·CISO 재지정 대상 판정기",
+      "url": "https://secretpjh.github.io/cpo-check/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "HTML5 + JavaScript",
+      "inLanguage": "ko",
+      "description": "2027년 3월 10일 CPO 기존 지정 신고(개인정보 보호법 제31조 제3항·시행령 제32조·대통령령 제36671호 부칙 제2조)와 2027년 3월 31일 CISO 임원급 재지정·신고(정보통신망법 제45조의3·시행령 제36조의7·대통령령 제36735호 부칙 제2조) 대상을 3클릭으로 판정하고, 이사회 의결 안건·내부 기안문·겸직·자격요건 자가점검표 초안을 무료로 인쇄하는 서버 전송 0건 도구.",
+      "featureList": [
+        "3클릭 CPO 신고 대상·이사회 의결 필요 여부·CISO 임원급 재지정 대상 판정",
+        "2027-03-10 / 2027-03-31 / 2027-12-31 실시간 D-day",
+        "CPO·CISO 자격요건·겸직 금지 체크리스트",
+        "이사회 의결 안건·CPO·CISO 내부 기안문·자가점검표 초안 미리보기·인쇄",
+        "입력값 서버 전송 0 bytes"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@id": "https://secretpjh.github.io/cpo-check/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "계산허브 홈",
+          "item": "https://secretpjh.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2027 CPO·CISO 재지정 대상 판정기",
+          "item": "https://secretpjh.github.io/cpo-check/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://secretpjh.github.io/cpo-check/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2027년 3월 10일과 3월 31일, 무엇이 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3월 10일은 개인정보 보호법 시행령 부칙 제2조에 따라 2026년 9월 11일 전에 이미 CPO를 지정해 둔 신고 대상 기업이 개인정보위에 신고해야 하는 기한이고, 3월 31일은 정보통신망법 시행령 부칙 제2조에 따라 부서장을 CISO로 신고해 둔 제4호 사업자가 임원급으로 다시 지정·신고해야 하는 기한입니다. 근거법과 신고처가 달라 따로 챙겨야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "매출 1,800억 원을 넘으면 무조건 CPO 신고 대상인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 연간 매출액등 1,800억 원 초과이면서 민감정보·고유식별정보를 5만 명 이상 또는 개인정보를 100만 명 이상 처리해야 시행령 제32조 제3항 제1호 대상입니다. 여기에 해당하지 않으면 대학(재학생 2만 명 이상), 상급종합병원, 공공시스템운영기관만 별도 대상입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이미 CPO가 있는데 이사회 의결을 다시 받아야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 2026년 9월 11일 전에 이미 지정한 CPO는 이사회 의결을 다시 거칠 필요 없이 시행일부터 6개월 이내(계산상 2027년 3월 10일)에 신고만 하면 됩니다. 다만 이번에 CPO를 다른 사람으로 바꾸거나 새로 지정하면 법인은 이사회 의결을 먼저 거쳐야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "신고는 어디에 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CPO는 개인정보 포털(privacy.go.kr)의 기업·공공 서비스 → CPO 신고 메뉴에서 이사회 의결 증빙과 자격 증빙을 첨부해 제출합니다. CISO는 과학기술정보통신부 전자민원센터(emsit.go.kr) 온라인 또는 관할 지역전파관리소(방문·우편·FAX)에 정보보호 최고책임자 지정신고서로 신고합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "한 사람이 CPO와 CISO를 겸직할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 정보통신망법 제45조의3 제4항 제2호 라목이 CISO가 개인정보 보호법 제31조 제4항에 따른 CPO 업무를 겸할 수 있다고 규정합니다. 다만 근거법과 신고처가 달라 한 사람이 겸직해도 CPO는 개인정보위, CISO는 과기정통부에 각각 신고해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CISO 겸직 금지는 어떤 경우인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "직전 사업연도 말 자산총액 5조 원 이상이거나 ISMS 인증 의무자 중 자산총액 5천억 원 이상인 사업자(시행령 제36조의7 제5항)의 CISO는 제45조의3 제4항의 업무 외 다른 업무를 겸직할 수 없습니다. 위반 시 과태료 3,000만 원 이하(1회 1,000만·2회 2,000만·3회 이상 3,000만 원)입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CPO 자격요건은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "시행령 별표 1에 따라 개인정보보호 경력, 정보보호 경력, 정보기술 경력을 합하여 4년 이상이고 그중 개인정보보호 경력이 2년 이상이어야 합니다. 관련 학위는 박사 2년, 석사 1년, 학사 6개월로 경력에 인정되며(하나만 적용), 같은 기간의 중복 경력은 하나만 인정됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CISO 자격요건은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "정보보호·정보기술 분야 석사학위 이상, 학사학위 + 3년 이상 경력, 전문학사 + 5년 이상 경력, 관련 업무 10년 이상 경력, ISMS 인증심사원 자격, 해당 회사 정보보호 부서장 1년 이상 경력 중 하나에 해당해야 합니다(시행령 제36조의7 제4항). 자산총액 5조 원 이상 등 대규모 사업자는 정보보호 4년 이상 또는 정보보호·IT 합산 5년(정보보호 2년 이상)과 상근 요건을 추가로 갖춰야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "계도기간이 있으니 신고를 미뤄도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "개인정보위는 2027년 12월 31일까지 CPO 미지정·자격 미비·이사회 의결 위반·신고 해태에 과태료를 부과하지 않는 계도기간을 운영할 예정이라고 밝혔습니다. 다만 이는 보도자료 방침이고 법령상 면제가 아니어서 신고 기한은 그대로 유지됩니다. CISO에는 계도기간이 없고, 부칙에 따른 6개월 유예만 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "과태료는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CPO 미지정·무자격자 지정, 이사회 의결 누락, 미신고는 각각 3,000만 원 이하(1회 900만·2회 1,800만·3회 이상 3,000만 원)입니다. CISO 미지정·미신고는 3,000만 원 이하(1회 750만·2회 1,500만·3회 이상 3,000만 원), 겸직 금지 위반은 3,000만 원 이하(1회 1,000만·2회 2,000만·3회 이상 3,000만 원)입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "기한을 넘길 것 같은데 연장할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CPO는 경영상의 이유로 이사회 소집이 어려운 경우 등 부득이한 사유를 개인정보위가 인정하면 요청에 따라 1년 범위에서 신고 기간이 연장됩니다(시행령 제32조 제4항 단서). CISO도 부득이한 사유가 있으면 과기정통부장관이 1년 범위에서 제출기한을 연장할 수 있습니다(시행령 제36조의8 단서)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이 무료 판정기의 결과를 그대로 신고에 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 도구는 대상 여부와 준비 서류 초안을 빠르게 정리하는 참고 도구로, 법률 자문이나 정부 기관의 공식 판정이 아닙니다. 최종 확인은 국가법령정보센터 원문과 개인정보 포털·과학기술정보통신부 안내를 따르세요. 입력값은 브라우저 안에서만 처리되며 서버로 전송되지 않습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<a class="skip" href="#panelChecker">본문으로 바로가기</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/cpo-check/">🛡️ CPO·CISO Check</a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <button type="button" class="navlink" data-tab="checker" role="tab" aria-selected="true" aria-controls="panelChecker" id="tabChecker">대상 판정</button>
+      <button type="button" class="navlink" data-tab="timeline" role="tab" aria-selected="false" aria-controls="panelTimeline" id="tabTimeline" tabindex="-1">타임라인·자격</button>
+      <button type="button" class="navlink" data-tab="generator" role="tab" aria-selected="false" aria-controls="panelGenerator" id="tabGenerator" tabindex="-1">서류 3종</button>
+      <button type="button" class="navlink" data-tab="law" role="tab" aria-selected="false" aria-controls="panelLaw" id="tabLaw" tabindex="-1">법령·FAQ</button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="다크 모드 전환" title="다크 모드 전환">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <span class="eyebrow">2026-09-11 개인정보 보호법 · 2026-10-01 정보통신망법 개정 시행</span>
+  <h1>2027년 3월, <span class="hl">CPO 신고</span>와 <span class="hl">CISO 임원급 재지정</span><br>우리 회사는 대상일까요?</h1>
+  <p class="lede">근거법도 신고처도 다릅니다. <strong>CPO는 개인정보위(3월 10일)</strong>, <strong>CISO는 과기정통부(3월 31일)</strong>. 세 가지만 고르면 <strong>CPO 신고 대상 · 이사회 의결 필요 여부 · CISO 임원급 재지정 대상</strong>을 바로 판정하고, 이사회 의결 안건·내부 기안문·자가점검표 초안까지 무료로 인쇄할 수 있습니다. 입력값 서버 전송 0건.</p>
+  <div class="dday-strip" aria-label="실시간 마감 D-day">
+    <div class="dday-card urgent">
+      <div class="dl-tag">CPO 기존 지정 신고 기한</div>
+      <div class="dl-date">2027년 3월 10일 (수)</div>
+      <div class="dl-count" id="ddayCpo" data-deadline="2027-03-10">D-…</div>
+      <div class="dl-sub">2026-09-11 전 지정분 · 이사회 재의결 없이 신고 (시행령 부칙 제2조)</div>
+    </div>
+    <div class="dday-card urgent">
+      <div class="dl-tag">CISO 임원급 재지정·신고 기한</div>
+      <div class="dl-date">2027년 3월 31일 (수)</div>
+      <div class="dl-count" id="ddayCiso" data-deadline="2027-03-31">D-…</div>
+      <div class="dl-sub">부서장을 신고한 제4호 사업자 · 과기정통부 (시행령 부칙 제2조)</div>
+    </div>
+    <div class="dday-card soft">
+      <div class="dl-tag">CPO 계도기간 종료 (방침)</div>
+      <div class="dl-date">2027년 12월 31일 (금)</div>
+      <div class="dl-count" id="ddayGuide" data-deadline="2027-12-31">D-…</div>
+      <div class="dl-sub">개인정보위 보도자료 방침 · 법령상 면제 아님, 기한은 그대로</div>
+    </div>
+  </div>
+  <div class="trust-chips">
+    <span class="chip">🔒 서버 전송 0 bytes</span>
+    <span class="chip">🆓 무료 · 회원가입 없음</span>
+    <span class="chip">🖨️ 서류 초안 인쇄 지원</span>
+    <span class="chip">📅 법령 기준일 2027-01-02</span>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="tabs" role="tablist" aria-label="도구 메뉴">
+    <button type="button" class="tab" role="tab" id="tabChecker2" aria-selected="true" aria-controls="panelChecker" data-tab="checker"><span class="tnum">1</span>3클릭 대상 판정</button>
+    <button type="button" class="tab" role="tab" id="tabTimeline2" aria-selected="false" aria-controls="panelTimeline" data-tab="timeline" tabindex="-1"><span class="tnum">2</span>타임라인·겸직·자격요건</button>
+    <button type="button" class="tab" role="tab" id="tabGenerator2" aria-selected="false" aria-controls="panelGenerator" data-tab="generator" tabindex="-1"><span class="tnum">3</span>서류 3종 미리보기·인쇄</button>
+    <button type="button" class="tab" role="tab" id="tabLaw2" aria-selected="false" aria-controls="panelLaw" data-tab="law" tabindex="-1"><span class="tnum">4</span>법령·과태료·FAQ</button>
+  </div>
+
+  <!-- ================= PANEL 1: CHECKER ================= -->
+  <section id="panelChecker" role="tabpanel" aria-labelledby="tabChecker2" data-panel="checker">
+    <div class="card">
+      <h2 class="q-title"><span class="q-num">1</span>우리 기업 유형은 무엇인가요?</h2>
+      <div class="opts" role="radiogroup" aria-label="기업 유형">
+        <label class="opt"><input type="radio" name="bizType" value="corp" checked><span class="o-t">일반 기업</span><span class="o-s">매출·개인정보 처리 규모 기준</span></label>
+        <label class="opt"><input type="radio" name="bizType" value="univ"><span class="o-t">대학</span><span class="o-s">고등교육법 제2조 학교</span></label>
+        <label class="opt"><input type="radio" name="bizType" value="hosp"><span class="o-t">상급종합병원</span><span class="o-s">의료법 제3조의4</span></label>
+        <label class="opt"><input type="radio" name="bizType" value="pub"><span class="o-t">공공기관</span><span class="o-s">공공시스템운영기관 등</span></label>
+        <label class="opt"><input type="radio" name="bizType" value="other"><span class="o-t">기타·해당 없음</span><span class="o-s">개인사업자·소규모 등</span></label>
+      </div>
+
+      <div class="cond" id="condCorp">
+        <div class="q-title" style="font-size:14.5px;margin-top:6px"><span class="q-num">2</span>매출·개인정보 규모를 알려주세요</div>
+        <div class="q-help">연간 매출액등 1,800억 원을 <b>초과</b>하면서, 아래 두 가지 중 하나에 해당하면 CPO 지정 신고 대상입니다(시행령 제32조 제3항 제1호). 임직원도 정보주체 수에 포함하고, 여러 서비스는 합산합니다.</div>
+        <div class="q-subtitle">연간 매출액등이 1,800억 원을 초과하나요?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="rev1800" value="yes"><span class="o-t">예, 초과합니다</span></label>
+          <label class="opt"><input type="radio" name="rev1800" value="no" checked><span class="o-t">아니요</span></label>
+        </div>
+        <div class="q-subtitle">민감정보 또는 고유식별정보를 5만 명 이상 정보주체에 대해 처리하나요?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="sensitive5" value="yes"><span class="o-t">예</span></label>
+          <label class="opt"><input type="radio" name="sensitive5" value="no" checked><span class="o-t">아니요</span></label>
+        </div>
+        <div class="q-subtitle">개인정보를 100만 명 이상 정보주체에 대해 처리하나요?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="info100" value="yes"><span class="o-t">예</span></label>
+          <label class="opt"><input type="radio" name="info100" value="no" checked><span class="o-t">아니요</span></label>
+        </div>
+      </div>
+
+      <div class="cond" id="condUniv">
+        <div class="q-title" style="font-size:14.5px;margin-top:6px"><span class="q-num">2</span>재학생 수를 알려주세요</div>
+        <div class="q-subtitle">전년도 말 기준 재학생 수(대학원 재학생 포함)가 2만 명 이상인가요?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="students2" value="yes"><span class="o-t">예, 2만 명 이상</span></label>
+          <label class="opt"><input type="radio" name="students2" value="no" checked><span class="o-t">아니요</span></label>
+        </div>
+      </div>
+
+      <div class="cond" id="condHosp">
+        <div class="q-title" style="font-size:14.5px;margin-top:6px"><span class="q-num">2</span>확인했습니다</div>
+        <div class="q-help">「의료법」 제3조의4에 따른 <b>상급종합병원</b>은 매출·규모와 관계없이 CPO 지정 신고 대상입니다(시행령 제32조 제3항 제3호).</div>
+      </div>
+
+      <div class="cond" id="condPub">
+        <div class="q-title" style="font-size:14.5px;margin-top:6px"><span class="q-num">2</span>공공시스템운영기관에 해당하나요?</div>
+        <div class="q-help">공공기관 중 국가·지방자치단체의 주요 정보시스템을 운영하는 기관 등이 대상입니다(시행령 제32조 제3항 제4호).</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="pubSystem" value="yes"><span class="o-t">예</span></label>
+          <label class="opt"><input type="radio" name="pubSystem" value="no" checked><span class="o-t">아니요</span></label>
+        </div>
+      </div>
+
+      <div class="cond" id="condOther">
+        <div class="q-help" style="margin-top:12px">일반 기업·대학·상급종합병원·공공시스템운영기관 어디에도 해당하지 않으면 이 신고 의무의 대상이 아닙니다. 다만 모든 개인정보처리자는 CPO를 지정해야 하며(법 제31조 제1항), 소상공인은 대표자가 CPO가 됩니다.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="q-title"><span class="q-num">3</span>지금 CPO와 CISO는 어떤 상태인가요?</h2>
+      <div class="q-subtitle">법인인가요? (이사회 의결 의무는 법인에만 적용됩니다)</div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="entity" value="corp" checked><span class="o-t">법인</span><span class="o-s">주식회사·유한회사 등</span></label>
+        <label class="opt"><input type="radio" name="entity" value="individual"><span class="o-t">개인사업자·비법인</span></label>
+      </div>
+
+      <div class="q-subtitle">CPO(개인정보 보호책임자)</div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="cpoStatus" value="pre" checked><span class="o-t">시행 전에 이미 지정</span><span class="o-s">2026-09-11 전 지정</span></label>
+        <label class="opt"><input type="radio" name="cpoStatus" value="post"><span class="o-t">시행 후 지정·변경</span><span class="o-s">2026-09-11 이후</span></label>
+        <label class="opt"><input type="radio" name="cpoStatus" value="none"><span class="o-t">없거나 잘 모름</span></label>
+      </div>
+
+      <div class="q-subtitle" style="margin-top:16px">CISO(정보보호 최고책임자) — 홈페이지·앱 등으로 정보통신서비스를 제공하나요?</div>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="isService" value="yes" checked><span class="o-t">예</span><span class="o-s">정보통신서비스 제공자</span></label>
+        <label class="opt"><input type="radio" name="isService" value="no"><span class="o-t">아니요</span><span class="o-s">내부용 시스템만 운영</span></label>
+      </div>
+
+      <div class="cond is-show" id="condCiso">
+        <div class="q-subtitle">CISO 사업자 구분(시행령 제36조의7 제1항)</div>
+        <div class="q-help">2026-10-01 개정으로 <b>제4호(그 밖)</b>과 <b>제2호(대규모)</b>는 임원급만 CISO가 될 수 있습니다. 부서장을 둘 수 있는 곳은 제3호 중기업뿐입니다.</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="cisoClass" value="c1"><span class="o-t">제1호 소규모</span><span class="o-s">자본금 1억↓·소기업·해당 없는 중기업</span></label>
+          <label class="opt"><input type="radio" name="cisoClass" value="c2"><span class="o-t">제2호 대규모</span><span class="o-s">자산 5조↑ 또는 ISMS 의무+자산 5천억↑</span></label>
+          <label class="opt"><input type="radio" name="cisoClass" value="c3"><span class="o-t">제3호 특정 중기업</span><span class="o-s">전기통신·ISMS·처리방침 공개·통신판매 해당 중기업</span></label>
+          <label class="opt"><input type="radio" name="cisoClass" value="c4" checked><span class="o-t">제4호 그 밖</span><span class="o-s">제1~3호에 해당하지 않는 사업자</span></label>
+        </div>
+        <div class="q-subtitle">지금 신고된 CISO는 누구인가요?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="cisoCurrent" value="exec"><span class="o-t">임원급</span><span class="o-s">대표자·이사·집행임원 등</span></label>
+          <label class="opt"><input type="radio" name="cisoCurrent" value="dept" checked><span class="o-t">정보보호 부서장</span><span class="o-s">비임원(팀장·실장 등)</span></label>
+          <label class="opt"><input type="radio" name="cisoCurrent" value="none"><span class="o-t">없거나 잘 모름</span></label>
+        </div>
+      </div>
+
+      <div class="wiz-actions">
+        <span class="wiz-note">선택하는 즉시 아래 판정이 자동으로 바뀝니다. 회사명 같은 정보는 이 화면에서 받지 않습니다.</span>
+        <button type="button" class="btn btn-ghost btn-sm" id="resetBtn">처음부터 다시</button>
+      </div>
+    </div>
+
+    <div class="result" id="result" aria-live="polite">
+      <div class="result-empty">위 3가지를 고르면 판정 결과가 여기에 나타납니다.</div>
+    </div>
+    <noscript><div class="overlap-note">이 판정기는 자바스크립트로 동작합니다. 브라우저에서 자바스크립트를 허용해 주세요.</div></noscript>
+
+    <div class="cta-band">
+      <div>
+        <h2>판정이 나왔다면, 서류까지 한 번에</h2>
+        <p>크몽 자가준비 키트 — 자동 판정 엑셀 · 실무 서식 5종(이사회 의결 안건·기안문 2종·자가점검표·대응 체크리스트) · 실무 가이드 PDF</p>
+      </div>
+      <div class="cta-right">
+        <a class="btn btn-primary" id="cpoBuyBtn" href="#" aria-disabled="true" role="link" aria-label="크몽 자가준비 키트 출시 준비 중">크몽 키트 출시 준비 중</a>
+        <span class="cta-price">단일가 29,000원 예정 · 승인 후 연결</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PANEL 2: TIMELINE & QUALIFICATION ================= -->
+  <section id="panelTimeline" role="tabpanel" aria-labelledby="tabTimeline2" data-panel="timeline" hidden>
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>2026~2027 한눈에 타임라인<span class="sub">법령 시행일·기한</span></h2>
+      <ul class="tl" id="timelineList">
+        <li data-date="2026-03-10" class="done"><div class="tl-date">2026-03-10</div><div class="tl-title">개인정보 보호법 개정 공포 (법률 제21445호)</div><div class="tl-desc">CPO 지정·변경·해제 시 이사회 의결 및 보호위원회 신고 의무 신설(제31조 제3항). 6개월 후 시행.</div></li>
+        <li data-date="2026-09-11" class="done"><div class="tl-date">2026-09-11</div><div class="tl-title">개정 개인정보 보호법·시행령 시행 (대통령령 제36671호)</div><div class="tl-desc">대상 기준 구체화(시행령 제32조 제3항). 시행 전 지정 CPO는 이사회 재의결 없이 시행일부터 6개월 이내 신고(부칙 제2조).</div></li>
+        <li data-date="2026-10-01" class="done"><div class="tl-date">2026-10-01</div><div class="tl-title">개정 정보통신망법·시행령 시행 (대통령령 제36735호)</div><div class="tl-desc">CISO를 '임원'으로 한정. 제4호 사업자는 부서장 불가. 종전 부서장 CISO는 시행일부터 6개월 이내 임원급 재지정·신고(부칙 제2조). CISO 신고 의무 기업은 정보보호위원회 설치·운영(법 제45조의4).</div></li>
+        <li data-date="2027-03-10" class="now"><div class="tl-date">2027-03-10 (수)</div><div class="tl-title">CPO 기존 지정 신고 기한</div><div class="tl-desc">시행일(2026-09-11) 첫날 산입, 6개월의 마지막 날. 개인정보 포털(privacy.go.kr) → 기업·공공 서비스 → CPO 신고. 초일 산입 해석에 따라 3월 11일로 보는 견해도 있어 안전하게 3월 10일까지 마칩니다.</div></li>
+        <li data-date="2027-03-31" class="now"><div class="tl-date">2027-03-31 (수)</div><div class="tl-title">CISO 임원급 재지정·신고 기한</div><div class="tl-desc">부서장을 CISO로 지정·신고해 둔 제4호 사업자가 임원급(사업주·대표자, 이사·업무집행자·업무집행사원, 상법 제401조의2 제1항 제3호, 집행임원)으로 다시 지정·신고. 과기정통부 전자민원센터(emsit.go.kr) 또는 관할 지역전파관리소.</div></li>
+        <li data-date="2027-12-31"><div class="tl-date">2027-12-31 (금)</div><div class="tl-title">CPO 계도기간 종료 (개인정보위 방침)</div><div class="tl-desc">미지정·자격 요건 미비·이사회 의결 위반·신고 해태에 과태료를 부과하지 않는 기간. 보도자료 방침일 뿐 법령상 면제가 아니므로, 기한(3월 10일)과 신고 의무는 그대로입니다. CISO에는 계도기간이 없습니다.</div></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>CPO와 CISO, 무엇이 다른가요?<span class="sub">한 사람이 겸직해도 따로 신고</span></h2>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>구분</th><th>CPO (개인정보 보호책임자)</th><th>CISO (정보보호 최고책임자)</th></tr></thead>
+          <tbody>
+            <tr><th>근거법</th><td>개인정보 보호법 제31조 제3항, 시행령 제32조, 대통령령 제36671호 부칙 제2조</td><td>정보통신망법 제45조의3, 시행령 제36조의7·제36조의8, 대통령령 제36735호 부칙 제2조</td></tr>
+            <tr><th>대상</th><td>연 매출 1,800억 원 초과 + 민감·고유식별정보 5만 명 이상 또는 개인정보 100만 명 이상 / 재학생 2만 명 이상 대학 / 상급종합병원 / 공공시스템운영기관</td><td>정보통신서비스 제공자 중 제1호(소규모 등)·제2호(자산 5조 원 이상 등)·제3호(특정 중기업)·제4호(그 밖)</td></tr>
+            <tr><th>지정 자격</th><td>시행령 별표 1 — 개인정보보호·정보보호·정보기술 경력 합 4년 이상, 그중 개인정보보호 2년 이상</td><td>시행령 제36조의7 제4항 — 석사 이상, 학사+3년, 전문학사+5년, 경력 10년, ISMS 인증심사원, 부서장 1년 이상 중 하나</td></tr>
+            <tr><th>이사회 의결</th><td>대상 법인은 지정·변경·해제 때 이사회 의결 필수(시행 전 기존 지정 신고는 재의결 불필요)</td><td>법령상 이사회 의결 의무는 없음(임원급 지정·재지정은 사내 절차로 처리, 정보보호위원회 보고 의무는 별도)</td></tr>
+            <tr><th>신고처·서식</th><td>개인정보 포털 privacy.go.kr → 기업·공공 서비스 → CPO 신고. 「개인정보 보호책임자 지정·변경·해제 신고서」</td><td>과기정통부 전자민원센터 emsit.go.kr 또는 관할 지역전파관리소(방문·우편·FAX). 「정보보호 최고책임자 지정 신고서」</td></tr>
+            <tr><th>기한</th><td>사유 발생일부터 6개월 이내. 시행 전 지정분은 <b>2027-03-10</b>까지</td><td>신고의무 발생일부터 6개월 이내. 부서장 CISO 제4호 사업자는 <b>2027-03-31</b>까지</td></tr>
+            <tr><th>과태료</th><td>3,000만 원 이하 (1회 900만 · 2회 1,800만 · 3회 이상 3,000만 원)</td><td>3,000만 원 이하 (1회 750만 · 2회 1,500만 · 3회 이상 3,000만 원), 겸직 금지 위반 1회 1,000만·2회 2,000만·3회 이상 3,000만 원</td></tr>
+            <tr><th>계도기간</th><td>2027-12-31까지 과태료 미부과 방침 (법령상 면제 아님)</td><td>없음 (부칙에 따른 6개월 유예만)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>겸직·자격요건 체크리스트<span class="sub">후보자를 넣고 바로 확인</span></h2>
+
+      <div class="overlap-note"><strong>겸직 가능 여부</strong> — 정보통신망법 제45조의3 제4항 제2호 라목은 CISO가 「개인정보 보호법」 제31조 제4항에 따른 CPO 업무를 겸할 수 있다고 규정합니다. 한 사람이 CPO와 CISO를 함께 맡아도 <strong>CPO는 개인정보위, CISO는 과기정통부에 각각 따로 신고</strong>해야 합니다. 다만 직전 사업연도 말 자산총액 5조 원 이상이거나 ISMS 인증 의무자 중 자산총액 5천억 원 이상인 사업자(시행령 제36조의7 제5항)의 CISO는 CPO 업무 등 제45조의3 제4항의 업무 외 다른 업무를 겸직할 수 없습니다(위반 시 과태료 3천만 원 이하).</div>
+
+      <div class="qual-grid">
+        <div class="qual-box">
+          <h4>① CPO 자격요건 (시행령 별표 1)</h4>
+          <div class="qual-fields">
+            <div class="field"><label for="cpoPriv">개인정보보호 경력(년)</label><input id="cpoPriv" type="number" min="0" max="40" step="0.5" value="2"></div>
+            <div class="field"><label for="cpoSec">정보보호 경력(년)</label><input id="cpoSec" type="number" min="0" max="40" step="0.5" value="1"></div>
+            <div class="field"><label for="cpoIt">정보기술 경력(년)</label><input id="cpoIt" type="number" min="0" max="40" step="0.5" value="1"></div>
+            <div class="field"><label for="cpoDeg">관련 학위 (하나만 인정)</label>
+              <select id="cpoDeg">
+                <option value="none">없음</option>
+                <option value="p:privacy">개인정보보호 학사 (+0.5년)</option>
+                <option value="p:master">개인정보보호 석사 (+1년)</option>
+                <option value="p:phd">개인정보보호 박사 (+2년)</option>
+                <option value="s:privacy">정보보호 학사 (+0.5년)</option>
+                <option value="s:master">정보보호 석사 (+1년)</option>
+                <option value="s:phd">정보보호 박사 (+2년)</option>
+                <option value="i:privacy">정보기술 학사 (+0.5년)</option>
+                <option value="i:master">정보기술 석사 (+1년)</option>
+                <option value="i:phd">정보기술 박사 (+2년)</option>
+              </select>
+            </div>
+          </div>
+          <div class="qual-res wait" id="cpoQualRes">값을 입력하면 자격 충족 여부가 표시됩니다.</div>
+          <div class="inline-note">같은 기간의 중복 경력은 하나만 인정됩니다. 개인정보보호·정보보호·정보기술 경력 합 4년 이상 + 그중 개인정보보호 2년 이상이면 충족입니다.</div>
+        </div>
+
+        <div class="qual-box">
+          <h4>② CISO 자격요건 (시행령 제36조의7 제4항)</h4>
+          <div class="qual-fields">
+            <div class="field"><label for="cisoTrack">충족하는 자격 트랙</label>
+              <select id="cisoTrack">
+                <option value="master">정보보호·IT 석사학위 이상</option>
+                <option value="bachelor3">학사 + 관련 업무 3년 이상</option>
+                <option value="assoc5">전문학사 + 관련 업무 5년 이상</option>
+                <option value="exp10">관련 업무 10년 이상</option>
+                <option value="isms">ISMS 인증심사원 자격</option>
+                <option value="dept1">해당 회사 정보보호 부서장 1년 이상</option>
+                <option value="none">해당 없음</option>
+              </select>
+            </div>
+            <div class="field"><label for="cisoYears">관련 업무 경력(년)</label><input id="cisoYears" type="number" min="0" max="40" step="0.5" value="3"></div>
+            <div class="field"><label for="cisoSecY">정보보호 경력(년) — 대규모 추가</label><input id="cisoSecY" type="number" min="0" max="40" step="0.5" value="4"></div>
+            <div class="field"><label for="cisoItY">정보기술 경력(년) — 대규모 추가</label><input id="cisoItY" type="number" min="0" max="40" step="0.5" value="1"></div>
+            <div class="field"><label for="cisoLarge">대규모(제2호) 사업자 인가요?</label>
+              <select id="cisoLarge"><option value="no">아니요</option><option value="yes">예 — 자산 5조↑ 또는 ISMS 의무+5천억↑</option></select>
+            </div>
+            <div class="field"><label for="cisoFull">상근하나요?</label>
+              <select id="cisoFull"><option value="yes">예</option><option value="no">아니요</option></select>
+            </div>
+          </div>
+          <div class="qual-res wait" id="cisoQualRes">값을 입력하면 자격 충족 여부가 표시됩니다.</div>
+          <div class="inline-note">대규모(제2호) 사업자는 위 자격과 별도로 ① 정보보호 4년 이상 또는 ② 정보보호·IT 합산 5년(정보보호 2년 이상) 경력이 있어야 하고 상근해야 합니다(제6항).</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PANEL 3: DOCUMENT GENERATOR ================= -->
+  <section id="panelGenerator" role="tabpanel" aria-labelledby="tabGenerator2" data-panel="generator" hidden>
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>회사·후보자 정보를 넣으면 초안이 바로 채워집니다<span class="sub">브라우저 안에서만 처리</span></h2>
+      <div class="gen-inputs">
+        <div class="field"><label for="gCompany">회사·기관명</label><input id="gCompany" type="text" placeholder="예: 주식회사 한빛테크" value=""></div>
+        <div class="field"><label for="gCeo">대표이사 성명</label><input id="gCeo" type="text" placeholder="예: 홍길동" value=""></div>
+        <div class="field"><label for="gDept">작성 부서</label><input id="gDept" type="text" placeholder="예: 정보보호실" value="정보보호실"></div>
+        <div class="field"><label for="gPerson">담당자 성명</label><input id="gPerson" type="text" placeholder="예: 김보안" value=""></div>
+        <div class="field"><label for="gDate">기안일</label><input id="gDate" type="date" value=""></div>
+        <div class="field"><label for="gBoardDate">이사회 예정일</label><input id="gBoardDate" type="date" value=""></div>
+        <div class="field"><label for="gCpoName">CPO 후보 성명</label><input id="gCpoName" type="text" placeholder="예: 김보안" value=""></div>
+        <div class="field"><label for="gCpoTitle">CPO 후보 직책</label><input id="gCpoTitle" type="text" placeholder="예: 정보보호실장" value=""></div>
+        <div class="field"><label for="gCpoCareer">CPO 후보 경력 요약</label><input id="gCpoCareer" type="text" placeholder="예: 개인정보보호 경력 3년, 정보보호 경력 2년" value=""></div>
+        <div class="field"><label for="gCisoName">CISO 후보 성명</label><input id="gCisoName" type="text" placeholder="예: 박시큐" value=""></div>
+        <div class="field"><label for="gCisoTitle">CISO 후보 직책 (임원)</label><input id="gCisoTitle" type="text" placeholder="예: 최고기술책임자(CTO)" value=""></div>
+        <div class="field"><label for="gCisoCareer">CISO 후보 경력 요약</label><input id="gCisoCareer" type="text" placeholder="예: 정보보호 경력 6년, 정보기술 경력 3년" value=""></div>
+      </div>
+      <div class="inline-note">입력값은 서버로 전송·저장되지 않으며, 새로고침하면 사라집니다. 초안은 자가준비용으로 실제 의결·신고 전에 사내 검토와 법령 원문 대조가 필요합니다.</div>
+      <div class="doc-toolbar">
+        <button type="button" class="btn btn-primary" id="genPrint">🖨️ 서류 3종 인쇄 / PDF 저장</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="genCopyAll">전체 복사</button>
+        <button type="button" class="btn btn-quiet btn-sm" id="genSampleFill">예시로 채우기</button>
+        <span class="doc-count" id="docCount"></span>
+      </div>
+    </div>
+
+    <div class="card gen-docs-card">
+      <div class="doc-sheet" id="docSheetBoard">
+        <div class="doc-actions"><button type="button" class="btn btn-ghost btn-sm" data-copy="docBoardBody">복사</button></div>
+        <h3 class="doc-title">서류 ① 이사회 의결 안건 (초안)</h3>
+        <pre class="doc-body" id="docBoardBody"></pre>
+      </div>
+
+      <div class="doc-sheet" id="docSheetCpo">
+        <div class="doc-actions"><button type="button" class="btn btn-ghost btn-sm" data-copy="docCpoBody">복사</button></div>
+        <h3 class="doc-title">서류 ②-1 CPO 지정·신고 내부 기안문 (초안)</h3>
+        <pre class="doc-body" id="docCpoBody"></pre>
+      </div>
+
+      <div class="doc-sheet" id="docSheetCiso">
+        <div class="doc-actions"><button type="button" class="btn btn-ghost btn-sm" data-copy="docCisoBody">복사</button></div>
+        <h3 class="doc-title">서류 ②-2 CISO 임원급 재지정·신고 내부 기안문 (초안)</h3>
+        <pre class="doc-body" id="docCisoBody"></pre>
+      </div>
+
+      <div class="doc-sheet" id="docSheetCheck">
+        <div class="doc-actions"><button type="button" class="btn btn-ghost btn-sm" data-copy="docCheckBody">복사</button></div>
+        <h3 class="doc-title">서류 ③ 겸직·자격요건 자가점검표 (초안)</h3>
+        <pre class="doc-body" id="docCheckBody"></pre>
+      </div>
+    </div>
+
+    <div class="cta-band no-print">
+      <div>
+        <h2>엑셀 자동 판정·일정·과태료 관리까지 필요하다면</h2>
+        <p>크몽 자가준비 키트 — 자동 판정·일정·과태료 엑셀, 실무 서식 5종(이 문서 포함), 실무 가이드 PDF 8~10쪽</p>
+      </div>
+      <div class="cta-right">
+        <a class="btn btn-primary" id="cpoBuyBtn2" href="#" aria-disabled="true" role="link" aria-label="크몽 자가준비 키트 출시 준비 중">크몽 키트 출시 준비 중</a>
+        <span class="cta-price">단일가 29,000원 예정 · 승인 후 연결</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PANEL 4: LAW / PENALTY / FAQ ================= -->
+  <section id="panelLaw" role="tabpanel" aria-labelledby="tabLaw2" data-panel="law" hidden>
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>과태료 한눈에 보기<span class="sub">위반 횟수별 기준금액 (최근 3년)</span></h2>
+      <div class="pen-grid">
+        <div class="pen"><div class="p-t">CPO 미지정·무자격자 지정·이사회 의결 누락·미신고</div><div class="p-v">3,000만 원 이하</div><div class="p-s">1회 900만 · 2회 1,800만 · 3회 이상 3,000만 원 (법 제75조 제2항 제14호의2~4, 시행령 별표 2)</div></div>
+        <div class="pen"><div class="p-t">CISO 미지정·미신고</div><div class="p-v">3,000만 원 이하</div><div class="p-s">1회 750만 · 2회 1,500만 · 3회 이상 3,000만 원 (정보통신망법 제76조 제2항 제6호의2, 시행령 별표 9 너목)</div></div>
+        <div class="pen"><div class="p-t">CISO 겸직 금지 위반 (대규모 사업자)</div><div class="p-v">3,000만 원 이하</div><div class="p-s">1회 1,000만 · 2회 2,000만 · 3회 이상 3,000만 원 (법 제76조 제2항 제6호의3, 별표 9 더목)</div></div>
+      </div>
+      <div class="inline-note">과태료 부과권자는 위반 정도·횟수·동기와 결과를 고려해 2분의 1 범위에서 감경·가중할 수 있습니다(각 시행령 부과기준). 개인정보위 CPO 계도기간(2027-12-31까지)은 보도자료로 밝힌 방침이며 법령상 면제가 아닙니다.</div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>핵심 법령 근거<span class="sub">2027-01-02 확인 · 국가법령정보센터 원문 기준</span></h2>
+      <h3 class="sub">개인정보 보호법 제31조 제3항 (CPO)</h3>
+      <div class="law-quote">매출액, 개인정보의 보유 규모 등을 고려하여 대통령령으로 정하는 기준에 해당하는 개인정보처리자는 다음 각 호의 사항을 준수하여야 한다. 1. 개인정보 보호책임자를 지정하거나 그 지정을 변경 또는 해제할 때에는 이사회(법인인 경우로 한정한다)의 의결을 거칠 것 2. 보호위원회에 대통령령으로 정하는 바에 따라 개인정보 보호책임자 지정·변경 또는 해제에 관한 사항을 신고할 것</div>
+      <ul class="small">
+        <li><b>시행령 제32조 제3항</b> — ① 연간 매출액등 1,800억 원 초과(각급 학교·의료기관 제외) + 민감·고유식별정보 5만 명 이상 또는 개인정보 100만 명 이상, ② 전년도 말 재학생(대학원 포함) 2만 명 이상 대학, ③ 상급종합병원, ④ 공공시스템운영기관.</li>
+        <li><b>시행령 제32조 제4항</b> — 지정·변경·해제 사유가 발생한 날부터 6개월 이내 보호위원회 고시 신고서 제출. 경영상의 이유로 이사회 소집이 어려운 경우 등 부득이한 사유를 보호위원회가 인정하면 요청에 따라 1년 범위 연장 가능.</li>
+        <li><b>부칙(대통령령 제36671호) 제2조</b> — 시행 전에 CPO를 지정한 신고 대상자는 시행일(2026-09-11)부터 6개월 이내 신고. 초일 산입(민법 제157조 단서)·기간 만료(제160조 제2항) 계산상 2027-03-10이 마지막 날.</li>
+        <li><b>시행령 별표 1(자격)</b> — 개인정보보호·정보보호·정보기술 경력 합 4년 이상, 그중 개인정보보호 경력 2년 이상. 관련 학위는 박사 2년·석사 1년·학사 6개월로 인정(하나만), 같은 기간 중복 경력은 하나만.</li>
+      </ul>
+      <h3 class="sub">정보통신망법 제45조의3 (CISO)</h3>
+      <div class="law-quote">① 정보통신서비스 제공자는 정보통신시스템 등에 대한 보안 및 정보의 안전한 관리를 위하여 대통령령으로 정하는 기준에 해당하는 임원(「상법」 제401조의2제1항제3호에 따른 자와 같은 법 제408조의2에 따른 집행임원을 포함한다)을 정보보호 최고책임자로 지정하고 과학기술정보통신부장관에게 신고하여야 하되 …</div>
+      <ul class="small">
+        <li><b>시행령 제36조의7 제1항</b> — 제1호(소규모·자본금 1억 원 이하·소기업 등): 사업주·대표자 / 제2호(자산총액 5조 원 이상, ISMS 의무자 중 5천억 원 이상): 임원급 / 제3호(전기통신사업자·ISMS 의무·처리방침 공개·통신판매업 신고에 해당하는 중기업): 임원급 또는 정보보호 관련 업무 총괄 부서의 장 / 제4호(그 밖): 임원급만(부서장 불가).</li>
+        <li><b>부칙(대통령령 제36735호) 제2조</b> — 시행 당시 종전 규정에 따라 정보보호 관련 업무를 총괄하는 부서의 장을 CISO로 지정·신고한 제4호 사업자는 시행일(2026-10-01)부터 6개월 이내 임원급으로 재지정·신고 → 2027-03-31.</li>
+        <li><b>시행령 제36조의8</b> — 신고의무가 발생한 날부터 6개월 이내 과기정통부령 지정신고서 제출. 부득이한 사유 시 과기정통부장관이 1년 범위 연장 가능.</li>
+        <li><b>시행령 제36조의7 제4항·제6항</b> — 자격 6개 트랙(석사 이상 / 학사+3년 / 전문학사+5년 / 경력 10년 / ISMS 인증심사원 / 해당 회사 정보보호 부서장 1년 이상). 대규모(제2호)는 정보보호 4년 이상 또는 정보보호·IT 합산 5년(정보보호 2년 이상) + 상근.</li>
+        <li><b>겸직 금지</b> — 제36조의7 제5항 대상(자산 5조 원 이상 또는 ISMS 의무자 중 5천억 원 이상)의 CISO는 법 제45조의3 제4항 업무 외 겸직 금지. 다만 CPO 업무(개인정보 보호법 제31조 제4항)는 제45조의3 제4항 제2호 라목에 따라 겸할 수 있음.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>자주 묻는 질문 (FAQ)<span class="sub">12문</span></h2>
+      <div id="faqList">
+        <div class="faq-item"><h3><span class="q">Q.</span>2027년 3월 10일과 3월 31일, 무엇이 다른가요?</h3><p>3월 10일은 개인정보 보호법 시행령 부칙 제2조에 따라 2026년 9월 11일 전에 이미 CPO를 지정해 둔 신고 대상 기업이 개인정보위에 신고해야 하는 기한이고, 3월 31일은 정보통신망법 시행령 부칙 제2조에 따라 부서장을 CISO로 신고해 둔 제4호 사업자가 임원급으로 다시 지정·신고해야 하는 기한입니다. 근거법과 신고처가 달라 따로 챙겨야 합니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>매출 1,800억 원을 넘으면 무조건 CPO 신고 대상인가요?</h3><p>아닙니다. 연간 매출액등 1,800억 원 초과이면서 민감정보·고유식별정보를 5만 명 이상 또는 개인정보를 100만 명 이상 처리해야 시행령 제32조 제3항 제1호 대상입니다. 여기에 해당하지 않으면 대학(재학생 2만 명 이상), 상급종합병원, 공공시스템운영기관만 별도 대상입니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>이미 CPO가 있는데 이사회 의결을 다시 받아야 하나요?</h3><p>아닙니다. 2026년 9월 11일 전에 이미 지정한 CPO는 이사회 의결을 다시 거칠 필요 없이 시행일부터 6개월 이내(계산상 2027년 3월 10일)에 신고만 하면 됩니다. 다만 이번에 CPO를 다른 사람으로 바꾸거나 새로 지정하면 법인은 이사회 의결을 먼저 거쳐야 합니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>신고는 어디에 하나요?</h3><p>CPO는 개인정보 포털(privacy.go.kr)의 기업·공공 서비스 → CPO 신고 메뉴에서 이사회 의결 증빙과 자격 증빙을 첨부해 제출합니다. CISO는 과학기술정보통신부 전자민원센터(emsit.go.kr) 온라인 또는 관할 지역전파관리소(방문·우편·FAX)에 정보보호 최고책임자 지정신고서로 신고합니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>한 사람이 CPO와 CISO를 겸직할 수 있나요?</h3><p>네. 정보통신망법 제45조의3 제4항 제2호 라목이 CISO가 개인정보 보호법 제31조 제4항에 따른 CPO 업무를 겸할 수 있다고 규정합니다. 다만 근거법과 신고처가 달라 한 사람이 겸직해도 CPO는 개인정보위, CISO는 과기정통부에 각각 신고해야 합니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>CISO 겸직 금지는 어떤 경우인가요?</h3><p>직전 사업연도 말 자산총액 5조 원 이상이거나 ISMS 인증 의무자 중 자산총액 5천억 원 이상인 사업자(시행령 제36조의7 제5항)의 CISO는 제45조의3 제4항의 업무 외 다른 업무를 겸직할 수 없습니다. 위반 시 과태료 3,000만 원 이하(1회 1,000만·2회 2,000만·3회 이상 3,000만 원)입니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>CPO 자격요건은 무엇인가요?</h3><p>시행령 별표 1에 따라 개인정보보호 경력, 정보보호 경력, 정보기술 경력을 합하여 4년 이상이고 그중 개인정보보호 경력이 2년 이상이어야 합니다. 관련 학위는 박사 2년, 석사 1년, 학사 6개월로 경력에 인정되며(하나만 적용), 같은 기간의 중복 경력은 하나만 인정됩니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>CISO 자격요건은 무엇인가요?</h3><p>정보보호·정보기술 분야 석사학위 이상, 학사학위 + 3년 이상 경력, 전문학사 + 5년 이상 경력, 관련 업무 10년 이상 경력, ISMS 인증심사원 자격, 해당 회사 정보보호 부서장 1년 이상 경력 중 하나에 해당해야 합니다(시행령 제36조의7 제4항). 자산총액 5조 원 이상 등 대규모 사업자는 정보보호 4년 이상 또는 정보보호·IT 합산 5년(정보보호 2년 이상)과 상근 요건을 추가로 갖춰야 합니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>계도기간이 있으니 신고를 미뤄도 되나요?</h3><p>개인정보위는 2027년 12월 31일까지 CPO 미지정·자격 미비·이사회 의결 위반·신고 해태에 과태료를 부과하지 않는 계도기간을 운영할 예정이라고 밝혔습니다. 다만 이는 보도자료 방침이고 법령상 면제가 아니어서 신고 기한은 그대로 유지됩니다. CISO에는 계도기간이 없고, 부칙에 따른 6개월 유예만 있습니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>과태료는 얼마인가요?</h3><p>CPO 미지정·무자격자 지정, 이사회 의결 누락, 미신고는 각각 3,000만 원 이하(1회 900만·2회 1,800만·3회 이상 3,000만 원)입니다. CISO 미지정·미신고는 3,000만 원 이하(1회 750만·2회 1,500만·3회 이상 3,000만 원), 겸직 금지 위반은 3,000만 원 이하(1회 1,000만·2회 2,000만·3회 이상 3,000만 원)입니다.</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>기한을 넘길 것 같은데 연장할 수 있나요?</h3><p>CPO는 경영상의 이유로 이사회 소집이 어려운 경우 등 부득이한 사유를 개인정보위가 인정하면 요청에 따라 1년 범위에서 신고 기간이 연장됩니다(시행령 제32조 제4항 단서). CISO도 부득이한 사유가 있으면 과기정통부장관이 1년 범위에서 제출기한을 연장할 수 있습니다(시행령 제36조의8 단서).</p></div>
+        <div class="faq-item"><h3><span class="q">Q.</span>이 무료 판정기의 결과를 그대로 신고에 쓸 수 있나요?</h3><p>이 도구는 대상 여부와 준비 서류 초안을 빠르게 정리하는 참고 도구로, 법률 자문이나 정부 기관의 공식 판정이 아닙니다. 최종 확인은 국가법령정보센터 원문과 개인정보 포털·과학기술정보통신부 안내를 따르세요. 입력값은 브라우저 안에서만 처리되며 서버로 전송되지 않습니다.</p></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec" style="margin-top:0"><span class="bar"></span>출처·원문 확인<span class="sub">2027-01-02 기준</span></h2>
+      <ul class="sources">
+        <li><a href="https://www.law.go.kr/" target="_blank" rel="noopener noreferrer">국가법령정보센터</a> — 개인정보 보호법(법률 제21445호, 2026-09-11 시행) 제31조·제75조, 개인정보 보호법 시행령(대통령령 제36671호 → 대통령령 제37018호) 제32조·별표 1·별표 2·부칙 제2조, 정보통신망법(법률 제21500호·제21988호) 제45조의3·제76조, 정보통신망법 시행령(대통령령 제36735호) 제36조의7·제36조의8·별표 9·부칙 제2조</li>
+        <li><a href="https://www.privacy.go.kr/" target="_blank" rel="noopener noreferrer">개인정보 포털 (privacy.go.kr)</a> — 기업·공공 서비스 → CPO 신고</li>
+        <li><a href="https://pipc.go.kr/" target="_blank" rel="noopener noreferrer">개인정보보호위원회</a> — 2026-09-10 보도자료, 「개인정보 보호책임자 지정 신고 관련 주요 FAQ」, 「CPO 지정·신고 실무 매뉴얼」</li>
+        <li><a href="https://www.emsit.go.kr/" target="_blank" rel="noopener noreferrer">과학기술정보통신부 전자민원센터 (emsit.go.kr)</a> — 정보보호 최고책임자 지정신고서 접수</li>
+        <li><a href="https://www.msit.go.kr/" target="_blank" rel="noopener noreferrer">과학기술정보통신부</a> — 2026-09-30 보도자료(정보통신망법·시행령 2026-10-01 시행)</li>
+        <li><a href="https://www.crms.go.kr/" target="_blank" rel="noopener noreferrer">중앙전파관리소·지역전파관리소</a> — CISO 지정신고 안내 및 관할 접수</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="related">
+    <a class="rel-card" href="https://secretpjh.github.io/isds-check/" target="_blank" rel="noopener noreferrer"><div class="r-t">🛡️ 2027 정보보호 공시 판정기</div><div class="r-d">상장법인 정보보호 공시 의무·CISO 확인서·제출 문서 3종</div></a>
+    <a class="rel-card" href="https://secretpjh.github.io/ci-check/" target="_blank" rel="noopener noreferrer"><div class="r-t">🔐 2027 CI 분리보관 판정기</div><div class="r-d">주민등록번호·연계정보(CI) 분리보관 의무·내부규정 3종</div></a>
+    <a class="rel-card" href="https://secretpjh.github.io/risk-check/" target="_blank" rel="noopener noreferrer"><div class="r-t">⚠️ 2027 위험성평가 판정기</div><div class="r-d">50인 이상 위험성평가 과태료·위험도 계산·서류 3종</div></a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>2027 CPO·CISO 재지정 대상 판정기</strong> — 개인정보 보호법 제31조 제3항·제75조, 개인정보 보호법 시행령 제32조·별표 1·별표 2·부칙(대통령령 제36671호) 제2조, 정보통신망법 제45조의3·제76조, 정보통신망법 시행령 제36조의7·제36조의8·별표 9·부칙(대통령령 제36735호) 제2조 기준 · 법령 기준일 2027-01-02.</div>
+    <div><strong>면책 고지</strong> — 이 페이지는 법률·보안 자문·대행·공식 신고 접수가 아니며, 개인정보보호위원회·과학기술정보통신부의 공식 페이지가 아닙니다(정부·기관의 승인·후원·보증 없음). 최종 판단은 국가법령정보센터 원문과 개인정보 포털·과학기술정보통신부 안내를 확인하세요. 서류 초안은 기업 내부 준비용(SAMPLE)입니다.</div>
+    <div><strong>개인정보</strong> — 판정 답변, 자격 체크 값, 서류 생성기에 입력한 회사명·담당자 이름·후보자 경력은 브라우저 안에서만 처리되며 서버로 전송·저장하지 않습니다(전송 0 bytes).</div>
+    <div><strong>운영</strong> — 계산허브 CalcHub · 문의: <a href="mailto:secretpjh3@gmail.com">secretpjh3@gmail.com</a></div>
+    <div class="footer-links">
+      <a href="/about.html">소개</a>
+      <a href="/contact.html">연락처</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="https://secretpjh.github.io/calc-hub/" target="_blank" rel="noopener noreferrer">계산허브 CalcHub</a>
+      <a href="https://secretpjh.github.io/isds-check/" target="_blank" rel="noopener noreferrer">2027 정보보호 공시 판정기</a>
+      <a href="https://secretpjh.github.io/ci-check/" target="_blank" rel="noopener noreferrer">2027 CI 분리보관 판정기</a>
+      <a href="https://secretpjh.github.io/risk-check/" target="_blank" rel="noopener noreferrer">2027 위험성평가 판정기</a>
+      <a href="https://secretpjh.github.io/emp-check/" target="_blank" rel="noopener noreferrer">2027 고용보험·최저임금 판정기</a>
+      <a href="https://secretpjh.github.io/geo-check/" target="_blank" rel="noopener noreferrer">GEO Check 무료 진단</a>
+      <a href="llms.txt">llms.txt</a>
+      <a href="sitemap.xml">sitemap.xml</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* =========================================================
+     유틸
+     ========================================================= */
+  function $(s, r){ return (r || document).querySelector(s); }
+  function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
+    });
+  }
+  function radioVal(name){
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : '';
+  }
+
+  /* =========================================================
+     D-day (실시간 계산 · 하드코딩 금지)
+     ========================================================= */
+  function daysUntil(dateStr, now){
+    var parts = dateStr.split('-');
+    var target = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    var n = now || new Date();
+    var today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+    return Math.round((target.getTime() - today.getTime()) / 86400000);
+  }
+  function ddayText(dateStr, now){
+    var d = daysUntil(dateStr, now);
+    if (d > 0) return 'D-' + d;
+    if (d === 0) return 'D-DAY';
+    return 'D+' + Math.abs(d) + ' 경과';
+  }
+  function paintDdays(){
+    var now = new Date();
+    $$('[data-deadline]').forEach(function(el){
+      var ds = el.getAttribute('data-deadline');
+      el.textContent = ddayText(ds, now);
+    });
+  }
+
+  /* =========================================================
+     판정 로직 (순수 함수)
+     ========================================================= */
+  // ==== JUDGE-LOGIC-START
+  var DEADLINE = { cpoPre: '2027-03-10', cisoRe: '2027-03-31', guideEnd: '2027-12-31' };
+  var PENALTY = {
+    cpo: { cap: 3000, first: 900, second: 1800, third: 3000 },
+    ciso: { cap: 3000, first: 750, second: 1500, third: 3000 },
+    cisoMoon: { cap: 3000, first: 1000, second: 2000, third: 3000 }
+  };
+
+  function evaluateCpo(s){
+    var bt = s.bizType;
+    var out = { target: false, reason: '', board: 'none', deadline: '', action: '', condition: '' };
+    if (bt === 'corp'){
+      var rev = s.rev1800 === 'yes';
+      var sens = s.sensitive5 === 'yes';
+      var info = s.info100 === 'yes';
+      out.target = rev && (sens || info);
+      if (out.target){
+        out.condition = '연 매출액등 1,800억 원 초과 + ' + (sens ? '민감정보·고유식별정보 5만 명 이상' : '개인정보 100만 명 이상') + ' 처리';
+        out.reason = '시행령 제32조 제3항 제1호 대상입니다.';
+      } else if (rev && !sens && !info){
+        out.reason = '매출 기준(1,800억 원 초과)은 넘지만, 민감·고유식별정보 5만 명 또는 개인정보 100만 명 처리 기준에 해당하지 않아 이 신고 의무 대상은 아닙니다.';
+      } else if (!rev && (sens || info)){
+        out.reason = '처리 규모는 크지만 연 매출액등 1,800억 원 초과 요건을 충족하지 않아 이 신고 의무 대상은 아닙니다. 매출이 기준을 넘으면 다시 확인하세요.';
+      } else {
+        out.reason = '매출 1,800억 원 초과 및 처리 규모 기준 어디에도 해당하지 않아 이 신고 의무 대상은 아닙니다.';
+      }
+    } else if (bt === 'univ'){
+      out.target = s.students2 === 'yes';
+      out.condition = '전년도 말 기준 재학생(대학원 포함) 2만 명 이상 대학';
+      out.reason = out.target ? '시행령 제32조 제3항 제2호 대상입니다.' : '재학생 2만 명 미만 대학은 이 신고 의무 대상은 아닙니다.';
+    } else if (bt === 'hosp'){
+      out.target = true;
+      out.condition = '상급종합병원 (의료법 제3조의4)';
+      out.reason = '시행령 제32조 제3항 제3호 대상입니다. 매출·규모와 관계없이 대상입니다.';
+    } else if (bt === 'pub'){
+      out.target = s.pubSystem === 'yes';
+      out.condition = '공공시스템운영기관';
+      out.reason = out.target ? '시행령 제32조 제3항 제4호 대상입니다.' : '공공시스템운영기관에 해당하지 않으면 이 신고 의무 대상은 아닙니다.';
+    } else {
+      out.target = false;
+      out.reason = '개인정보 보호법 시행령 제32조 제3항의 4가지 유형(일반 기업·대학·상급종합병원·공공시스템운영기관)에 해당하지 않습니다.';
+    }
+
+    if (out.target){
+      var isCorp = s.entity === 'corp';
+      if (s.cpoStatus === 'pre'){
+        out.board = 'no';
+        out.deadline = DEADLINE.cpoPre;
+        out.deadlineNote = '시행 전(2026-09-11 이전) 지정분 — 이사회 재의결 없이 시행일부터 6개월 이내 신고 (시행령 부칙 제2조)';
+        out.action = '이미 지정된 CPO를 개인정보 포털에서 신고합니다. 이사회 의결을 다시 거칠 필요는 없습니다. 다만 기존 CPO가 별표 1 자격요건을 갖추지 못했다면 변경 지정(이사회 의결 필요)을 검토하세요.';
+      } else if (s.cpoStatus === 'post'){
+        out.board = isCorp ? 'yes' : 'no';
+        out.deadline = '사유 발생일부터 6개월 이내';
+        out.deadlineNote = '2026-09-11 이후 지정·변경·해제분 — 그 사유가 발생한 날부터 6개월 이내 신고 (시행령 제32조 제4항)';
+        out.action = (isCorp ? '법인이므로 지정·변경·해제 전에 이사회 의결을 먼저 거치고, ' : '') + '사유 발생일부터 6개월 이내에 개인정보 포털에서 신고합니다.';
+      } else {
+        out.board = isCorp ? 'yes' : 'no';
+        out.deadline = '지금 바로 (지정일부터 6개월 이내)';
+        out.deadlineNote = '미지정 상태 — 대상 기업은 지금 지정하고 사유 발생일부터 6개월 이내 신고해야 합니다';
+        out.action = (isCorp ? '이사회 의결로 CPO를 지정한 뒤 ' : 'CPO를 지정한 뒤 ') + '개인정보 포털에서 신고합니다.';
+      }
+    } else {
+      out.action = '별도 신고 의무는 없습니다. 다만 모든 개인정보처리자는 CPO를 지정해야 하며(법 제31조 제1항), 소상공인은 대표자가 CPO가 됩니다.';
+    }
+    return out;
+  }
+
+  function evaluateCiso(s){
+    var out = { service: s.isService === 'yes', status: 'none', label: 'CISO 신고 의무 없음', deadline: '', deadlineNote: '', action: '', reason: '' };
+    if (!out.service){
+      out.label = 'CISO 신고 의무 없음';
+      out.reason = '정보통신서비스 제공자(홈페이지·앱 등으로 정보통신서비스를 제공하는 자)가 아니면 정보통신망법 제45조의3의 CISO 신고 의무는 없습니다.';
+      out.action = '향후 외부 대상 서비스(홈페이지·앱·온라인몰 등)를 시작하면 그때 구분을 확인하세요.';
+      return out;
+    }
+    var cls = s.cisoClass;
+    var cur = s.cisoCurrent;
+    if (cls === 'c1'){
+      out.status = 'exempt';
+      out.label = '제1호(소규모) — 대표자 지정';
+      out.reason = '제1호 사업자(자본금 1억 원 이하, 소기업, 또는 4가지 요건에 해당하지 않는 중기업)는 사업주·대표자를 CISO로 지정합니다. 신고하지 않으면 사업주·대표자가 지정된 것으로 봅니다(시행령 제36조의7 제3항).';
+      out.action = '별도 임원급 재지정 대상은 아닙니다. 다만 자격요건(제36조의7 제4항)은 확인하세요.';
+    } else if (cls === 'c2'){
+      out.reason = '제2호(대규모: 직전 사업연도 말 자산총액 5조 원 이상 또는 ISMS 인증 의무자 중 자산총액 5천억 원 이상)는 임원급만 CISO가 될 수 있고, 제4호와 달리 6개월 유예가 없습니다.';
+      if (cur === 'exec'){
+        out.status = 'ok';
+        out.label = '임원급 CISO — 요건 충족';
+        out.action = '임원급 지위는 충족했습니다. 추가 자격(정보보호 4년 이상 또는 정보보호·IT 합산 5년 중 정보보호 2년 이상)과 상근 여부, 겸직 금지를 확인하세요.';
+      } else {
+        out.status = 'now';
+        out.label = '즉시 임원급 재지정·신고 필요';
+        out.deadline = '즉시 (6개월 유예 없음)';
+        out.deadlineNote = '제2호 사업자는 부칙 제2조의 6개월 유예 대상이 아닙니다';
+        out.action = '임원급(사업주·대표자, 이사·업무집행자·업무집행사원, 상법 제401조의2 제1항 제3호, 집행임원)으로 다시 지정하고 과기정통부에 신고하세요. 겸직 금지·추가 자격·상근 요건도 함께 확인해야 합니다.';
+      }
+    } else if (cls === 'c3'){
+      out.reason = '제3호(전기통신사업자·ISMS 인증 의무·개인정보 처리방침 공개 의무·통신판매업 신고 의무 중 하나에 해당하는 중기업)는 임원급 또는 정보보호 관련 업무를 총괄하는 부서의 장을 CISO로 둘 수 있습니다.';
+      if (cur === 'dept' || cur === 'exec'){
+        out.status = 'ok';
+        out.label = '부서장 유지 가능 — 재지정 대상 아님';
+        out.action = '시행령 제36조의7 제1항 제3호 사업자는 부서장을 그대로 둘 수 있습니다. 자격요건과 6개월 신고 기한만 확인하세요.';
+      } else {
+        out.status = 'need';
+        out.label = 'CISO 지정·신고 필요';
+        out.deadline = '신고의무 발생일부터 6개월 이내';
+        out.action = '임원급 또는 정보보호 관련 업무를 총괄하는 부서의 장을 CISO로 지정하고 과기정통부에 신고하세요.';
+      }
+    } else {
+      out.reason = '제4호(제1~3호에 해당하지 않는 정보통신서비스 제공자)는 2026-10-01 개정으로 임원급만 CISO가 될 수 있습니다(부서장 불가).';
+      if (cur === 'dept'){
+        out.status = 'target';
+        out.label = 'CISO 임원급 재지정·신고 대상';
+        out.deadline = DEADLINE.cisoRe;
+        out.deadlineNote = '시행 당시 부서장을 CISO로 지정·신고한 제4호 사업자 — 시행일(2026-10-01)부터 6개월 이내 임원급 재지정·신고 (시행령 부칙 제2조)';
+        out.action = '2027-03-31까지 임원급(사업주·대표자, 이사·업무집행자·업무집행사원, 상법 제401조의2 제1항 제3호, 집행임원)을 CISO로 다시 지정하고 과기정통부에 신고하세요.';
+      } else if (cur === 'exec'){
+        out.status = 'ok';
+        out.label = '임원급 CISO — 재지정 대상 아님';
+        out.action = '임원급 지위는 충족했습니다. 자격요건(시행령 제36조의7 제4항) 충족 여부만 확인하세요.';
+      } else {
+        out.status = 'need';
+        out.label = 'CISO 미지정 — 임원급 지정·신고 필요';
+        out.deadline = '신고의무 발생일부터 6개월 이내';
+        out.action = '임원급을 CISO로 지정하고 과기통부에 신고하세요.';
+      }
+    }
+    return out;
+  }
+
+  function evalCpoQual(privacy, security, it, degree){
+    var p = Number(privacy) || 0, s = Number(security) || 0, i = Number(it) || 0;
+    if (degree && degree !== 'none'){
+      var parts = degree.split(':');
+      var add = parts[1] === 'phd' ? 2 : (parts[1] === 'master' ? 1 : 0.5);
+      if (parts[0] === 'p') p += add;
+      else if (parts[0] === 's') s += add;
+      else i += add;
+    }
+    var total = p + s + i;
+    return {
+      ok: total >= 4 && p >= 2,
+      total: total, privacy: p,
+      needTotal: Math.max(0, 4 - total),
+      needPrivacy: Math.max(0, 2 - p)
+    };
+  }
+
+  function evalCisoQual(track, years, secY, itY, large, fullTime){
+    var y = Number(years) || 0;
+    var base = false;
+    if (track === 'master' || track === 'isms' || track === 'dept1') base = true;
+    else if (track === 'bachelor3') base = y >= 3;
+    else if (track === 'assoc5') base = y >= 5;
+    else if (track === 'exp10') base = y >= 10;
+    var extra = true;
+    var extraMsg = '';
+    if (large === 'yes'){
+      var s = Number(secY) || 0, i = Number(itY) || 0;
+      var pathA = s >= 4;
+      var pathB = (s + i >= 5) && (s >= 2);
+      var full = fullTime === 'yes';
+      extra = (pathA || pathB) && full;
+      if (!extra){
+        var miss = [];
+        if (!pathA && !pathB) miss.push('정보보호 4년 이상 또는 정보보호·IT 합산 5년(정보보호 2년 이상)');
+        if (!full) miss.push('상근');
+        extraMsg = '대규모(제2호) 추가 요건 부족: ' + miss.join(', ');
+      }
+    }
+    return { ok: base && extra, base: base, extra: extra, extraMsg: extraMsg };
+  }
+  // ==== JUDGE-LOGIC-END
+
+  /* =========================================================
+     상태 읽기 · 조건부 표시
+     ========================================================= */
+  function readState(){
+    return {
+      bizType: radioVal('bizType'),
+      rev1800: radioVal('rev1800'),
+      sensitive5: radioVal('sensitive5'),
+      info100: radioVal('info100'),
+      students2: radioVal('students2'),
+      pubSystem: radioVal('pubSystem'),
+      entity: radioVal('entity'),
+      cpoStatus: radioVal('cpoStatus'),
+      isService: radioVal('isService'),
+      cisoClass: radioVal('cisoClass'),
+      cisoCurrent: radioVal('cisoCurrent')
+    };
+  }
+  function syncConditions(s){
+    $('#condCorp').classList.toggle('is-show', s.bizType === 'corp');
+    $('#condUniv').classList.toggle('is-show', s.bizType === 'univ');
+    $('#condHosp').classList.toggle('is-show', s.bizType === 'hosp');
+    $('#condPub').classList.toggle('is-show', s.bizType === 'pub');
+    $('#condOther').classList.toggle('is-show', s.bizType === 'other');
+    $('#condCiso').classList.toggle('is-show', s.isService === 'yes');
+  }
+
+  /* =========================================================
+     판정 결과 렌더
+     ========================================================= */
+  function kv(k, v, sub){
+    return '<div class="kv"><div class="k">' + esc(k) + '</div><div class="v">' + v + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</div></div>';
+  }
+
+  function renderResult(){
+    var s = readState();
+    syncConditions(s);
+    var cpo = evaluateCpo(s);
+    var ciso = evaluateCiso(s);
+    var out = $('#result');
+    if (!out) return;
+
+    var html = '';
+
+    /* ---- CPO ---- */
+    var cpoOutcome = cpo.target ? 'target' : 'none';
+    var cpoBadge = cpo.target ? 'CPO 지정·신고 대상' : 'CPO 신고 의무 대상 아님';
+    var cpoTitle = cpo.target ? '우리 회사는 CPO 지정·신고 대상입니다' : '이번 CPO 지정·신고 의무 대상은 아닙니다';
+    var boardText, boardSub = '';
+    if (!cpo.target){
+      boardText = '해당 없음';
+    } else if (cpo.board === 'no'){
+      boardText = cpo.status === undefined && s.cpoStatus === 'pre' ? '재의결 불필요 (신고만)' : '해당 없음 (비법인)';
+      if (s.cpoStatus === 'pre') boardSub = '시행 전 지정분은 이사회 의결을 다시 거치지 않습니다 (개인정보위 FAQ Q5)';
+      else boardSub = '개인사업자·비법인은 이사회 의결 규정이 적용되지 않습니다';
+    } else if (cpo.board === 'yes'){
+      boardText = '이사회 의결 필요';
+      boardSub = s.cpoStatus === 'pre' ? '지정 변경·신규 지정 시' : '지정·변경·해제 전 이사회 의결 (법 제31조 제3항 제1호)';
+    } else {
+      boardText = '해당 없음';
+    }
+    html += '<div class="verdict" data-outcome="' + cpoOutcome + '" id="cpoVerdict">';
+    html += '<div class="verdict-head"><span class="badge">' + (cpo.target ? '🔴 ' : '🟢 ') + esc(cpoBadge) + '</span>';
+    html += '<h2 class="verdict-title">' + esc(cpoTitle) + '</h2>';
+    html += '<p class="verdict-sub">' + esc(cpo.reason) + '</p></div>';
+    html += '<div class="kv-grid">';
+    html += kv('판정 근거', esc(cpo.condition || '—'), cpo.target ? esc(cpo.reason) : '');
+    html += kv('이사회 의결', esc(boardText), boardSub);
+    html += kv('신고 기한', cpo.target ? esc(cpo.deadline) : '—', cpo.target ? (cpo.deadlineNote || '') : '');
+    html += kv('신고처·서식', cpo.target ? '개인정보 포털 privacy.go.kr' : '—', cpo.target ? '기업·공공 서비스 → CPO 신고 · 「개인정보 보호책임자 지정·변경·해제 신고서」' : '');
+    html += kv('과태료', cpo.target ? '3,000만 원 이하' : '—', cpo.target ? '미지정·무자격자 지정·이사회 의결 누락·미신고 각각 · 1회 900만 / 2회 1,800만 / 3회 이상 3,000만 원' : '');
+    html += kv('계도기간', cpo.target ? '2027-12-31까지 (방침)' : '—', cpo.target ? '개인정보위 보도자료 방침 · 법령상 면제 아님, 기한은 그대로' : '');
+    html += '</div>';
+    html += '<div class="verdict-foot"><strong>지금 할 일</strong> — ' + esc(cpo.action) + '</div>';
+    html += '</div>';
+
+    /* ---- CISO ---- */
+    var cisoOutcome = (ciso.status === 'target' || ciso.status === 'now' || ciso.status === 'need') ? 'target' : (ciso.status === 'ok' || ciso.status === 'exempt' ? 'none' : 'none');
+    var cisoBadge = ciso.label;
+    var cisoTitle = ciso.status === 'target' ? 'CISO를 임원급으로 다시 지정·신고해야 합니다'
+      : ciso.status === 'now' ? 'CISO를 지금 임원급으로 재지정·신고해야 합니다'
+      : ciso.status === 'need' ? 'CISO를 임원급으로 지정·신고해야 합니다'
+      : ciso.status === 'ok' ? '임원급 요건 충족 — 별도 재지정 대상은 아닙니다'
+      : ciso.status === 'exempt' ? '제1호(소규모) — 대표자가 CISO로 지정된 것으로 봅니다'
+      : '이번 CISO 신고 의무 대상은 아닙니다';
+    html += '<div class="verdict" data-outcome="' + cisoOutcome + '" id="cisoVerdict">';
+    html += '<div class="verdict-head"><span class="badge">' + (cisoOutcome === 'target' ? '🔴 ' : '🟢 ') + esc(cisoBadge) + '</span>';
+    html += '<h2 class="verdict-title">' + esc(cisoTitle) + '</h2>';
+    html += '<p class="verdict-sub">' + esc(ciso.reason) + '</p></div>';
+    html += '<div class="kv-grid">';
+    html += kv('신고 기한', ciso.deadline ? esc(ciso.deadline) : '—', ciso.deadlineNote || '');
+    html += kv('신고처·서식', out.service ? '과기정통부 전자민원센터 emsit.go.kr' : '—', out.service ? '또는 관할 지역전파관리소(방문·우편·FAX) · 「정보보호 최고책임자 지정 신고서」' : '');
+    html += kv('자격요건', out.service ? '시행령 제36조의7 제4항' : '—', out.service ? '석사 이상 / 학사+3년 / 전문학사+5년 / 경력 10년 / ISMS 인증심사원 / 해당 회사 정보보호 부서장 1년 이상' : '');
+    html += kv('과태료', out.service ? '3,000만 원 이하' : '—', out.service ? '미지정·미신고 1회 750만 / 2회 1,500만 / 3회 이상 3,000만 원 · 겸직 위반 1회 1,000만 / 2회 2,000만 / 3회 이상 3,000만 원' : '');
+    html += '</div>';
+    html += '<div class="verdict-foot"><strong>지금 할 일</strong> — ' + esc(ciso.action) + '</div>';
+    html += '</div>';
+
+    /* ---- 겹침 안내 ---- */
+    html += '<div class="overlap-note"><strong>한 사람이 CPO와 CISO를 겸직해도 따로 신고</strong> — CPO는 개인정보 보호법(개인정보위·2027-03-10), CISO는 정보통신망법(과기정통부·2027-03-31)이라 근거법과 신고처가 다릅니다. 정보통신망법 제45조의3 제4항 제2호 라목은 CISO가 CPO 업무를 겸하는 것을 허용합니다. 다만 자산 5조 원 이상 등 대규모 사업자의 CISO는 CPO 업무 외 다른 업무를 겸직할 수 없습니다.</div>';
+
+    html += '<div class="result-actions"><button type="button" class="btn btn-primary btn-sm" id="goGenBtn">이 결과로 서류 초안 만들기 →</button><button type="button" class="btn btn-ghost btn-sm" id="goQualBtn">자격요건 체크하기</button></div>';
+
+    out.innerHTML = html;
+
+    var goGen = $('#goGenBtn');
+    if (goGen) goGen.addEventListener('click', function(){ switchTab('generator'); window.scrollTo({top: 0, behavior: 'smooth'}); });
+    var goQual = $('#goQualBtn');
+    if (goQual) goQual.addEventListener('click', function(){ switchTab('timeline'); var t = $('.qual-grid'); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'}); });
+  }
+
+  /* =========================================================
+     자격요건 체크
+     ========================================================= */
+  function renderQual(){
+    var cpo = evalCpoQual($('#cpoPriv').value, $('#cpoSec').value, $('#cpoIt').value, $('#cpoDeg').value);
+    var r1 = $('#cpoQualRes');
+    if (r1){
+      if (cpo.ok){
+        r1.className = 'qual-res ok';
+        r1.innerHTML = '✅ CPO 자격요건 충족 — 합계 ' + cpo.total + '년 (개인정보보호 ' + cpo.privacy + '년)' + '<small>합계 4년 이상 · 개인정보보호 2년 이상을 충족했습니다. 경력 증빙서류를 준비하세요.</small>';
+      } else {
+        r1.className = 'qual-res no';
+        var need = [];
+        if (cpo.needPrivacy > 0) need.push('개인정보보호 경력 ' + cpo.needPrivacy + '년 부족');
+        if (cpo.needTotal > 0) need.push('합계 경력 ' + cpo.needTotal + '년 부족');
+        r1.innerHTML = '❌ CPO 자격요건 미충족 — ' + esc(need.join(', ') || '요건 확인 필요') + '<small>현재 합계 ' + cpo.total + '년 (개인정보보호 ' + cpo.privacy + '년). 합계 4년 이상 + 개인정보보호 2년 이상이 필요합니다.</small>';
+      }
+    }
+    var ciso = evalCisoQual($('#cisoTrack').value, $('#cisoYears').value, $('#cisoSecY').value, $('#cisoItY').value, $('#cisoLarge').value, $('#cisoFull').value);
+    var r2 = $('#cisoQualRes');
+    if (r2){
+      if (ciso.ok){
+        r2.className = 'qual-res ok';
+        r2.innerHTML = '✅ CISO 자격요건 충족' + '<small>' + ($('#cisoLarge').value === 'yes' ? '기본 자격과 대규모(제2호) 추가 요건(경력·상근)을 모두 충족했습니다.' : '기본 자격요건을 충족했습니다.') + '</small>';
+      } else {
+        r2.className = 'qual-res no';
+        var miss = [];
+        if (!ciso.base) miss.push('기본 자격 트랙 미충족(경력 년수 확인)');
+        if (!ciso.extra) miss.push(ciso.extraMsg || '대규모 추가 요건 미충족');
+        r2.innerHTML = '❌ CISO 자격요건 미충족 — ' + esc(miss.join(' / ')) + '<small>기본 자격 6개 트랙 중 하나 + (대규모인 경우) 정보보호 4년 이상 또는 정보보호·IT 합산 5년(정보보호 2년 이상) + 상근이 필요합니다.</small>';
+      }
+    }
+  }
+
+  /* =========================================================
+     서류 3종 생성
+     ========================================================= */
+  function fmtDateKo(v){
+    if (!v) return '____년 __월 __일';
+    var p = v.split('-');
+    return p[0] + '년 ' + Number(p[1]) + '월 ' + Number(p[2]) + '일';
+  }
+  function todayStr(){
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function plusDaysStr(n){
+    var d = new Date();
+    d.setDate(d.getDate() + n);
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function gv(id, fallback){
+    var el = $('#' + id);
+    var v = el ? String(el.value || '').trim() : '';
+    return v || fallback;
+  }
+  function genData(){
+    return {
+      company: gv('gCompany', '(회사명)'),
+      ceo: gv('gCeo', '(대표이사 성명)'),
+      dept: gv('gDept', '(작성 부서)'),
+      person: gv('gPerson', '(담당자 성명)'),
+      date: fmtDateKo($('#gDate') ? $('#gDate').value : ''),
+      boardDate: fmtDateKo($('#gBoardDate') ? $('#gBoardDate').value : ''),
+      cpoName: gv('gCpoName', '(CPO 후보 성명)'),
+      cpoTitle: gv('gCpoTitle', '(직책)'),
+      cpoCareer: gv('gCpoCareer', '(경력 요약)'),
+      cisoName: gv('gCisoName', '(CISO 후보 성명)'),
+      cisoTitle: gv('gCisoTitle', '(임원 직책)'),
+      cisoCareer: gv('gCisoCareer', '(경력 요약)')
+    };
+  }
+
+  function buildDocs(){
+    var d = genData();
+    var s = readState();
+    var cpo = evaluateCpo(s);
+    var ciso = evaluateCiso(s);
+
+    var cpoBoardLine = (cpo.target && s.cpoStatus === 'pre')
+      ? '※ 시행 전(2026-09-11 이전) 지정분은 이사회 의결을 다시 거칠 필요가 없으므로, 아래 CPO 의결 안건은 CPO를 새로 지정·변경하는 경우에만 상정합니다.'
+      : '※ CPO 지정·변경·해제는 법인인 경우 이사회 의결을 먼저 거쳐야 합니다(개인정보 보호법 제31조 제3항 제1호).';
+    var cisoLine = (ciso.status === 'target')
+      ? '※ 현재 부서장을 CISO로 신고해 둔 제4호 사업자로서, 2027년 3월 31일까지 임원급으로 재지정·신고해야 합니다(정보통신망법 시행령 부칙 제2조).'
+      : '※ 정보통신망법 시행령 제36조의7 제1항에 따라 CISO는 임원급에서 지정하며, 법령상 이사회 의결 의무는 없습니다. 사내 규정에 따라 보고·승인 절차를 거칩니다.';
+
+    var board =
+'[안건번호] 제2027-____호\n' +
+'[의결일] ' + d.boardDate + '\n' +
+'[장소] 이사회 회의실\n\n' +
+'이사회 의결 안건 (초안)\n' +
+'────────────────────────────────────────\n\n' +
+'1. 안건명\n' +
+'   (1) 개인정보 보호책임자(CPO) 지정의 건\n' +
+'   (2) 정보보호 최고책임자(CISO) 임원급 재지정의 건\n\n' +
+'2. 제안이유\n' +
+'   「개인정보 보호법」 제31조 제3항 및 같은 법 시행령 제32조 제3항에 따라 일정 규모 이상의 개인정보처리자가 개인정보 보호책임자를 지정·변경·해제할 때에는 이사회의 의결을 거쳐야 하며, 같은 법 시행령 제32조 제4항에 따라 그 사유가 발생한 날부터 6개월 이내에 개인정보보호위원회에 신고하여야 합니다.\n' +
+'   「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제45조의3 제1항 및 같은 법 시행령 제36조의7 제1항 제4호에 따라 제4호 정보통신서비스 제공자는 임원을 정보보호 최고책임자로 지정하여야 하며, 같은 법 시행령 부칙 제2조에 따라 종전에 부서의 장을 정보보호 최고책임자로 지정·신고한 경우에는 2027년 3월 31일까지 임원급으로 다시 지정·신고하여야 합니다.\n\n' +
+'3. 주요 내용\n' +
+'   (1) 개인정보 보호책임자(CPO) 지정\n' +
+'       · 성    명: ' + d.cpoName + '\n' +
+'       · 직    책: ' + d.cpoTitle + '\n' +
+'       · 경    력: ' + d.cpoCareer + '\n' +
+'       · 자격요건: 시행령 별표 1 (개인정보보호 경력 2년 이상, 개인정보보호·정보보호·정보기술 경력 합계 4년 이상) 충족 [확인]\n' +
+'       · 신고기한: ' + (cpo.target ? (s.cpoStatus === 'pre' ? '2027년 3월 10일까지 (시행 전 지정분)' : '사유 발생일부터 6개월 이내') : '해당 시') + '\n\n' +
+'   (2) 정보보호 최고책임자(CISO) 임원급 재지정\n' +
+'       · 성    명: ' + d.cisoName + '\n' +
+'       · 직    책: ' + d.cisoTitle + ' (임원)\n' +
+'       · 경    력: ' + d.cisoCareer + '\n' +
+'       · 자격요건: 시행령 제36조의7 제4항 충족 [확인]\n' +
+'       · 재지정 사유: 2026년 10월 1일 시행 시행령 제36조의7 제1항 제4호 개정에 따라 임원급으로 재지정\n' +
+'       · 신고기한: 2027년 3월 31일까지\n\n' +
+'4. 의결사항\n' +
+'   안 제1호: 위와 같이 개인정보 보호책임자를 지정하는 데 동의한다.\n' +
+'            (찬성 ___인 · 반대 ___인 · 기권 ___인)\n' +
+'   안 제2호: 위와 같이 정보보호 최고책임자를 임원급으로 재지정하는 데 동의한다.\n' +
+'            (찬성 ___인 · 반대 ___인 · 기권 ___인)\n\n' +
+'5. 첨부서류\n' +
+'   · 후보자 이력서 및 경력증명서 각 1부\n' +
+'   · 자격요건 확인서(자가점검표) 1부\n' +
+'   · 신고서 사본 1부\n\n' +
+'   ' + cpoBoardLine + '\n' +
+'   ' + cisoLine + '\n\n' +
+'   ' + d.company + ' 이사회';
+
+    var cpoMemo =
+'내부 기안문 — 개인정보 보호책임자(CPO) 지정·신고 (초안)\n' +
+'────────────────────────────────────────\n' +
+'기안일: ' + d.date + '        기안부서: ' + d.dept + '        기안자: ' + d.person + '\n' +
+'수신: ' + d.ceo + ' 대표이사        참조: 법무·인사 담당\n\n' +
+'제목: 개인정보 보호책임자(CPO) 지정 및 개인정보보호위원회 신고 건\n\n' +
+'1. 관련 법령\n' +
+'   · 개인정보 보호법 제31조 제3항(이사회 의결·보호위원회 신고)\n' +
+'   · 같은 법 시행령 제32조 제3항(대상 기준)·제4항(6개월 이내 신고)\n' +
+'   · 같은 법 시행령 부칙(대통령령 제36671호) 제2조(시행 전 지정분 6개월 이내 신고)\n' +
+'   · 같은 법 시행령 별표 1(개인정보 보호책임자의 자격)\n\n' +
+'2. 배경\n' +
+'   2026년 9월 11일 시행 개정 개인정보 보호법에 따라 일정 규모 이상의 개인정보처리자는 CPO를 지정·변경·해제할 때 이사회 의결을 거치고 보호위원회에 신고해야 합니다. 우리 회사는 ' +
+    (cpo.target ? ('시행령 제32조 제3항의 대상 기준(' + (cpo.condition || '') + ')에 해당합니다.') : '현재 이 신고 의무의 대상 기준에 해당하지 않으나, 향후 규모 확대 시 재검토가 필요합니다.') + '\n\n' +
+'3. 지정(안)\n' +
+'   · 성    명: ' + d.cpoName + '\n' +
+'   · 직    책: ' + d.cpoTitle + '\n' +
+'   · 경    력: ' + d.cpoCareer + '\n' +
+'   · 자격 확인: □ 별표 1 충족 (개인정보보호 경력 2년 이상 + 합계 4년 이상)\n' +
+'   · 지위 확인: □ 사업주·대표자 또는 임원(임원이 없는 경우 개인정보 처리 관련 부서의 장)\n\n' +
+'4. 절차 및 일정\n' +
+'   · 이사회 의결: ' + (s.cpoStatus === 'pre' && cpo.target ? '시행 전 지정분은 재의결 불필요(개인정보위 FAQ Q5). 단, CPO를 변경·신규 지정하는 경우 이사회 의결 필요' : '지정·변경·해제 전 이사회 의결 필요(법인)') + '\n' +
+'   · 신고 기한: ' + (cpo.target ? (cpo.deadline + ' (' + (cpo.deadlineNote || '') + ')') : '대상 해당 시 사유 발생일부터 6개월 이내') + '\n' +
+'   · 신고 방법: 개인정보 포털(privacy.go.kr) → 기업·공공 서비스 → CPO 신고\n' +
+'   · 첨부서류: 이사회 의결 증빙(해당 시), CPO 자격 증빙서류, 경력증명서\n\n' +
+'5. 요청사항\n' +
+'   위와 같이 개인정보 보호책임자 지정 및 신고를 진행하고자 하니 검토·승인하여 주시기 바랍니다.\n\n' +
+'첨부: CPO 자격요건 자가점검표, 경력 증빙자료 각 1부. 끝.\n\n' +
+'   ' + d.company + ' ' + d.dept + ' ' + d.person;
+
+    var cisoMemo =
+'내부 기안문 — 정보보호 최고책임자(CISO) 임원급 재지정·신고 (초안)\n' +
+'────────────────────────────────────────\n' +
+'기안일: ' + d.date + '        기안부서: ' + d.dept + '        기안자: ' + d.person + '\n' +
+'수신: ' + d.ceo + ' 대표이사        참조: 인사·법무 담당\n\n' +
+'제목: 정보보호 최고책임자(CISO) 임원급 재지정 및 과학기술정보통신부 신고 건\n\n' +
+'1. 관련 법령\n' +
+'   · 정보통신망법 제45조의3 제1항(CISO 지정·신고), 제4항(CISO 업무·겸직 허용 범위)\n' +
+'   · 같은 법 시행령 제36조의7 제1항(사업자 구분별 지정 기준)·제4항(자격요건)·제6항(대규모 추가 요건)\n' +
+'   · 같은 법 시행령 제36조의8(신고 방법·절차, 6개월 이내)\n' +
+'   · 같은 법 시행령 부칙(대통령령 제36735호) 제2조(부서장 CISO 재지정 특례, 2027년 3월 31일까지)\n\n' +
+'2. 배경\n' +
+'   2026년 10월 1일 시행 개정 정보통신망법은 CISO를 기존 "임직원"에서 "임원"으로 변경하고, 시행령 제36조의7 제1항 제4호 사업자의 경우 임원급만 CISO가 될 수 있도록 하였습니다. ' +
+    (ciso.status === 'target'
+      ? '우리 회사는 시행 당시 부서의 장을 CISO로 지정·신고한 제4호 사업자로서 2027년 3월 31일까지 임원급으로 다시 지정·신고해야 합니다.'
+      : (ciso.status === 'ok' ? '현재 CISO는 임원급으로 지정되어 재지정 대상은 아니며, 자격요건을 확인합니다.' : (ciso.status === 'exempt' ? '제1호 사업자로서 사업주·대표자가 CISO로 지정된 것으로 봅니다.' : 'CISO 지정·신고 여부와 임원급 요건을 확인할 필요가 있습니다.'))) + '\n\n' +
+'3. 재지정(안)\n' +
+'   · 성    명: ' + d.cisoName + '\n' +
+'   · 직    책: ' + d.cisoTitle + ' (임원급 — 사업주·대표자, 이사·업무집행자·업무집행사원, 상법 제401조의2 제1항 제3호, 집행임원)\n' +
+'   · 경    력: ' + d.cisoCareer + '\n' +
+'   · 자격 확인: □ 제36조의7 제4항 6개 트랙 중 하나 이상 충족\n' +
+'   · 추가 확인(대규모 제2호): □ 정보보호 4년 이상 또는 정보보호·IT 합산 5년(정보보호 2년 이상) □ 상근 □ 겸직 금지 준수(CPO 업무는 가능)\n\n' +
+'4. 절차 및 일정\n' +
+'   · 신고 기한: ' + (ciso.deadline || '신고의무 발생일부터 6개월 이내') + '\n' +
+'   · 신고 방법: 과학기술정보통신부 전자민원센터(emsit.go.kr) 온라인 또는 관할 지역전파관리소(방문·우편·FAX)\n' +
+'   · 제출 서식: 정보보호 최고책임자 지정 신고서(시행규칙 별지)\n' +
+'   · 첨부서류: 임원 선임 증빙(등기사항전부증명서·인사발령 등), 자격 증빙서류, 재직·경력증명\n' +
+'   · 참고: CISO 신고 의무 기업은 정보보호위원회 설치·운영 의무(법 제45조의4)가 있습니다.\n\n' +
+'5. 요청사항\n' +
+'   위와 같이 정보보호 최고책임자를 임원급으로 재지정하고 과학기술정보통신부에 신고하고자 하니 검토·승인하여 주시기 바랍니다.\n\n' +
+'첨부: CISO 자격요건·겸직 금지 자가점검표, 임원 선임 증빙 각 1부. 끝.\n\n' +
+'   ' + d.company + ' ' + d.dept + ' ' + d.person;
+
+    var check =
+'겸직·자격요건 자가점검표 (CPO·CISO) (초안)\n' +
+'────────────────────────────────────────\n' +
+'회사명: ' + d.company + '        작성일: ' + d.date + '        점검자: ' + d.person + '\n\n' +
+'[1] CPO(개인정보 보호책임자) — 개인정보 보호법 시행령 별표 1\n' +
+'  □ 개인정보보호 경력 2년 이상                        (경력: ______년)\n' +
+'  □ 개인정보보호·정보보호·정보기술 경력 합계 4년 이상   (합계: ______년)\n' +
+'  □ 관련 학위 경력 인정은 하나만 적용(박사 2년·석사 1년·학사 6개월)\n' +
+'  □ 같은 기간의 중복 경력은 하나만 인정\n' +
+'  □ 지위: 사업주·대표자 또는 임원(임원 없는 경우 개인정보 처리 부서장)  [시행령 제32조 제2항]\n' +
+'  □ 이사회 의결: 시행 전 지정분 재의결 불필요 / 신규 지정·변경·해제 시 이사회 의결 먼저\n' +
+'  □ 신고처: 개인정보 포털(privacy.go.kr) → 기업·공공 서비스 → CPO 신고\n' +
+'  □ 신고 기한: 2027-03-10(기존 지정분) 또는 사유 발생일부터 6개월 이내\n\n' +
+'[2] CISO(정보보호 최고책임자) — 정보통신망법 시행령 제36조의7\n' +
+'  □ 임원급 지위: 사업주·대표자 / 이사·업무집행자·업무집행사원 / 상법 제401조의2 제1항 제3호 / 집행임원\n' +
+'  □ 기본 자격(하나 이상): □ 석사 이상 □ 학사+3년 □ 전문학사+5년 □ 경력 10년 □ ISMS 인증심사원 □ 부서장 1년 이상(제3호만)\n' +
+'  □ 대규모(제2호) 추가 요건: □ 정보보호 4년 이상 또는 정보보호·IT 합산 5년(정보보호 2년 이상)  □ 상근\n' +
+'  □ 겸직 금지: 대규모 사업자 CISO는 제45조의3 제4항 업무 외 겸직 금지 (CPO 업무는 겸직 가능)\n' +
+'  □ 재지정 기한: 제4호 사업자 부서장 → 2027-03-31\n' +
+'  □ 신고처: 과기정통부 전자민원센터(emsit.go.kr) 또는 관할 지역전파관리소\n\n' +
+'[3] 공통 확인\n' +
+'  □ CPO·CISO 겸직 시에도 각각 따로 신고(개인정보위 / 과기정통부)\n' +
+'  □ 증빙 보관: 이사회 의결서·회의록, 자격 증명, 신고 접수증\n' +
+'  □ 계도기간(CPO 2027-12-31까지, 방침)은 법령상 면제가 아님 — 기한 준수\n\n' +
+'점검 결과: □ 신고 준비 완료   □ 보완 필요 (사유: ____________________)\n' +
+'   ' + d.company + ' ' + d.dept + ' ' + d.person;
+
+    var setT = function(id, txt){ var el = $('#' + id); if (el) el.textContent = txt; };
+    setT('docBoardBody', board);
+    setT('docCpoBody', cpoMemo);
+    setT('docCisoBody', cisoMemo);
+    setT('docCheckBody', check);
+    var dc = $('#docCount');
+    if (dc) dc.textContent = '문서 4장 · 서류 3종(① 이사회 의결 안건 / ② CPO·CISO 기안문 2장 / ③ 겸직·자격요건 자가점검표) · SAMPLE 워터마크';
+  }
+
+  /* =========================================================
+     탭 · 토스트 · 복사 · 테마
+     ========================================================= */
+  function switchTab(name){
+    var panels = { checker: 'panelChecker', timeline: 'panelTimeline', generator: 'panelGenerator', law: 'panelLaw' };
+    if (!panels[name]) name = 'checker';
+    Object.keys(panels).forEach(function(k){
+      var p = $('#' + panels[k]);
+      if (p) p.hidden = (k !== name);
+    });
+    $$('[data-tab]').forEach(function(b){
+      var on = b.getAttribute('data-tab') === name;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      if (b.getAttribute('role') === 'tab') b.setAttribute('tabindex', on ? '0' : '-1');
+    });
+    try { history.replaceState(null, '', '#' + name); } catch (e) {}
+    if (name === 'generator') buildDocs();
+  }
+
+  var toastTimer = null;
+  function flash(msg){
+    var t = $('#toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 1800);
+  }
+  function copyText(txt, msg){
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); flash(msg || '복사 완료 ✓'); } catch (e) { flash('복사에 실패했습니다. 직접 선택해 복사하세요.'); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){ flash(msg || '복사 완료 ✓'); }, fallback);
+    } else fallback();
+  }
+
+  function initTheme(){
+    var btn = $('#themeBtn');
+    if (!btn) return;
+    var saved = null;
+    try { saved = localStorage.getItem('cpo-check-theme'); } catch (e) {}
+    if (saved === 'dark' || saved === 'light') document.documentElement.setAttribute('data-theme', saved);
+    function isDark(){
+      var t = document.documentElement.getAttribute('data-theme');
+      if (t === 'dark') return true;
+      if (t === 'light') return false;
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    function paintBtn(){ btn.textContent = isDark() ? '☀️' : '🌙'; }
+    paintBtn();
+    btn.addEventListener('click', function(){
+      var next = isDark() ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('cpo-check-theme', next); } catch (e) {}
+      paintBtn();
+    });
+  }
+
+  function initTimeline(){
+    var items = $$('#timelineList li[data-date]');
+    if (!items.length) return;
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var markedNow = false;
+    items.forEach(function(li){
+      var p = li.getAttribute('data-date').split('-');
+      var dt = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+      li.classList.remove('done', 'now');
+      if (dt.getTime() < today.getTime()) li.classList.add('done');
+      else if (!markedNow){ li.classList.add('now'); markedNow = true; }
+    });
+  }
+
+  function init(){
+    var gd = $('#gDate');
+    if (gd && !gd.value) gd.value = todayStr();
+    var gbd = $('#gBoardDate');
+    if (gbd && !gbd.value) gbd.value = plusDaysStr(7);
+
+    paintDdays();
+    setInterval(paintDdays, 60000);
+
+    document.addEventListener('change', function(e){
+      if (e.target && e.target.name) renderResult();
+    });
+    ['cpoPriv', 'cpoSec', 'cpoIt', 'cpoDeg', 'cisoTrack', 'cisoYears', 'cisoSecY', 'cisoItY', 'cisoLarge', 'cisoFull'].forEach(function(id){
+      var el = $('#' + id);
+      if (el){ el.addEventListener('input', renderQual); el.addEventListener('change', renderQual); }
+    });
+    ['gCompany', 'gCeo', 'gDept', 'gPerson', 'gDate', 'gBoardDate', 'gCpoName', 'gCpoTitle', 'gCpoCareer', 'gCisoName', 'gCisoTitle', 'gCisoCareer'].forEach(function(id){
+      var el = $('#' + id);
+      if (el){ el.addEventListener('input', buildDocs); el.addEventListener('change', buildDocs); }
+    });
+
+    $$('[data-tab]').forEach(function(b){
+      b.addEventListener('click', function(){ switchTab(b.getAttribute('data-tab')); });
+    });
+
+    var reset = $('#resetBtn');
+    if (reset) reset.addEventListener('click', function(){
+      var corpType = document.querySelector('input[name="bizType"][value="corp"]');
+      if (corpType) corpType.checked = true;
+      document.querySelector('input[name="rev1800"][value="no"]').checked = true;
+      document.querySelector('input[name="sensitive5"][value="no"]').checked = true;
+      document.querySelector('input[name="info100"][value="no"]').checked = true;
+      document.querySelector('input[name="students2"][value="no"]').checked = true;
+      document.querySelector('input[name="pubSystem"][value="no"]').checked = true;
+      document.querySelector('input[name="entity"][value="corp"]').checked = true;
+      document.querySelector('input[name="cpoStatus"][value="pre"]').checked = true;
+      document.querySelector('input[name="isService"][value="yes"]').checked = true;
+      document.querySelector('input[name="cisoClass"][value="c4"]').checked = true;
+      document.querySelector('input[name="cisoCurrent"][value="dept"]').checked = true;
+      renderResult();
+      flash('처음 상태로 되돌렸습니다');
+    });
+
+    var gp = $('#genPrint');
+    if (gp) gp.addEventListener('click', function(){ buildDocs(); window.print(); });
+    var gc = $('#genCopyAll');
+    if (gc) gc.addEventListener('click', function(){
+      buildDocs();
+      var all = ['[서류 ① 이사회 의결 안건]', $('#docBoardBody').textContent, '', '[서류 ②-1 CPO 지정·신고 내부 기안문]', $('#docCpoBody').textContent, '', '[서류 ②-2 CISO 임원급 재지정·신고 내부 기안문]', $('#docCisoBody').textContent, '', '[서류 ③ 겸직·자격요건 자가점검표]', $('#docCheckBody').textContent].join('\n');
+      copyText(all, '서류 4장 전체 복사 완료 ✓');
+    });
+    var gs = $('#genSampleFill');
+    if (gs) gs.addEventListener('click', function(){
+      $('#gCompany').value = '주식회사 한빛테크';
+      $('#gCeo').value = '홍길동';
+      $('#gDept').value = '정보보호실';
+      $('#gPerson').value = '김보안';
+      $('#gCpoName').value = '김보안';
+      $('#gCpoTitle').value = '정보보호실장';
+      $('#gCpoCareer').value = '개인정보보호 경력 3년, 정보보호 경력 2년';
+      $('#gCisoName').value = '박시큐';
+      $('#gCisoTitle').value = '최고기술책임자(CTO)';
+      $('#gCisoCareer').value = '정보보호 경력 6년, 정보기술 경력 3년';
+      buildDocs();
+      flash('예시를 채웠습니다');
+    });
+    document.addEventListener('click', function(e){
+      var btn = e.target.closest ? e.target.closest('[data-copy]') : null;
+      if (btn){
+        var el = document.getElementById(btn.getAttribute('data-copy'));
+        if (el) copyText(el.textContent, '복사 완료 ✓');
+      }
+    });
+
+    var hash = (location.hash || '').replace('#', '');
+    if (hash === 'timeline' || hash === 'generator' || hash === 'law' || hash === 'checker') switchTab(hash);
+
+    renderResult();
+    renderQual();
+    buildDocs();
+    initTimeline();
+    initTheme();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+
+  /* 테스트·디버그용 내보내기 (읽기 전용) */
+  window.CPO_CHECK = {
+    evaluateCpo: evaluateCpo,
+    evaluateCiso: evaluateCiso,
+    evalCpoQual: evalCpoQual,
+    evalCisoQual: evalCisoQual,
+    daysUntil: daysUntil,
+    ddayText: ddayText
+  };
+})();
+
+</script>
+</body>
+</html>
