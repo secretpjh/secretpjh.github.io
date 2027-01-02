@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오락실 4종 — 아케이드 게임 모음 | PARK ARCADE</title>
+<meta name="description" content="홈런 파이터 · 디노 드리프트 · 룬 블레이드 · 천하 무쌍록 — 90년대 오락실 감성의 오리지널 2D 아케이드 게임 4종을 브라우저에서 바로 플레이. 설치·로그인·광고 없음.">
+<meta name="theme-color" content="#0b0714">
+<link rel="canonical" href="https://secretpjh.github.io/arcade/">
+<style>
+  :root {
+    --bg: #0b0714;
+    --bg2: #160d2a;
+    --panel: #130b24;
+    --panel2: #1c1136;
+    --line: #3a2a63;
+    --pink: #ff3ea5;
+    --cyan: #3ee6ff;
+    --gold: #ffcc33;
+    --red: #e63946;
+    --text: #f2ecff;
+    --muted: #a99cc9;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(900px 500px at 12% -10%, rgba(255, 62, 165, .22), transparent 60%),
+      radial-gradient(800px 500px at 95% 0%, rgba(62, 230, 255, .16), transparent 60%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 2px, transparent 2px 4px),
+      linear-gradient(180deg, var(--bg2), var(--bg) 55%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.6;
+    word-break: keep-all;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 48px; }
+
+  header.top { text-align: center; padding: 14px 0 6px; }
+  .marquee {
+    display: inline-block;
+    font-family: var(--mono);
+    font-weight: 800;
+    letter-spacing: .14em;
+    font-size: clamp(11px, 2.4vw, 13px);
+    color: var(--cyan);
+    border: 1px solid rgba(62,230,255,.45);
+    border-radius: 999px;
+    padding: 4px 14px;
+    background: rgba(62,230,255,.07);
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 14px 0 6px;
+    font-size: clamp(28px, 6vw, 46px);
+    line-height: 1.15;
+    font-weight: 900;
+    letter-spacing: -.01em;
+    background: linear-gradient(90deg, var(--gold), var(--pink) 48%, var(--cyan));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 32px rgba(255, 62, 165, .22);
+  }
+  header.top p.lead { margin: 0 auto; max-width: 640px; color: var(--muted); font-size: clamp(14px, 2.6vw, 16px); }
+
+  .notice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 760px;
+    margin: 20px auto 0;
+    padding: 11px 16px;
+    border: 1px solid rgba(255, 204, 51, .4);
+    border-radius: 12px;
+    background: rgba(255, 204, 51, .08);
+    color: #ffe9a8;
+    font-size: 14px;
+    text-align: left;
+  }
+  .notice .ico { font-size: 20px; line-height: 1; flex: none; }
+  .notice b { color: var(--gold); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 26px;
+  }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; gap: 12px; } }
+
+  a.game {
+    position: relative;
+    display: block;
+    padding: 20px 20px 18px;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    background: linear-gradient(160deg, var(--panel2), var(--panel));
+    color: inherit;
+    text-decoration: none;
+    overflow: hidden;
+    transition: transform .14s ease, border-color .14s ease, box-shadow .14s ease;
+  }
+  a.game::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 35%, rgba(255,255,255,.06) 50%, transparent 65%);
+    transform: translateX(-100%);
+    transition: transform .5s ease;
+    pointer-events: none;
+  }
+  a.game:hover, a.game:focus-visible {
+    transform: translateY(-3px);
+    border-color: var(--accent, var(--pink));
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .45), 0 0 0 1px var(--accent, var(--pink)) inset;
+    outline: none;
+  }
+  a.game:hover::after, a.game:focus-visible::after { transform: translateX(100%); }
+  a.game:active { transform: translateY(0) scale(.99); }
+
+  .g-top { display: flex; align-items: center; gap: 12px; }
+  .g-emoji {
+    font-size: 34px;
+    line-height: 1;
+    width: 58px; height: 58px;
+    display: grid; place-items: center;
+    border-radius: 14px;
+    flex: none;
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.09);
+  }
+  .g-name { margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -.01em; }
+  .g-sub { margin: 1px 0 0; font-family: var(--mono); font-size: 11.5px; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
+  .g-desc { margin: 14px 0 0; color: #d9d0ef; font-size: 14.5px; min-height: 44px; }
+  .g-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .tag {
+    font-size: 12px;
+    padding: 2px 9px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.14);
+    color: var(--muted);
+    background: rgba(255,255,255,.04);
+  }
+  .g-play {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 16px;
+    font-weight: 800;
+    font-size: 15px;
+    color: var(--accent, var(--pink));
+  }
+  .g-play .arrow { transition: transform .14s ease; }
+  a.game:hover .g-play .arrow { transform: translateX(4px); }
+
+  .card-hf { --accent: #ffcc33; }
+  .card-dd { --accent: #3ee6ff; }
+  .card-rb { --accent: #b07cff; }
+  .card-cb { --accent: #ff7a59; }
+
+  section.howto {
+    margin-top: 26px;
+    padding: 18px 20px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: rgba(19, 11, 36, .72);
+  }
+  section.howto h2 { margin: 0 0 10px; font-size: 17px; color: var(--gold); }
+  section.howto ul { margin: 0; padding-left: 1.15em; color: #d6ccef; font-size: 14.5px; }
+  section.howto li { margin: 4px 0; }
+  section.howto b { color: var(--text); }
+  kbd {
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 1px 6px;
+    border-radius: 5px;
+    border: 1px solid #4a3a78;
+    background: #211543;
+    color: #e9e1ff;
+  }
+
+  footer {
+    margin-top: 30px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer a { color: var(--cyan); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  footer .sep { margin: 0 8px; opacity: .5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="marquee">★ PARK ARCADE ★ 4 ORIGINAL GAMES ★</div>
+    <h1>오락실 4종</h1>
+    <p class="lead">90년대 오락실 감성 그대로 — 오리지널 2D 아케이드 게임 4종을 설치 없이 브라우저에서 바로 플레이하세요.</p>
+    <div class="notice" role="note">
+      <span class="ico" aria-hidden="true">📱</span>
+      <span><b>모바일·태블릿은 가로(가로 화면)로 돌려서</b> 플레이하는 것을 추천합니다. 화면을 두 손으로 잡고 왼쪽 이동 패드 + 오른쪽 버튼을 누르면 됩니다. PC에서는 키보드로도 조작할 수 있습니다.</span>
+    </div>
+  </header>
+
+  <main class="grid">
+    <a class="game card-hf" href="homerun-fighter/">
+      <div class="g-top">
+        <div class="g-emoji" aria-hidden="true">⚾</div>
+        <div>
+          <h2 class="g-name">홈런 파이터</h2>
+          <p class="g-sub">Homerun Fighter · Arcade Baseball Action</p>
+        </div>
+      </div>
+      <p class="g-desc">가로로 달리는 90년대 오락실 야구 액션! 7개 스테이지·7인의 보스, 상자를 부수고 아이템을 던져 맞혀라.</p>
+      <div class="g-tags"><span class="tag">횡스크롤 액션</span><span class="tag">7 스테이지</span><span class="tag">점프킥</span><span class="tag">아이템 투척</span></div>
+      <span class="g-play">플레이 ▶ <span class="arrow">→</span></span>
+    </a>
+
+    <a class="game card-dd" href="dino-drift/">
+      <div class="g-top">
+        <div class="g-emoji" aria-hidden="true">🦖</div>
+        <div>
+          <h2 class="g-name">디노 드리프트</h2>
+          <p class="g-sub">Dino Drift · Arcade Beat 'em Up</p>
+        </div>
+      </div>
+      <p class="g-desc">공룡과 버기카로 질주하는 횡스크롤 벨트액션! 4인 파이터, 5보스, 상자를 부수고 무기·고기를 챙겨라.</p>
+      <div class="g-tags"><span class="tag">벨트액션</span><span class="tag">4인 파이터</span><span class="tag">버기카 탑승</span><span class="tag">보스 5종</span></div>
+      <span class="g-play">플레이 ▶ <span class="arrow">→</span></span>
+    </a>
+
+    <a class="game card-rb" href="rune-blade/">
+      <div class="g-top">
+        <div class="g-emoji" aria-hidden="true">🐉</div>
+        <div>
+          <h2 class="g-name">룬 블레이드</h2>
+          <p class="g-sub">Rune Blade · Fantasy Action RPG</p>
+        </div>
+      </div>
+      <p class="g-desc">골드·경험치·마법과 함께 떠나는 판타지 횡스크롤 액션 RPG! 4인 모험가, 5보스, 보물상자와 마법 슬롯.</p>
+      <div class="g-tags"><span class="tag">액션 RPG</span><span class="tag">4인 모험가</span><span class="tag">레벨업</span><span class="tag">마법</span></div>
+      <span class="g-play">플레이 ▶ <span class="arrow">→</span></span>
+    </a>
+
+    <a class="game card-cb" href="chronicle-blade/">
+      <div class="g-top">
+        <div class="g-emoji" aria-hidden="true">⚔️</div>
+        <div>
+          <h2 class="g-name">천하 무쌍록</h2>
+          <p class="g-sub">Chronicle Blade · Wuxia Arcade</p>
+        </div>
+      </div>
+      <p class="g-desc">군마를 타고 무협 세계를 가르는 횡스크롤 액션! 4무장, 5보스, 주먹밥·부적·무기 드롭.</p>
+      <div class="g-tags"><span class="tag">동양 무협</span><span class="tag">4무장</span><span class="tag">군마 탑승</span><span class="tag">보스 5종</span></div>
+      <span class="g-play">플레이 ▶ <span class="arrow">→</span></span>
+    </a>
+  </main>
+
+  <section class="howto">
+    <h2>🕹️ 조작 방법</h2>
+    <ul>
+      <li><b>이동</b> — 화면 왼쪽 <b>8방향 패드</b>를 엄지로 밀어서</li>
+      <li><b>공격</b> <kbd>A</kbd> · <b>점프</b> <kbd>B</kbd> · <b>필살기</b> <kbd>S</kbd> — 화면 오른쪽 버튼 (게임마다 점프·대시·마법 등 버튼 이름이 조금씩 다릅니다)</li>
+      <li><b>일시정지</b> <kbd>II</kbd> · <b>음소거</b> <kbd>♪</kbd> — 화면 위쪽 버튼. PC에서는 마우스로 화면 버튼을 누르거나 키보드로도 조작할 수 있습니다.</li>
+      <li>게임은 모두 <b>오프라인 단일 페이지</b>로, 로그인·광고·결제가 없고 입력한 정보를 서버로 보내지 않습니다. 최고 점수만 이 기기 브라우저에 저장됩니다.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2027 PARK ARCADE</span><span class="sep">·</span>
+    <a href="privacy.html">개인정보처리방침</a><span class="sep">·</span>
+    <a href="https://secretpjh.github.io/">다른 무료 도구 보기</a>
+  </footer>
+</div>
+</body>
+</html>
