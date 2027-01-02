@@ -333,6 +333,11 @@ h3.sub{ font-size:15.5px; font-weight:800; margin:16px 0 6px; }
 .toast{ position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(20px); background:#0d1726; color:#fff; padding:9px 16px; border-radius:999px; font-size:13px; font-weight:700; opacity:0; pointer-events:none; transition:opacity .18s, transform .18s; z-index:100; }
 .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
 
+@media (max-width: 560px){
+  .topnav{ gap:2px; }
+  .navlink{ font-size:12px; padding:6px 7px; }
+  .icon-btn{ order:-1; margin-left:2px; }
+}
 @media (max-width: 760px){
   .dday-strip{ grid-template-columns:1fr; }
   .kv-grid{ grid-template-columns:1fr; }
